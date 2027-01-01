@@ -2,7 +2,7 @@
 
 **Mostafa “Neo” Mohsenvand** · Massachusetts Institute of Technology · [mmv@mit.edu](mailto:mmv@mit.edu)
 
-[Read the preprint](manuscript/ising.pdf) · [Browse the proofs](proofs/README.md) · [Reproduce the figures](numerics/README.md) · [Review the arguments](docs/reading-guide.md)
+[Read the preprint](manuscript/ising.pdf) · [Browse the proofs](proofs/README.md) · [Reproduce the figures](numerics/README.md) · [Review the arguments](docs/reading-guide.md) · [Automated checks](https://github.com/NeoVand/ising/actions/workflows/checks.yml)
 
 A periodic box counts every transfer state. A spin measurement weights each one by how strongly it couples to the spin. **How much of the box pressure can we recover from that weighted signal?**
 
@@ -13,7 +13,7 @@ This repository contains a research preprint, its Lean development and the calcu
 **What does the box count?** In the massive regime the paper proposes the following leading excess of the periodic pressure per site over its bulk value.
 
 $$
-p_n-p \sim \frac{3\sqrt{\det H}}{2\pi n^2}\,e^{-mn}.
+p_n-p \sim \frac{3\sqrt{\det H}}{2\pi n^2} \exp(-mn).
 $$
 
 Here $m$ is the inverse correlation length along an axis and $H$ measures its curvature in the two transverse directions. The key step compares two winding components with one of twice the length. [Theorem 1](manuscript/results.tex) states the result. [Sections 3–5](docs/reading-guide.md#the-periodic-box) give the argument.
