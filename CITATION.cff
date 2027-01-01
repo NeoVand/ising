@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and the repository commit used for your calculations."
+type: software
+title: "Finite-size pressure and the spin spectrum of the three-dimensional Ising model"
+authors:
+  - family-names: "Mohsenvand"
+    given-names: "Mostafa"
+    affiliation: "Massachusetts Institute of Technology"
+    email: "mmv@mit.edu"
+repository-code: "https://github.com/NeoVand/ising"
+url: "https://github.com/NeoVand/ising/blob/main/manuscript/ising.pdf"
+keywords:
+  - Ising model
+  - statistical mechanics
+  - finite-size effects
+  - random currents
+  - Lean
+preferred-citation:
+  type: unpublished
+  title: "Finite-size pressure and the spin spectrum of the three-dimensional Ising model"
+  authors:
+    - family-names: "Mohsenvand"
+      given-names: "Mostafa"
+  url: "https://github.com/NeoVand/ising/blob/main/manuscript/ising.pdf"

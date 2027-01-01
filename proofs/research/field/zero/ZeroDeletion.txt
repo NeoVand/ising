@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.erased_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.erased_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.tau_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]

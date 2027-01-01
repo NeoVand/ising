@@ -1,0 +1,95 @@
+\section{The high-field endpoint and finite bounds}
+The comparison in Theorem~\ref{th:field} can be read backwards from the
+fully magnetized limit. Put $f=\e^{4K}-1$ and
+$\mathcal H(r)=-\sum_i r_i\log r_i$ with $0\log0=0$.
+
+\begin{prop}[Directional endpoint]\label{prop:high}
+For $x\ne0$, $d=|x|_1$, $N_x=d!/\prod_i|x_i|!$, one has
+\[
+ C_h(x)\ge4N_x f^d\e^{-2(d+1)(p(h)+3K)}.
+\]
+For $r_i=|v_i|/|v|_1$,
+\begin{equation}\label{eq:end}
+ \frac{\xi_h(v)}{|v|_1}-2p(h)\ \nearrow\ 6K-\log f-\mathcal H(r)
+ \qquad(h\to\infty).
+\end{equation}
+The error is $O_K(\e^{-2h})$ uniformly in integer directions. The arrow
+denotes nondecreasing convergence.
+\end{prop}
+\begin{proof}
+Fix a torus of periods larger than $2d+2$. After taking out the aligned
+weight in field $b$, the gas of minus spins has activities
+$z_i=z=\e^{-2b-12K}$ and factor $1+f$ per pair of adjacent particles.
+For its partition function $\Xi$, setting $D_i=z_i\partial_{z_i}$ gives
+$C_b(x)=4D_0D_x\log\Xi$. Only connected supports survive in $\log\Xi$,
+by factorization on disconnected sets. The first possible degree is $d+1$.
+Each such support is a shortest path, without chords. The square-free
+coefficient is the sum of products of $f$ over connected spanning edge
+sets, by expanding in the ring $z_i^2=0$ and grouping components.
+Thus $C_b(x)\sim4N_x f^d z^{d+1}$. Apply the finite transitive comparison
+from $h$ to $b$ and use $p_G(b)=3K+b+o(1)$ at fixed volume. First send
+$b$ to infinity, then the periods. At $h=0$ pass through a positive
+starting field as for \eqref{eq:C}. Stirling's formula gives the upper
+bound in \eqref{eq:end}.
+
+For the other direction write $z=\e^{-2h-12K}$ and let $u_i$ denote
+occupation probability in a successively modified graph. Order the
+remaining neighbours of $i$. In the graph without $i$ multiply activities
+of neighbours preceding $j$ by $1+f$, and denote the probability there by
+$u_j^{(i,j)}$. Telescoping the partition ratios gives
+\[
+ \frac{u_i}{1-u_i}=z_i\prod_{j\sim i}(1+f u_j^{(i,j)}),\qquad
+ D_0u_i=u_i(1-u_i)\left[\one_{i=0}+
+ \sum_{j\sim i}\frac{fD_0u_j^{(i,j)}}{1+f u_j^{(i,j)}}\right].
+\]
+After removing the target its derivative vanishes. Iteration therefore
+sums over self-avoiding paths ending at zero. Each original neighbour
+contributes at most one factor $1+f$, by previous deletion or present
+occupation. Hence every conditional occupation is at most $z(1+f)^6$,
+and $u_i\le z_i W$ with $W=(1+fz(1+f)^6)^6$. The chosen successor gets
+no boost at its own step. Thus a path of length $l$ with $a$ chords
+contributes at most $zW(zfW)^l(1+f)^a$ to $C_h(x)/4$.
+
+Put $B=zfW(1+f)^5$. For $6B<1$ the tails are summable before taking
+the torus limit since $a\le5l$. On a lattice path keep one vertex on
+each distance shell from zero through $d$. At most $d$ edges join kept
+vertices and at most $6(l-d)$ touch the others. Subtract the $l$ path
+edges to get $a\le5(l-d)$. It follows that
+\[
+ C_h(x)\le4z W(1+f)^{-5d}
+ \sum_{l\ge0}B^l\,\#\{\text{walks of length }l\text{ from }0\text{ to }x\}.
+\]
+For $x=jv$, tilt walks by $u_i^*=\operatorname{sgn}(v_i)
+\operatorname{arsinh}(r_i/[2B(1+7B)])$. If $B<1/42$ then
+$2B\sum_i\cosh u_i^*\le6B+(1+7B)^{-1}<1$. The sum is bounded by
+$\e^{-u^*\cdot x}/(1-2B\sum_i\cosh u_i^*)$ and
+$u^*\cdot x\ge d[-\mathcal H(r)-\log B-\log(1+7B)]$.
+Taking rates and using $p(h)=3K+h+O_K(z)$ by the conditional occupancy
+bound proves the matching endpoint. Monotonicity follows from
+Theorem~\ref{th:field}.
+\end{proof}
+
+\paragraph{What can be enclosed at a known width.}
+There is a complementary bound from Lee--Yang zeros \cite{LY}.
+Put $z'=\e^{-2h}$, $h>0$, $n,t\ge3$, and $B_l=2(z')^l/[l(1-z')]$. Then
+\[
+ 0\le p_n-p\le B_n,\quad 0\le\pc-p\le B_n,\quad
+ 0\le p_{n,n,t}-\pc\le B_t,\quad g_n\ge 2h.
+\]
+Indeed the coefficient at degree $j$ of normalized log pressure in
+$z'$ has absolute value at most $1/j$ by the circle theorem. Before
+degree $l$ these coefficients agree across a doubling of a period $l$.
+A connected support with fewer than $l$ vertices lifts unchanged,
+with its induced edges, and contributes the same after normalization.
+One may root a monomial at a support site and divide by the number of
+such sites to count its lifts. This works through arbitrarily many
+doublings. Compare first to the final box and sum the coefficient tails
+once. Take the bulk or cylinder limit and use positivity of the drops.
+Finally $\log(1+X_t)\le n^2t B_t$ gives the gap bound. For large $n$ a
+second finite lower estimate for both $m_h$ and $g_n(h)$ is
+\[
+ L_R+2[p_n(h)-p_n(0)-3\log(2)/n],\qquad n>2R+2 .
+\]
+It follows from \eqref{eq:first}, Theorem~\ref{th:field} and
+$0\le p_n-\pc\le\log(2)/n$ from the trace. No fixed number of coefficients
+or transfer entries is asserted to suffice for an exact evaluation.

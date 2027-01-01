@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pays_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.excess_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

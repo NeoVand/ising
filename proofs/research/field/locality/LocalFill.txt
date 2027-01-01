@@ -1,0 +1,4 @@
+'FieldParity.Local.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.lose_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.mass_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]

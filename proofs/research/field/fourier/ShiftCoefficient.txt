@@ -1,0 +1,5 @@
+'WindingBand.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.inflate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Coefficient.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Coefficients.to_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.spectrum_of_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

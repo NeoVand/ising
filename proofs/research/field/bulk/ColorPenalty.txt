@@ -1,0 +1,4 @@
+'FieldColor.q_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.penalty_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.penalty_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.color_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

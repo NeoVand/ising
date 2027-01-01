@@ -1,0 +1,8 @@
+'IsingTower.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.Rate.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.loss_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.Rate.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.Rate.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTower.tower' depends on axioms: [propext, Classical.choice, Quot.sound]

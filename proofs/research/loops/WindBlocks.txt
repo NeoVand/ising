@@ -1,0 +1,8 @@
+'IsingWind.weight_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.moment_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.covariance_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.two_lengths' depends on axioms: [propext, Quot.sound]
+'IsingWind.Block.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Block.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Block.repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Block.winds' depends on axioms: [propext, Classical.choice, Quot.sound]

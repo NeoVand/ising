@@ -1,0 +1,3 @@
+'Opening.Spans.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Levels.all_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Levels.connect' depends on axioms: [propext, Classical.choice, Quot.sound]

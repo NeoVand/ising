@@ -1,0 +1,5 @@
+'IsingCyclic.rootMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.by_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Uniform.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Uniform.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

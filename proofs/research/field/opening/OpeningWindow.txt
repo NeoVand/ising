@@ -1,0 +1,4 @@
+'Opening.geometric_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.cycle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.good_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.ports_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

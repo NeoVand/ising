@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.covariance_on_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.covariance_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.finite_field_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.bulk_field_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

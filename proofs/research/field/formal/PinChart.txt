@@ -1,0 +1,2 @@
+'HardPin.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.chart_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

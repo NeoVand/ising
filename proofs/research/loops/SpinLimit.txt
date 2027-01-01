@@ -1,0 +1,7 @@
+'Spin.matrix_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.finite_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.coef_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pack_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.op_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.cylinder_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

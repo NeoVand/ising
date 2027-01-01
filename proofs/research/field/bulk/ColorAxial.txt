@@ -1,0 +1,3 @@
+'FieldColor.undo_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.axial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FieldParity.Local.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.fourier_error' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'HardPin.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.Joint.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.near' depends on axioms: [propext, Classical.choice, Quot.sound]

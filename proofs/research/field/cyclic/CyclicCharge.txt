@@ -1,0 +1,6 @@
+'IsingCyclic.run_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.run_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.mass_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.run_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.mass_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,307 @@
+\section{Why the return series does not close}\label{sec:motion}
+At any fixed width the plane correlation is a finite sum of exponentials.
+In the bulk one might still hope for a recurrence with coefficients
+polynomial in the separation. The second possible pole in
+\eqref{eq:rational}, at $\alpha^{-1}$, gives an obstruction.
+
+\begin{thm}[Separated pairs]\label{th:motion}
+Fix $K>0$. Except for at most countably many fields $h>0$, neither
+$\mathcal A(s)=\sum_{t\ge0}a_t s^t$ nor $J(s)$ in the bulk satisfies a
+nonzero homogeneous linear differential equation with polynomial
+coefficients in $s$. Equivalently, neither sequence satisfies a nontrivial
+eventual linear recurrence with polynomial coefficients in $t$.
+
+At high field the fraction of the spin measure left after removing the
+two atoms of Theorem~\ref{th:pair} is
+\begin{equation}\label{eq:residual}
+ W_{\rm rem}=c_n f^4(f+4)^2 z^5+O_K(z^6),\qquad
+ c_3=8,\quad c_4=12,\quad c_n=10\quad(5\le n\le\infty),
+\end{equation}
+where $n=\infty$ denotes the bulk.
+\end{thm}
+
+The exceptional set can depend on $K$. The variable in the theorem marks
+layer separation. It is neither the magnetic fugacity nor the temperature.
+We call a series satisfying such a differential equation D-finite
+\cite{Stanley}. The proof resolves the motion of a pair at relative
+distances of two or more lattice spacings. Its weight in
+\eqref{eq:residual} is small, but its dependence on separation cannot
+be removed by subtracting a finite number of exponentials.
+
+\begin{proof}
+\subsection*{The first motion of a separated pair}
+Work first on a fixed section. Use relative coordinates
+$r\in\Omega=\{r:\dist(0,r)\ge2\}$ on that section and write $c(r)$ for
+the number of common neighbours of $0,r$. The adjacency operator on the
+induced graph is $A_\Omega$. Identify an invariant pair polynomial with
+its coefficient $v(r)$ on each unordered pair at displacement $r$,
+extended evenly and with square symmetry. On the $\alpha$ space use
+\[
+ (v,w)_*=\tfrac12\sum_{r\in\Omega} v(r)w(r).
+\]
+This is the limiting metric from \eqref{eq:clusters}. Indeed the
+probability of each nonadjacent pair is $z^2+O_n(z^3)$, and
+$z\operatorname{Var}_\pi D=n^2 z^2+O_n(z^3)$. For analytic vectors in
+the image of $Q$ the singleton and vacuum values are respectively
+$O_n(z)$ and $O_n(z^2)$ by orthogonality to $D$ and to constants.
+
+With primes denoting derivatives at zero, we claim that
+\begin{align}
+ T_\alpha'(0)|_{\operatorname{im}\Pi_\alpha(0)}
+ &=L=f^2\big[(-4+8f)I+2f A_\Omega+f^2\operatorname{diag}c\big],
+ \label{eq:hops}\\
+ u_\alpha'(0)&=v=-f^3(f+4)c. \label{eq:injection}
+\end{align}
+To verify this, set $b_{ij}=(1+f)^{\one_{\{i\sim j\}}}$ for distinct
+sites and $a_i=1+f\one_{\{i\in X\}}$ as before. The Perron equation
+gives $r(Y)=1+zf|Y|+O_n(z^2)$ for the right eigenvector. The conditional
+probability that $Y$ contains $i,j$ equals
+\[
+ z^2 b_{ij} a_i a_j
+ \left[1+z\left(2f-a_i-a_j+
+ \sum_{k\ne i,j}(b_{ik}b_{jk}-1)a_k\right)\right]+O_n(z^4).
+\]
+The sum comes from including a third site and dividing by the
+normalization. Extract the coefficient of each nonadjacent output pair
+by the mixed difference on the vacuum, its two singletons and the pair.
+For a nonadjacent input the diagonal coefficient at order three, divided
+by $f^2$, is $2f-2(2+f)+8f+f^2c(r)$. Moving either endpoint by one step
+contributes $f^3$ if the output remains nonadjacent. For the adjacent
+input $E$ the coefficient is $2f^3(1+f)c(r)$. The outer affine subtraction
+has zero mixed difference. The inner one has slope $O_n(z)$ and $PD$
+has only adjacent quadratic terms at order two. This proves
+\eqref{eq:hops} by differentiating $T_\alpha$ between the unperturbed
+projections.
+
+For $PD$, insert a marker $u^{|Y|}$ in the conditional normalization and
+take its logarithmic derivative at $u=1$, holding the eigenvector fixed.
+Through degree three the linear correction to the eigenvector merely
+replaces $u$ by $u(1+zf)$, and its next term affects only singletons.
+In the logarithm a nonadjacent pair at this order needs a third site
+joining its ends. Indeed the coefficient on three distinct sites is
+$b_{ij}b_{ik}b_{jk}-b_{ij}-b_{ik}-b_{jk}+2$, equal to $f^2$ on such
+a path. Repeated sites cannot join the ends. Thus the nonadjacent part
+of $d'(0)$ is $3 f^4 c$. Differentiation of the spectral projection gives
+\[
+ u_\alpha'(0)=\Pi_\alpha(0)
+ \left(d'(0)+\frac{B'(0)d(0)}{\alpha-\beta}\right).
+\]
+Using $d(0)=2f^3 E$ gives \eqref{eq:injection}.
+
+
+\subsection*{From finite sections to a bulk resolvent}
+Put $\mathcal H(\lambda,z)=\mathcal R(1/\lambda,z)/\lambda$ and let
+$\mathcal H_\beta=B_*/(\lambda-1/r(z))$ be the simple fraction obtained
+in Theorem~\ref{th:pair}. Here $r(z)$ denotes the pole location there.
+On a fixed small circle about $\alpha$ separate
+\[
+ \mathcal H-\mathcal H_\beta
+ =\sum_{j\ge0}\frac{M_j(z)}{(\lambda-\alpha)^{j+1}}+U(\lambda,z)
+\]
+into its negative Laurent part and its analytic remainder.
+At fixed width \eqref{eq:clusters} gives
+\[
+ M_j(z)=z^{j+2}(v,L^jv)_*+O_{n,j}(z^{j+3}),\qquad U=O_n(z^3).
+\]
+Indeed the remaining analytic part is from the zero group, while the
+$\alpha$ group has just the displayed principal parts.
+These identities of Taylor coefficients pass to the bulk by uniform
+convergence on the circle. The walks in $(v,L^jv)_*$ have fixed length,
+so the resulting formula uses $\Omega\subset\Z^2$ and the same operators.
+A contour integral bounds $M_j$ by $C^{j+1}$ on a uniform activity disk.
+Cauchy's estimates after the vanishing powers give a bound
+$C_1^{j+1}|z|^{j+2}$ on a smaller disk. Likewise $U=O_K(z^3)$ on a
+smaller circle and its interior. Consequently, locally uniformly for
+$|u|>C_1$ (increasing $C_1$ if necessary),
+\begin{equation}\label{eq:limitmotion}
+ \frac{(\mathcal H-\mathcal H_\beta)(\alpha+zu,z)}{z}
+ \longrightarrow \Phi(u)=(v,(u-L)^{-1}v)_* .
+\end{equation}
+In detail, the Laurent series converges on
+$C_1|z|<|\lambda-\alpha|<r_0$ with fixed small $r_0$ and overlaps
+the original continuation near the outer circle. After scaling, its
+negative part divided by $z$ is dominated on compact subsets by a
+geometric series. This also gives convergence of derivatives.
+
+For the spin series write
+\[
+ S(\lambda,z)=\lambda^{-1}\mathcal A(1/(z^2\lambda))
+ =\big(\lambda-j_1/z^2-z\mathcal H\big)^{-1}.
+\]
+Define $S_\beta$ by replacing $\mathcal H$ by $\mathcal H_\beta$. Since
+$S/z,S_\beta/z\to-1/f$ at the scale in \eqref{eq:limitmotion},
+\begin{equation}\label{eq:spinmotion}
+ z^{-4}(S-S_\beta)(\alpha+zu,z)
+ =\frac{S}{z}\frac{S_\beta}{z}\frac{\mathcal H-\mathcal H_\beta}{z}
+ \longrightarrow \Phi(u)/f^2 .
+\end{equation}
+
+To count the remaining weight use the fixed circle $|\lambda|=1/R_*$
+of Theorem~\ref{th:pair}. There
+$\mathcal H-\mathcal H_\beta=z^2(v,v)_*/(\lambda-\alpha)+O_K(z^3)$,
+by the same expansion at fixed width and uniform coefficient bounds.
+The integral of $S$ around this circle divided by $2\pi i$ is the mass
+inside, since $S$ is the Cauchy transform of $x/z^2$ under $\nu$.
+The integral of $S_\beta$ vanishes since its two poles are outside.
+Thus the difference gives $z^5(v,v)_*/f^2+O_K(z^6)$.
+In the bulk four axial displacements have one common neighbour and
+four diagonals have two. Half the sum of their squares is ten.
+At width four opposite axial displacements coincide and at width three
+they are adjacent. This proves \eqref{eq:residual}. Figure~\ref{fig:pair} illustrates
+the two powers of activity separating the residual and pair weights.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=.985\linewidth]{pair.pdf}
+\caption{Motion and weight of separated pairs.
+\textbf{a} The relative lattice in the bulk. Crosses mark forbidden
+positions. Numbers give the nonzero source $c(r)$ for a pair.
+\textbf{b} Normalized spectral weights on a $3\times3$ section for $f=1$.
+Symbols give the direct transfer calculation. Lines are the leading
+terms $16z^3$ and $200z^5$ from \eqref{eq:pair} and \eqref{eq:residual}.
+\textbf{c} Weight outside the first two spin levels divided by
+$8f^4(f+4)^2z^5$ on the same section. Both weight axes are logarithmic.
+The finite section tests the small weights. The bulk obstruction uses
+the infinite graph in \textbf{a}}\label{fig:pair}
+\end{figure}
+\subsection*{A logarithmic obstruction}
+It remains to show that the bulk function $\Phi$ is not D-finite.
+Translate and rescale the spectral variable in \eqref{eq:hops}, change
+signs on one sublattice and reverse the spectral parameter.
+Since $c$ is supported on the even sublattice, it suffices to consider
+the ordinary counting inner product and
+\[
+ F_t(s)=\langle c,u_t\rangle,\quad
+ u_t=(s-A_\Omega+t\operatorname{diag}c)^{-1}c,\quad
+ t=f/2,\quad s>4.
+\]
+The boundary identity $(4-A_\Omega)\mathbf 1=c$ gives
+$0\le u_t\le\mathbf 1/(1+t)$ by the positive inverse on bounded functions
+(expand in the adjacency matrix after diagonal division).
+Thus $u_t=(s-A_\Omega)^{-1}[c(1-tu_t)]$ lies between
+$u_0/(1+t)$ and $u_0$. In particular
+\[
+ (1+t)^{-2}(-F_0'(s))\le -F_t'(s)=\|u_t\|_2^2\le -F_0'(s).
+\]
+Let $G_x(s)$ be the full square-lattice Green function from zero and
+$e$ a nearest neighbour. On $\Omega$, $u_0(x)=G_x/G_e$ since the four
+missing neighbours of the origin all have boundary value one.
+Summing the resolvent equation at these neighbours yields
+\[
+ F_0(s)=4(s-G_0/G_e)=4(s-4/s)-4/(sG_e),
+ \qquad sG_0-4G_e=1.
+\]
+Fourier inversion gives $G_e(4+\epsilon)\asymp\log(1/\epsilon)$.
+Integrating the derivative comparison proves the bounded cusp
+\begin{equation}\label{eq:cusp}
+ F_t(4+)-F_t(4+\epsilon)\asymp 1/\log(1/\epsilon).
+\end{equation}
+
+
+Deleting the bonds at the five omitted sites and adding the diagonal
+potential is a finite-rank change of the full adjacency operator.
+Solving the resolvent equation on the finite set of affected sites
+therefore expresses $F_t$ as a rational function of finitely many $G_x$.
+Each $G_x(4+\epsilon)$ is analytic plus analytic times $\log\epsilon$
+near zero on a slit disk. Indeed its Fourier integrand has numerator
+$\exp(i k\cdot x)$ and denominator
+$\epsilon+4\sin^2(k_1/2)+4\sin^2(k_2/2)$. In a neighbourhood of zero
+use coordinates $2\sin(k_i/2)$ and integrate over a small disk. The
+angular average including the Jacobian is analytic in squared radius.
+Integrating that analytic function against $\dd y/(y+\epsilon)$ gives
+the claimed form. The complement is analytic.
+
+Thus $F_t$ is rational in $\log\epsilon$ over the field of meromorphic
+germs at zero. It cannot be polynomial in this logarithm. Boundedness
+would force every positive log power to have coefficient vanishing at
+zero and every coefficient to be regular, contrary to \eqref{eq:cusp}.
+Consequently its continuations around zero span an infinite-dimensional
+space. Indeed $\log\epsilon$ is transcendental over these germs by
+successive turns around zero. For any finite number of turns the radius can be reduced to avoid zeros
+of the rational denominator on all the sheets used. At the lowest Laurent
+order its leading log power dominates uniformly for bounded argument.
+A relation between branches would give a
+relation between translates of a rational function by multiples of
+$2\pi i$. Among its finite poles over the algebraic closure, take an
+extreme pole in one translation orbit. The extreme translate in the
+relation has a pole there after translation that none of the others
+shares. A linear differential equation of finite order would put all
+these branches in one finite-dimensional local solution space.
+This proves the claim about $\Phi$.
+
+\subsection*{Returning to a fixed positive field}
+Suppose either series admitted equations of bounded order and bounded
+polynomial degree along a sequence $z\downarrow0$. Then the left side
+of \eqref{eq:limitmotion} for $J$, or \eqref{eq:spinmotion} for
+$\mathcal A$, would also admit equations of uniformly bounded order
+and degree in $u$. In fact the changes of independent variable are
+fractional linear. The chain rule and clearing denominators give
+bounded degrees. Multiplication by a rational function of bounded degree
+has the same property. Subtracting a rational function of uniformly bounded degree gives a
+rational right side $q$, annihilated if nonzero by $q\,\partial_u-q'$.
+Composition preserves a nonzero leading coefficient. This also justifies using
+the continued functions, by the identity theorem. Normalize the vector
+of polynomial coefficients to unit norm and take a convergent
+subsequence. Local uniform convergence gives convergence of the
+derivatives and a nonzero equation for $\Phi$, a contradiction.
+
+For either series $Y$, fix bounds $d,l$ for degree and order.
+The columns of Taylor coefficients of $s^i\partial_s^jY$,
+$0\le i\le d$, $0\le j\le l$, therefore have a nonzero maximal minor
+at some positive field. This minor is real analytic on $h>0$.
+The plane derivative argument of Proposition~\ref{prop:orders}
+works on every compact subdisk of $|\e^{-2h}|<1$, and $F(0)>0$ on
+the positive real field axis. The minor has only isolated zeros.
+Take the union over both series and all integer bounds. The recurrence
+form follows by coefficient extraction and its converse
+\cite[Theorem~1.5]{Stanley}.
+\end{proof}
+
+
+\subsection{An elliptic formula for the limiting motion}\label{sub:elliptic}
+The obstruction above still permits an exact sum over all relative walks
+in the scaling limit. In fact the answer uses just two complete elliptic
+integrals. This distinguishes the scaled observable from the pressure,
+for which higher orders and the field integral remain.
+
+Set $a=f^2(8f-4)$, $t=f/2$. The change of sign on one sublattice gives
+\[
+ \Phi(a-2f^3s)=-\tfrac14 f^3(f+4)^2 F_t(s),\qquad s>4.
+\]
+Take $H_0=\{x:|x|_1\le1\}$ and $D=\{x:|x|_1=2\}$.
+For sets $I,J$ write $G_{IJ}=(G_{x-y}(s))_{x\in I,y\in J}$.
+Delete the five sites in $H_0$ by the Schur complement
+\[
+ R=G_{DD}-G_{DH_0}G_{H_0H_0}^{-1}G_{H_0D}.
+\]
+This is the restriction of $(s-A_\Omega)^{-1}$ to $D$.
+Let $D_1,D_2$ be the axial and diagonal parts of $D$ and set
+$B_{ij}=\sum_{y\in D_j}R_{xy}$ for any $x\in D_i$.
+By square symmetry each part has four sites and the row sums are
+well defined. Restrict $u_t=(s-A_\Omega)^{-1}[c(1-tu_t)]$ to $D$.
+With $b=(1,2)^\mathsf T$ this gives
+\begin{equation}\label{eq:elliptic}
+ F_t(s)=4 b^\mathsf T [I+t B\operatorname{diag}(b)]^{-1} B b .
+\end{equation}
+The inverse exists by positivity of the compressed Green matrix.
+
+For clarity we give the finite Green-function reduction, following
+the diagonal recurrence method of Morita \cite{Morita}.
+Put $p_*=16/s^2$,
+$I_j=\int_0^{\pi/2}\sin^{2j}\theta\,(1-p_*\sin^2\theta)^{-1/2}\dd\theta$.
+Then $I_0=\mathbf K(p_*)$, $I_1=(I_0-\mathbf E(p_*))/p_*$ in the
+parameter convention. Integration of the derivative of
+$\sin\theta\cos\theta\sqrt{1-p_*\sin^2\theta}$ gives
+$3p_* I_2=2(1+p_*)I_1-I_0$.
+Changing Fourier coordinates to $k_1=x+y$, $k_2=x-y$ preserves
+normalized Haar measure on the torus. Integrate in $y$ first, using
+the denominator $s-4\cos x\cos y$, to obtain
+\[
+ (G_{00},G_{11},G_{22})
+ =\frac{2}{\pi s}\big(I_0,\ 2I_1-I_0,\ 8I_2-8I_1+I_0\big).
+\]
+Here subscripts are coordinates. Apply $(s-A_{\Z^2})G=\delta_0$
+at $00,10,11,20,21,30$ successively to find $G_{10},G_{20},G_{21},
+G_{30},G_{31},G_{40}$. Symmetry supplies every entry in
+\eqref{eq:elliptic}. In Online Resource 1 an independent walk sum
+through length 132 checks this evaluation at fifteen parameter pairs.
+

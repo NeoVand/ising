@@ -1,0 +1,7 @@
+'BulkBridge.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_positive_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.torus_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.torus_gap_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.torus_pressure_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

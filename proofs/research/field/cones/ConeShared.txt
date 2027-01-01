@@ -1,0 +1,4 @@
+'ConeMass.local_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.through' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'FieldGlue.Close.Gap.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.sub_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Gap.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Gap.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Far.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Far.extra' depends on axioms: [propext, Classical.choice, Quot.sound]

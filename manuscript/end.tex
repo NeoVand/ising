@@ -1,0 +1,94 @@
+\section{Scope and open questions}
+\subsection{A restriction on finite generating functions}
+The preceding expansions still require an increasing number of inputs.
+One obstruction can be stated without varying the coupling. At any fixed
+massive point put $P(s)=\sum_{n\ge3}(p_n-p)s^n$ and $R=\e^m$.
+Theorem~\ref{th:period} implies
+\[
+ sP'(s)\sim\frac{3\sqrt{\det H}}{2\pi}\log\frac{1}{1-s/R}
+ \qquad(s\uparrow R).
+\]
+Indeed the coefficients after rescaling are asymptotic to the displayed
+constant divided by $n$. Squeeze their tails by multiples of the logarithm
+series. Thus $P$ cannot be algebraic. An algebraic derivative has a
+local Puiseux expansion, incompatible with logarithmic divergence.
+The same holds for the generating function of $p_n$ since the bulk part
+is rational in $s$.
+
+For free faces at $h=0$, $m_0>0$, one can sharpen \eqref{eq:twoup}
+to $b_n(0)\le C n^{-1}\e^{-2m_0n}$. Use \eqref{eq:gauss} for each
+zero-field factor in \eqref{eq:two} after Griffiths comparison with the
+bulk. Their two powers of $n^{-1}$ are offset by a transverse Gaussian
+sum of order $n$. Thus $\sum b_n(0)s^n$ grows at most logarithmically
+at its positive radius $\e^{2m_0}$. That point is singular by positivity
+and Pringsheim's theorem, so it cannot be a pole. This last conclusion
+needs the zero-field slab rate and the known bulk spin law alone. Neither
+restriction excludes a closed formula for the bulk pressure itself.
+
+\subsection{What remains}
+A spin insertion selects states by overlap. A periodic seam counts them,
+and free faces select a different set of connections. The comparison at
+two lengths is what fixes the unit weight of the low state in each
+contributing sector. The curvature of the spin rate then determines the
+coefficient for a periodic box. The two-face calculation explains why
+a zero-field surface measurement can instead give twice the bulk mass.
+The plane-sum recurrence gives a way to bound pressure from correlations.
+The required field dependence and infinite transverse area are substantial
+input, even when the separation cutoff is small.
+
+The high-field expansion makes the difference between counting and
+weighting quantitative. The second pole carries a fraction of order $z^3$
+of the spin signal. The part left over has weight of order $z^5$, yet
+its rescaled limit detects motion on an infinite graph. Each fixed
+order in \eqref{eq:rational} sums to a rational function of the length
+variable. The full series generically satisfies no linear differential
+equation with polynomial coefficients in that variable. This conclusion
+does not determine the spectral type at a fixed field or preclude a
+special formula for the integrated susceptibility.
+
+The proof of the coefficient takes $K,h$ fixed. The estimates give no uniform onset scale near criticality or fixed
+gap to the next branch. Determining the first contribution left by
+\eqref{eq:cancel} requires control beyond the leading term. The free-slab
+expansion identifies the rate of an infinite tail, but still requires
+partition functions of unbounded thickness. An exact finite expression
+for $p(K,h)$ in three dimensions remains open in this approach.
+
+\section*{Verification and computational methods}
+The supplementary Lean development (Online Resource 2) proves the
+Hamiltonian-level conclusions of Theorem~\ref{th:field}, the homogeneous
+volume estimate with its finite-susceptibility criterion, the field bounds
+from Lee--Yang zeros and finite spectral inequalities. Some formal proofs
+take a different route. In particular they prove the gap comparison by
+marking one site of a winding component. The stronger finite odds inequality,
+the two-length exchange, the control of large momenta, the leading periodic
+coefficient, the free-slab crossover, the directional endpoint, the plane-sum recurrence
+and Theorems~\ref{th:pair} and~\ref{th:motion} are written arguments. The formal theorems with additional hypotheses in the archive
+do not certify these steps. The bulk spin asymptotic is a literature input.
+
+The numerical illustrations are independent of the proofs. Online Resource 1
+contains the data, transfer calculations and plot sources. The small
+weights in Fig.~\ref{fig:pair} were computed by projection onto the
+remaining eigenvectors and checked by a separate 55-digit diagonalization
+(maximum relative difference below $5\times10^{-8}$).
+The diagrams are geometric constructions drawn in TikZ. The plots are
+generated from the supplied data and lattice coordinates.
+
+\section*{AI use declaration}
+Under the author's direction, OpenAI Codex (GPT-6) contributed extensively
+to the development and drafting of the mathematical arguments, the
+manuscript text, Lean proofs, numerical tests and figure code.
+Anthropic Claude Opus 5.6 and Antigravity (Neon 4) contributed analysis
+and critical checks of earlier arguments. Google Deep Review supplied
+additional comments.
+Automated checking and model-assisted review do not establish the validity
+of the arguments outside the formal development.
+
+\section*{Statements and Declarations}
+\noindent\textbf{Funding.} The author funded this work personally.\par
+\noindent\textbf{Competing interests.} The author declares no competing interests.\par
+\noindent\textbf{Data and code availability.} Online Resource 1 contains the data
+and programs used for the finite examples. Online Resource 2 contains the
+Lean sources, verification instructions and a guide to the hypotheses.
+The manuscript, code and verification records are also available at
+\url{https://github.com/NeoVand/ising}. No experimental or personal data
+were collected.

@@ -1,0 +1,4 @@
+'FieldGlue.winding_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.sheet_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Heights.winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Heights.sum_rise' depends on axioms: [propext, Classical.choice, Quot.sound]

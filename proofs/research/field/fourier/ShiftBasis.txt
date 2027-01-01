@@ -1,0 +1,4 @@
+'WindingBand.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.labelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.simultaneous_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.basis' depends on axioms: [propext, Classical.choice, Quot.sound]

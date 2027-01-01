@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.nonnegative_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.first_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]

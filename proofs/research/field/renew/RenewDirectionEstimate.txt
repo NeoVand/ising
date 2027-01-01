@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.pressure_cosh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.axial_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

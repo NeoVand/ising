@@ -1,0 +1,4 @@
+'IsingCyclic.all_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.all_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Tail.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.few_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

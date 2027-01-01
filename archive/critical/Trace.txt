@@ -1,0 +1,8 @@
+'IsingCritical.trace_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.spectral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.bulk_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.bulk_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.axis_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.cubic_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCritical.heat_count' depends on axioms: [propext, Classical.choice, Quot.sound]

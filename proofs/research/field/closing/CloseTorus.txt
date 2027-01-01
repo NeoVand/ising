@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.advance_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.periodic_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

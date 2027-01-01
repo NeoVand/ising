@@ -1,0 +1,7 @@
+'WindingBand.data_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.trace_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.trace_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.trace_square' depends on axioms: [propext, Classical.choice, Quot.sound]

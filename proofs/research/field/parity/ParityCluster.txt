@@ -1,0 +1,6 @@
+'FieldParity.rep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.odd_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.at_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.pair_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.odd_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.spin_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

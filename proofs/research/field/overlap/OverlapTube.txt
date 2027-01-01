@@ -1,0 +1,2 @@
+'SpinOverlap.Amplitude.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Amplitude.holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.one_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.box_drop' depends on axioms: [propext, Classical.choice, Quot.sound]

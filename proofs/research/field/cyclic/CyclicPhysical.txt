@@ -1,0 +1,3 @@
+'IsingCyclic.Charts.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.point_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.physical' depends on axioms: [propext, Classical.choice, Quot.sound]

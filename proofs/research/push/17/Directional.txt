@@ -1,0 +1,7 @@
+'BulkBridge.length_smul' depends on axioms: [propext, Quot.sound]
+'BulkBridge.norm_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.on_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.norm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.norm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.norm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

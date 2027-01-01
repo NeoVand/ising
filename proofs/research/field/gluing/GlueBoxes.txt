@@ -1,0 +1,2 @@
+'FieldGlue.HasGeometry.packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Boxes.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]

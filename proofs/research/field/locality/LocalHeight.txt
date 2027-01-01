@@ -1,0 +1,2 @@
+'Pole.disk_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.disk_summable' depends on axioms: [propext, Classical.choice, Quot.sound]

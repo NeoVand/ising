@@ -1,0 +1,4 @@
+'FieldParity.Local.witness_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.distance' depends on axioms: [propext, Classical.choice, Quot.sound]

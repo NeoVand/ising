@@ -1,0 +1,9 @@
+Named proposals (deviation in standard errors):
+  Rosengren 1986: tanh K=(sqrt5-2)cos(pi/8): K=0.221658637, +802 sigma
+  Zhang 2007: e^{-2K}=golden ratio conj.: K=0.240605913, +3790257 sigma
+  K from sinh(2K)sinh(6K)=1 (naive star duality): K=0.240605913, +3790257 sigma
+Integer cubics a+bx+cx^2+dx^3 with a root within 2 sigma, by coefficient bound H:
+   v=tanh K [(10, 0), (20, 0), (40, 0), (80, 1)]
+   x=e^{-2K} [(10, 0), (20, 0), (40, 0), (80, 5)]
+   y=e^{-4K} [(10, 0), (20, 0), (40, 0), (80, 3)]
+   sinh 2K [(10, 0), (20, 0), (40, 0), (80, 6)]

@@ -1,0 +1,3 @@
+'DiagonalStrict.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.lower_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.upper_heat' depends on axioms: [propext, Classical.choice, Quot.sound]

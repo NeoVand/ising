@@ -1,0 +1,4 @@
+'DiagonalStrict.all_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.mass_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.far_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.body' depends on axioms: [propext, Classical.choice, Quot.sound]

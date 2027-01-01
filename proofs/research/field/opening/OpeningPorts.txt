@@ -1,0 +1,5 @@
+'Opening.part_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.signal_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.component_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.port_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.crossing_piece' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+ring of 4: ratio 0.974718499356  FK probability 0.974718499356
+2x2x3 torus (single transverse bonds): ratio 0.675823879232  FK probability 0.675823879231
+3x3 layer K=0.05: odd gap 2.78601, even gap 5.62803, even/(2 odd) = 1.0101 (>=1)
+3x3 layer K=0.1: odd gap 1.86127, even gap 3.87001, even/(2 odd) = 1.0396 (>=1)
+3x3 layer K=0.15: odd gap 1.20065, even gap 2.70340, even/(2 odd) = 1.1258 (>=1)
+3x3 layer K=0.2: odd gap 0.65117, even gap 1.86881, even/(2 odd) = 1.4350 (>=1)
+3x3 layer K=0.2217: odd gap 0.45067, even gap 1.63019, even/(2 odd) = 1.8086 (>=1)
+3x3 layer K=0.3: odd gap 0.06337, even gap 1.69590, even/(2 odd) = 13.3816 (>=1)
+ring of 8 K=0.2: even/(2 odd) = 1.0390
+ring of 8 K=0.4: even/(2 odd) = 2.0461
+ring of 8 K=0.6: even/(2 odd) = 289.4090
+K=0.08 h=0 n=4: p_n-P=3.587626e-05, dispersion (4, 4): exact/integral=1.0026, m=2.1774
+K=0.08 h=0 n=4: p_n-P=3.587626e-05, dispersion (5, 4): exact/integral=1.0027, m=2.1773
+K=0.11 h=0 n=4: p_n-P=1.500207e-04, dispersion (4, 4): exact/integral=1.0109, m=1.7091
+K=0.11 h=0 n=4: p_n-P=1.500207e-04, dispersion (5, 4): exact/integral=1.0112, m=1.7086
+K=0.14 h=0 n=4: p_n-P=4.989140e-04, dispersion (4, 4): exact/integral=1.0344, m=1.3030
+K=0.14 h=0 n=4: p_n-P=4.989140e-04, dispersion (5, 4): exact/integral=1.0344, m=1.3012

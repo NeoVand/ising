@@ -1,0 +1,1 @@
+'FieldParity.Local.Zero.minor_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

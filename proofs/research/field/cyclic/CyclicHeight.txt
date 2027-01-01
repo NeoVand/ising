@@ -1,0 +1,6 @@
+'IsingCyclic.one_le_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.OpenAt.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.height_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cost_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.spectrum_of_open' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldColor.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.lower_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.count' depends on axioms: [propext, Classical.choice, Quot.sound]

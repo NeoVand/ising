@@ -1,0 +1,8 @@
+'Spin.jet_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.sizeK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reference_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reference_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.ref_extra_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.first_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.uniform_row' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldTower.twoBox_from_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.twoBox_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.twoBox_from_deficits' depends on axioms: [propext, Classical.choice, Quot.sound]

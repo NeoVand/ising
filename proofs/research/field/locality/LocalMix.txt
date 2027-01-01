@@ -1,0 +1,6 @@
+'FieldParity.Local.gks₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.gks₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.large_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.spin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

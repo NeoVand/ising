@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.lift_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.lift_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

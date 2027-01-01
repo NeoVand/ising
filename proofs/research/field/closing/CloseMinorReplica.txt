@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.replica_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.replica_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.replica_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

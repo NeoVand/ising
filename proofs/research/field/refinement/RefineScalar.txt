@@ -1,0 +1,5 @@
+'MomentInterval.quad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.sharp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.ratio_le_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.sharp_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.sharp_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Spin.budget_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.odds_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.heat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.heat_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.residual_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.cov_step' depends on axioms: [propext, Classical.choice, Quot.sound]

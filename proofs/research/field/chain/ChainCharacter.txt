@@ -1,0 +1,6 @@
+'PeriodChain.finite_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.third_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.next_push' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Opening.open_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Agrees.mask' depends on axioms: [propext, Quot.sound]
+'Opening.Record.exception' depends on axioms: [propext, Classical.choice, Quot.sound]

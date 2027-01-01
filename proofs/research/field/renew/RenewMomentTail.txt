@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.component_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.bulk_size_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

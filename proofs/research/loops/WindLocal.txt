@@ -1,0 +1,5 @@
+'IsingWind.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.signed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

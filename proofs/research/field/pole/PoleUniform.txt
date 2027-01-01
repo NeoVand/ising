@@ -1,0 +1,3 @@
+'Pole.outer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.uniform_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.uniform_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]

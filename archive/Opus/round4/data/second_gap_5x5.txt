@@ -1,0 +1,4 @@
+cyl 1.1079376491690538 res 6.2e-10
+gap 0 0 2.699239836078 4.839353568674 res 1.1e-08
+$S/section2 .26 .3 5 5 9 2 1  489.45s user 5.58s system 724% cpu 1:08.37 total
+head -2  0.00s user 0.00s system 0% cpu 31.313 total

@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.torus_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.field_trial' depends on axioms: [propext, Classical.choice, Quot.sound]

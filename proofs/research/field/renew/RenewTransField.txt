@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.raised_log_rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.exterior_eq_raised' depends on axioms: [propext, Classical.choice, Quot.sound]

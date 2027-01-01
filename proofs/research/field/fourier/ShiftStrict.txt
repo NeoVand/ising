@@ -1,0 +1,3 @@
+'WindingBand.real_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.ratio_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.interval' depends on axioms: [propext, Classical.choice, Quot.sound]

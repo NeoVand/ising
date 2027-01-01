@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.seam_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_small' depends on axioms: [propext, Classical.choice, Quot.sound]

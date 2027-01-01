@@ -1,0 +1,4 @@
+'FieldGlue.Route.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Route.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.openMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

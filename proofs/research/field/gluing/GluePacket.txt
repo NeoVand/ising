@@ -1,0 +1,4 @@
+'FieldGlue.Geometry.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Geometry.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Geometry.catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Geometry.packet' depends on axioms: [propext, Classical.choice, Quot.sound]

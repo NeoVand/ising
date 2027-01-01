@@ -1,0 +1,5 @@
+p0=0.5 C=1 c=1.0: P(no cut in N), N=40,80,160,240: 1.336e-08 3.473e-16 2.346e-31 1.584e-46  rate per letter 0.4366
+p0=0.2 C=3 c=0.5: P(no cut in N), N=40,80,160,240: 7.033e-01 6.193e-01 4.801e-01 3.722e-01  rate per letter 0.0032
+p0=0.05 C=10 c=0.3: P(no cut in N), N=40,80,160,240: 9.500e-01 9.500e-01 9.500e-01 9.500e-01  rate per letter 0.0000
+uncoupled pair of layers: the lowest gap 1.3431 is doubled at zero momentum; the next level is min(second gap 1.5048, pair 2.6862).
+The proof correctly fails there: a patch monomial of copy 1 and one of copy 2 cannot be completed to one common marked cluster.

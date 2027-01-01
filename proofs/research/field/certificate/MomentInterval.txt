@@ -1,0 +1,4 @@
+'MomentInterval.perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.square_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]

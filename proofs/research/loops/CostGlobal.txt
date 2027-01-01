@@ -1,0 +1,8 @@
+'IsingCost.large_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.radial_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.radial_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.packing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.near_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.observed_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.approached_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.compact_rate' depends on axioms: [propext, Classical.choice, Quot.sound]

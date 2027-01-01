@@ -1,0 +1,26 @@
+# Build trees and the downloaded Lean toolchain
+/build/
+.lake/
+**/tmp/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.o
+*.olean
+*.ilean
+*.dylib
+*.so
+*.aux
+*.log
+*.fls
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.toc
+*.bbl
+*.blg
+*.zip
+*.tar.gz
+.env
+.env.*

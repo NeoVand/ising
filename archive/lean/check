@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+export PATH="$HOME/.elan/bin:$PATH"
+export LEAN_PATH="$PWD/.lake/build/lib/lean"
+for d in .lake/packages/*; do export LEAN_PATH="$LEAN_PATH:$PWD/$d/.lake/build/lib/lean"; done
+exec lean -j2 "$@"

@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.chart_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.crosses_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.weighted_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.shell_contract' depends on axioms: [propext, Classical.choice, Quot.sound]

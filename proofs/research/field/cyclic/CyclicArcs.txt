@@ -1,0 +1,6 @@
+'IsingCyclic.four_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Opposite.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Arc.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.compare_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.relative_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.compare_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

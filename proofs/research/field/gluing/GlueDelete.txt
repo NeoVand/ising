@@ -1,0 +1,3 @@
+'FieldGlue.pot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.keep_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.pot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

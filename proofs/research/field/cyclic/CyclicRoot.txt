@@ -1,0 +1,6 @@
+'IsingCyclic.all_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.unroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cuts_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cut_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

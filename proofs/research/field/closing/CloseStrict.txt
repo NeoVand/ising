@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.outside_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.outside_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

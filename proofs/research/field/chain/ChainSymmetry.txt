@@ -1,0 +1,6 @@
+'ShapeSymmetry.reflected_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.map_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.xz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.erase' depends on axioms: [propext, Classical.choice, Quot.sound]

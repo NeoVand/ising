@@ -1,0 +1,2 @@
+'FieldColor.specific' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.direct' depends on axioms: [propext, Classical.choice, Quot.sound]

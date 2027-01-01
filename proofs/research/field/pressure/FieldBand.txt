@@ -1,0 +1,5 @@
+'FieldBand.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.gap_except_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'Spin.axis_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.axial_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.axial_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.mass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.axial_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.bulk_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

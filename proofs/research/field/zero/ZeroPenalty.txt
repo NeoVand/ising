@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.mark_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.source_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.field_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]

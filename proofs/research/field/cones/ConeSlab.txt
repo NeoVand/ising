@@ -1,0 +1,3 @@
+'ConeMass.Slab.exits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Slab.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Slab.other' depends on axioms: [propext, Classical.choice, Quot.sound]

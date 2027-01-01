@@ -1,0 +1,5 @@
+'SpinVisibility.line_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinVisibility.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinVisibility.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinVisibility.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinVisibility.silent' depends on axioms: [propext, Classical.choice, Quot.sound]

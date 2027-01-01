@@ -1,0 +1,5 @@
+'FieldParity.Local.pair_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.split_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.switch_pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.switch_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

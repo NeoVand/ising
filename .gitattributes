@@ -1,0 +1,10 @@
+# Preserve the exact byte streams covered by the supplementary manifests.
+* text=auto eol=lf
+proofs/** -text
+numerics/** -text
+*.csv -text
+*.pdf binary
+*.png binary
+archive/** linguist-vendored
+proofs/**/*.txt linguist-generated
+numerics/**/*.csv linguist-generated

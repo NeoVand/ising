@@ -1,0 +1,7 @@
+'FieldGlue.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.seam_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.mean_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.fac_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

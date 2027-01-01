@@ -1,0 +1,6 @@
+'Spin.bulk_cov_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.width_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.tube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.sum_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.fourier_tube' depends on axioms: [propext, Classical.choice, Quot.sound]

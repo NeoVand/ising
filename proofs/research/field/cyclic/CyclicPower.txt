@@ -1,0 +1,4 @@
+'IsingCyclic.aug_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.no_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

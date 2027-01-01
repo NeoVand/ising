@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.contact_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]

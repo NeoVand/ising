@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.partition_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.trace_slope' depends on axioms: [propext, Classical.choice, Quot.sound]

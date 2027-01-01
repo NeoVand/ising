@@ -1,0 +1,5 @@
+'MomentInterval.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.tight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.iterate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.ground_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.tightened' depends on axioms: [propext, Classical.choice, Quot.sound]

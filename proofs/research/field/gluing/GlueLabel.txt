@@ -1,0 +1,3 @@
+'FieldGlue.Split.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.gate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

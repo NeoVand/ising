@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.parallel_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.weaken_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.avg_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.weaken_le' depends on axioms: [propext, Classical.choice, Quot.sound]

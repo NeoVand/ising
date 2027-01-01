@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.bulk_size_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.clipped_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

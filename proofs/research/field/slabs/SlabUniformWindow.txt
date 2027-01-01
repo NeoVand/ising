@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.local_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

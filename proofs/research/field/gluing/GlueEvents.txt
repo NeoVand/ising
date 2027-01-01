@@ -1,0 +1,5 @@
+'FieldGlue.Catalogue.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.tests_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Catalogue.event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Catalogue.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Catalogue.mass' depends on axioms: [propext, Classical.choice, Quot.sound]

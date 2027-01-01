@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.split_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.empty_tau' depends on axioms: [propext, Classical.choice, Quot.sound]

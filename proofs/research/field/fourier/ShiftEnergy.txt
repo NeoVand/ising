@@ -1,0 +1,4 @@
+'WindingBand.energy_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.rate_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Conclusion.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.physical_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

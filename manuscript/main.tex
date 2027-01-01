@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[textwidth=155mm,textheight=242mm,headheight=15pt,headsep=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,booktabs,graphicx,enumitem,microtype,xcolor,needspace,fancyhdr}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=.91]{helvet}
+\usepackage[font=small,labelfont=bf,labelsep=quad,figurename=Fig.]{caption}
+\usepackage{titlesec}
+\definecolor{link}{HTML}{144E79}
+\usepackage[colorlinks=true,allcolors=link,pdftitle={Finite-size pressure and the spin spectrum of the three-dimensional Ising model},pdfauthor={Mostafa Mohsenvand}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Finite-size pressure and the spin spectrum of the Ising model}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parskip}{.17em}
+\setlength{\parindent}{1.18em}
+\setlength{\textfloatsep}{13pt plus 4pt minus 3pt}
+\setlength{\intextsep}{12pt plus 3pt minus 3pt}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.07}
+\setlist{leftmargin=1.6em,parsep=.11em,itemsep=.12em}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\allowdisplaybreaks
+\emergencystretch=1.3em
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\titleformat{\section}{\large\bfseries}{\thesection.}{.54em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{11pt plus 3pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt}{3pt}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{sea}{HTML}{006860}
+\definecolor{rust}{HTML}{B34421}
+\definecolor{ink}{HTML}{1D3345}
+\definecolor{faint}{HTML}{DFE6E9}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\W}{\mathcal W}
+\newcommand{\B}{\mathcal B}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\cov}{\operatorname{Cov}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\pc}{p_{\mathrm{cyl},n}}
+\newcommand{\Dif}{\mathbin{\triangle}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\e}{\mathrm e}
+\newcommand{\NN}{\mathcal N}
+\newcommand{\TT}{\mathbb T}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{20}{23}\selectfont\bfseries Finite-size pressure and the spin spectrum\\of the three-dimensional Ising model\par}
+\vspace{9pt}
+{\large Mostafa \textquoteleft Neo\textquoteright{} Mohsenvand\par}
+\smallskip
+{\small Massachusetts Institute of Technology, Cambridge, MA, USA\\
+Correspondence: \href{mailto:mmv@mit.edu}{mmv@mit.edu}}
+\end{center}
+\begingroup\leftskip=1em\rightskip=1em
+\noindent\textbf{Abstract.}
+How much of a finite-volume pressure can be read from spin correlations?
+For the nearest-neighbour cubic Ising ferromagnet in a positive field or
+above the zero-field critical temperature, we derive the leading pressure
+excess on a periodic cube of side $n$. It is asymptotic to
+$3\sqrt{\det H}\,\e^{-mn}/(2\pi n^2)$, where $m$ is the axial mass and
+$H$ the transverse Hessian of the inverse correlation length. The spin
+amplitude cancels. Exchanging the continuations of winding components
+at a common straight segment determines the multiplicity of the
+contributing transfer levels. At zero field a single free cube bounds
+both mass and transfer gap, even when the mass vanishes. For free slabs
+in the disordered phase we locate the crossover between decay at twice
+the mass and a competing contribution from an exponentially small field.
+Conversely, plane correlations through separation $N$, as functions of
+the field, give a uniform pressure error below $1/[2(N+1)^2]$.
+At high field we sum all return lengths at each fixed excess order in
+the activity and isolate a second spin excitation. The motion of separated
+pairs has a rescaled limit expressible through two complete elliptic
+integrals, with an inverse-logarithmic singularity. For each
+positive coupling, outside at most countably many positive fields, the
+bulk plane correlations satisfy no linear recurrence with polynomial
+coefficients in the separation.\par
+\smallskip
+\noindent\textbf{Keywords}\quad Ising model, finite-size effects, random currents, transfer matrix\par
+\endgroup
+\input{results}
+\input{comparison}
+\input{opening}
+\input{exchange}
+\input{spectrum}
+\input{slab}
+\input{endpoint}
+\input{kernel}
+\input{bound}
+\input{pairs}
+\input{motion}
+\input{end}
+\input{refs}
+\end{document}
+

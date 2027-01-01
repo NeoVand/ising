@@ -1,0 +1,6 @@
+'IsingCost.Nets.mult_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Nets.mult_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Nets.finite_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Nets.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Nets.components' depends on axioms: [propext, Classical.choice, Quot.sound]

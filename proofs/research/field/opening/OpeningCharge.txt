@@ -1,0 +1,4 @@
+'Opening.Same.seam' depends on axioms: [propext, Quot.sound]
+'Opening.splice_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.splice_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.fixed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

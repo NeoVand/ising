@@ -1,0 +1,2 @@
+'DiagonalStrict.lift_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.protected_windings' depends on axioms: [propext, Classical.choice, Quot.sound]

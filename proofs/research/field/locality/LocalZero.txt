@@ -1,0 +1,5 @@
+'FieldParity.Local.marked_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.finite_below_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.sum_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.cube_exhausts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.summable_components' depends on axioms: [propext, Classical.choice, Quot.sound]

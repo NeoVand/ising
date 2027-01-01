@@ -1,0 +1,2 @@
+'Pole.LawSeries.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.LawSeries.origin' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.finite_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.cylinder_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

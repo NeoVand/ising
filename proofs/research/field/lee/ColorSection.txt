@@ -1,0 +1,4 @@
+'FieldColor.perron_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.column_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.rectangular_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.section_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

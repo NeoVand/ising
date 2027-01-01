@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.Certificate.torus_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.window_uniform_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.torusC_limit_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

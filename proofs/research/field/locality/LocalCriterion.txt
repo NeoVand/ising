@@ -1,0 +1,3 @@
+'FieldParity.Local.shell_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.contact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.subinverse' depends on axioms: [propext, Classical.choice, Quot.sound]

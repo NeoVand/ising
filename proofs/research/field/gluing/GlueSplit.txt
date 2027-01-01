@@ -1,0 +1,8 @@
+'FieldGlue.Split.at_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.at_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.at_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.at_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.at_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.paste_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.paste_out' depends on axioms: [propext, Classical.choice, Quot.sound]

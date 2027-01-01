@@ -1,0 +1,5 @@
+'FieldParity.Local.finite_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.cube_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.physical_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.from_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]

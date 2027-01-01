@@ -1,0 +1,3 @@
+'WindingBand.principal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Result.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.simple_origin' depends on axioms: [propext, Classical.choice, Quot.sound]

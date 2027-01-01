@@ -1,0 +1,5 @@
+'IsingCyclic.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.needs_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cover_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.cover_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]

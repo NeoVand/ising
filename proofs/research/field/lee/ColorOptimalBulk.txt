@@ -1,0 +1,4 @@
+'FieldColor.absolute_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.sharp_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.sharp_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.sharp_cube' depends on axioms: [propext, Classical.choice, Quot.sound]

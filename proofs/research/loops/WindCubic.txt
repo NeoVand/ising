@@ -1,0 +1,8 @@
+'IsingWind.Flat.reduce_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.reduce_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.cubic_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.double_family' depends on axioms: [propext, Quot.sound]
+'IsingWind.Flat.cubic_stage' depends on axioms: [propext, Classical.choice, Quot.sound]

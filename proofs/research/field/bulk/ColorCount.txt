@@ -1,0 +1,3 @@
+'WindingBand.count_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.moment_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Result.count' depends on axioms: [propext, Classical.choice, Quot.sound]

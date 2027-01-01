@@ -1,0 +1,96 @@
+
+\subsection{A uniform error from the same plane data}
+For pressure alone a different choice of weights improves the uniform
+bound. The inputs in this comparison are functions of the applied field.
+They are not a finite list of numbers measured at a single field.
+
+\begin{cor}[A quadratic pressure bound]\label{cor:quad}
+For $N\ge1$, the plane sums $F_b(0),\ldots,F_b(N)$ at fields $b>h$
+determine a lower estimate $P_N(h)$ satisfying, for every $K>0$ and $h\ge0$,
+\begin{equation}\label{eq:double}
+ 0\le p(h)-P_N(h)\le
+ \min\left\{\frac{\e^{-2(N+1)h}}{N+1},
+             \frac{\sup_{r\ge0}r^2/\cosh^2 r}{(N+1)^2}\right\}.
+\end{equation}
+The numerator in the second bound is less than $1/2$.
+\end{cor}
+\begin{proof}
+At field $b>0$, $a_t$ are moments of a probability measure $\nu_b$ on
+$[0,\rho]$, $\rho=\e^{-2b}$. Indeed the cylinder spin measures are supported
+there by the finite field bound. Take a weak limit using convergence of
+each moment. Then $\chi/F(0)=\int(2/(1-x)-1)\dd\nu_b(x)$.
+
+Put $d=N+1$, $u=\operatorname{arcosh}(2/\rho-1)$ and
+$\delta=1/\cosh(du)$. With $T_d$ the Chebyshev polynomial, the function
+\[
+ L_N(x)=\frac{1-\delta T_d(2x/\rho-1)}{(1+\delta)(1-x)}
+\]
+is a polynomial of degree $N$ since its numerator vanishes at one.
+On the support of $\nu_b$,
+$0\le1-(1-x)L_N(x)\le2\delta/(1+\delta)$.
+Consequently $\chi_L=F(0)\int(2L_N-1)\dd\nu_b$ is computable from the
+given moments and
+\[
+ 0\le\chi-\chi_L\le\frac{2(\chi+F(0))}{1+\cosh(du)}
+ \le\frac{4\chi}{1+\cosh(du)} .
+\]
+Use $\max(\chi_N,\chi_L)$ in the pressure integral of
+\eqref{eq:quadrature}. The first bound persists. For the second,
+$b=\log\cosh(u/2)\le u^2/8$ gives
+\[
+ (b-h)(\chi-\chi_L)\le \frac{\chi}{d^2}
+ \frac{(du/2)^2}{\cosh^2(du/2)}.
+\]
+The integral of $\chi$ over positive fields is at most one. Finally
+$\cosh r\ge1+r^2/2\ge\sqrt2 r$ with strict combined inequality,
+and the continuous quotient vanishes at infinity.
+\end{proof}
+
+A simple baseline is useful here. Log convexity of $F(t)$ gives a
+geometric continuation with ratio $r_N=F(N)/F(N-1)$ after the last
+measured plane. It gives another lower bound, which can be included in
+the maximum in \eqref{eq:double}. In fact this continuation dominates
+the return truncation alone. Write $\tilde a_t$ for the continued
+moments. For $t>N$ and $1\le l\le N$,
+$\tilde a_{t-l}/\tilde a_t\le a_{N-l}/a_N$ by nondecreasing ratios.
+Hence $\sum_{l\le N}j_l\tilde a_{t-l}\le\tilde a_t$. Induction compares
+all coefficients with those of $1/(1-J_N)$.
+The advantage of the return sequence is its common interpretation for
+the mass and pressure and the cancellation of low orders proved above.
+
+One can make the best lower bound for this moment information precise.
+Minimize $\int(2/(1-x)-1)\dd\nu$ over probabilities on $[0,\rho]$ with
+the prescribed first $N$ moments. The feasible moment and objective
+vectors form the compact convex hull of the continuous curve
+$(x,\ldots,x^N,2/(1-x)-1)$. Carath\'eodory's theorem therefore reduces
+the minimum to at most $N+2$ atoms. It dominates both the polynomial and
+geometric lower bounds after normalization, since every feasible measure
+has log-convex moments. Multiplying the minimum by $F(0)$ gives a further
+admissible integrand in \eqref{eq:double}. Its measurability follows by
+compactness on each closed field interval away from zero, taking limits
+of minimizing atomic representations. The optimization uses only positivity
+and spectral support. Additional Ising constraints might exclude an extremizer.
+
+\begin{table}[htb]
+\centering\small
+\caption{Susceptibility errors on a $3\times3$ periodic cylinder at $K=0.18$ from plane sums through $N=4$. The entries are absolute errors for $\chi$ before field integration, rounded to three significant figures}\label{tab:planes}
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+Field & Direct sum & Return series & Geometric tail & Chebyshev bound\\
+\midrule
+$0.04$ & $8.11\times 10^{-2}$ & $8.97\times 10^{-6}$ & $8.63\times 10^{-6}$ & $3.15\times 10^{-1}$\\
+$0.10$ & $1.35\times 10^{-2}$ & $5.27\times 10^{-6}$ & $4.64\times 10^{-6}$ & $9.06\times 10^{-3}$\\
+$0.25$ & $1.23\times 10^{-4}$ & $1.24\times 10^{-8}$ & $1.10\times 10^{-8}$ & $1.03\times 10^{-3}$\\
+$0.50$ & $5.91\times 10^{-7}$ & $1.05\times 10^{-12}$ & $9.94\times 10^{-13}$ & $3.07\times 10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:planes} illustrates the distinction between a uniform error
+guarantee and accuracy on a particular cylinder. The geometric continuation
+is best among these four estimates in the displayed examples. We used
+72-digit arithmetic in the 26-dimensional symmetry subspace and compared
+the directly summed susceptibility to a centered second difference of
+the cylinder pressure with field step $10^{-15}$. They agreed to within
+$10^{-26}$. This calculation is a diagnostic for the recurrence, with
+no precision claim for the corresponding bulk pressure.

@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.positive_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Control.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

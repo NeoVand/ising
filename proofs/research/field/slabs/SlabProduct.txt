@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.slab_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.many_tilted' depends on axioms: [propext, Classical.choice, Quot.sound]

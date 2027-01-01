@@ -1,0 +1,5 @@
+'FieldTower.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.from_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.field_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

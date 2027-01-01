@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.neutral_on_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.visits_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.half_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.half_far' depends on axioms: [propext, Classical.choice, Quot.sound]

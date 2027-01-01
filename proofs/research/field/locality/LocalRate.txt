@@ -1,0 +1,4 @@
+'FieldParity.Local.positive_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.global_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.taxicab_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

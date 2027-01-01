@@ -1,0 +1,4 @@
+'Spin.bulk_spectral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.bulk_band_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.physical_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.tower_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.marked_odd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.compare_at_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.compare_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.compare_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

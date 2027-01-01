@@ -1,0 +1,4 @@
+'FieldColor.cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]

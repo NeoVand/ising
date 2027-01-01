@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.trial_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.finite_field_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

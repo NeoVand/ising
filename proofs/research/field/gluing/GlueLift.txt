@@ -1,0 +1,4 @@
+'FieldGlue.Box.sheet_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.Lift.bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.Lift.winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.Lift.ring' depends on axioms: [propext, Classical.choice, Quot.sound]

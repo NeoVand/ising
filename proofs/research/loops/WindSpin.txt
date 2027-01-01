@@ -1,0 +1,5 @@
+'IsingWind.read_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Separator.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.row_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.shell_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.shell_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

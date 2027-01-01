@@ -1,0 +1,7 @@
+'FieldGlue.aligned' depends on axioms: [propext, Quot.sound]
+'FieldGlue.around' depends on axioms: [propext, Quot.sound]
+'FieldGlue.stays_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.connects_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.bd_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.bd_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.even_glue' depends on axioms: [propext, Classical.choice, Quot.sound]

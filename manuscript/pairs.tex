@@ -1,0 +1,180 @@
+\section{Summing return lengths and a second spin pole}\label{sec:pairs}
+There is a consequence of the preceding calculation for the spectrum.
+At high field it is possible to sum \emph{all} lengths at any fixed number
+of powers above the first nonzero term in \eqref{eq:leadingReturns}.
+This also locates a second excitation in the zero-momentum spin measure.
+Bound states of transfer operators have been studied, for example, in
+\cite{Schor,Minlos,SO}. Here $K>0$ is fixed and the large parameter is the
+field. The assertion concerns the part of the spectrum observed by the
+plane spin.
+
+Set $\alpha=f^2$, $\beta=f^2(1+f)$, and
+\[
+ D_k(w)=(1-\beta w)^{k+1}(1-\alpha w)^{\max(k-1,0)},\qquad
+ \mathcal R(w,z)=\sum_{l\ge0}\frac{j_{l+2}(z)}{z^{2l+5}}w^l .
+\]
+Thus $J(s)=j_1s+z^5s^2\mathcal R(z^2s,z)$. Let $\nu$ be the probability
+measure with moments $a_t$ from Section~\ref{sec:kernel}.
+
+\begin{thm}[Return lengths and the second atom]\label{th:pair}
+In the bulk and on every periodic square cylinder of width at least three,
+\begin{equation}\label{eq:rational}
+ \mathcal R(w,z)=\sum_{k\ge0}
+ \frac{P_k(w)}{D_k(w)}z^k,\qquad
+ \deg P_k\le d_k=\max(k,3k-3).
+\end{equation}
+The polynomials can depend on the width. They coincide with the bulk
+polynomials once $n\ge d_k+k+5$.
+On each compact subset of $\mathbb C\setminus\{\alpha^{-1},\beta^{-1}\}$
+the right side converges for sufficiently small $|z|$, uniformly in
+width. It continues the series initially defined at $w=0$.
+
+For small positive $z$ the two largest support points of $\nu$ are
+isolated atoms. In the bulk the first is $\e^{-m_h}$. The second, denoted
+by $\rho_{\rm pair}$, satisfies
+\begin{equation}\label{eq:pair}
+ \rho_{\rm pair}=\beta z^2(1+O_K(z)),\qquad
+ \nu(\{\rho_{\rm pair}\})=8 f^4(1+f) z^3(1+O_K(z)).
+\end{equation}
+In particular, for $m_{\rm pair}=-\log\rho_{\rm pair}$,
+$2m_h-m_{\rm pair}=4K+O_K(z)$. The same statements hold uniformly on
+the cylinders with $m_h$ replaced by $g_n$.
+\end{thm}
+
+\begin{proof}
+Use the notation of Proposition~\ref{prop:orders}. Restrict throughout to
+functions invariant under translations and the symmetries of the square.
+All matrices in the next paragraph have fixed finite width. For analytic
+continuation use the bilinear extension of the real scalar product.
+The projection $Q$ is analytic at zero. Indeed its only apparent singularity
+is division by $\operatorname{Var}_\pi D$, and the covariance in the
+numerator vanishes at zero. Its limiting action subtracts the affine
+function of $D$ matching a function on the empty set and all singletons.
+
+Put $B=QPQ/z^2$, $d=QPD/z^2$ and
+$\ell(G)=\av{d,G}_\pi/(z\operatorname{Var}_\pi D)$.
+These are analytic at zero. For $B,d$ this follows from the pointwise
+expansion in Proposition~\ref{prop:orders} and boundedness of $Q$.
+For $\ell$, subtract from $G$ its affine interpolant on the empty set
+and singletons, which does not affect the numerator. The remaining
+configurations have total weight of order $z^2$. Consequently
+\begin{equation}\label{eq:res}
+ \mathcal R(w,z)=\ell\big((I-wB)^{-1}d\big).
+\end{equation}
+
+For $G_*=Q(0)G$ the first potentially nonzero contributions in $PG_*$
+come from pairs. Applying $Q(0)$ leaves just the quadratic part,
+\[
+ (B(0)G)(X)=
+ \sum_{i<j} f^2(1+f)^{\one_{\{i\sim j\}}}
+ G_*(\{i,j\})\one_{\{i,j\}\subset X}.
+\]
+Here the final indicator means that both sites belong to $X$. Replacing
+$Q(0)G$ by $Q(z)G$ in the calculation introduces no contribution at this
+order, since $Q(z)P(z)$ on invariant functions is already $O_n(z^2)$.
+On sums of pair monomials over symmetry orbits this limiting map is
+diagonal, with eigenvalues $\alpha$ for non-neighbours and $\beta$ for
+neighbours. Its image is spanned by those sums, so the remaining
+eigenvalues are semisimple zeros. In particular $\beta$ is simple,
+because both orientations of a transverse edge belong to one orbit.
+
+For $\gamma=0,\alpha,\beta$ let $\Pi_\gamma$ be the analytic spectral
+projection defined by a small contour about $\gamma$, at fixed width.
+Write $u_\gamma=\Pi_\gamma d$, $T_\gamma=(B-\gamma I)\Pi_\gamma$.
+These projections are orthogonal for real positive $z$, and
+$T_\gamma=O_n(z)$ entrywise by semisimplicity. The contribution of this
+group to \eqref{eq:res} is
+\begin{equation}\label{eq:clusters}
+ \sum_{j\ge0}\frac{w^j}{(1-\gamma w)^{j+1}}
+ \frac{\av{u_\gamma,T_\gamma^j u_\gamma}_\pi}
+      {z\operatorname{Var}_\pi D}.
+\end{equation}
+The scalar factor is $O_n(z^{j+s_\gamma})$ with
+$s_\beta=0$, $s_\alpha=2$, $s_0=3$. To see the extra powers,
+$d(0)=2f^3 E$, so $u_\alpha,u_0$ vanish at zero. Both lie in the image
+of $Q$, where an entrywise bounded invariant vector has norm $O_n(z)$
+by affine interpolation. Moreover $u_0/z$ at zero lies in
+$\ker B(0)\cap\operatorname{im} Q(0)$, hence vanishes on all configurations
+with at most two sites. Subtracting its affine interpolant on the vacuum
+and singletons at each $z$ shows that $\|u_0/z\|_2=O_n(z^{3/2})$.
+Finally the operator norm of $T_\gamma$ is $O_n(z)$ by self-adjointness
+and the entrywise estimate. These real bounds give the vanishing Taylor
+coefficients by analyticity.
+
+At order $k$ this leaves proper partial fractions at $\beta^{-1}$ and
+$\alpha^{-1}$ of orders at most $k+1$ and $\max(k-1,0)$, respectively.
+The polynomial part has degree at most $k-3$ and is absent for $k<3$.
+Clearing $D_k$ proves the stated degree bound.
+
+To pass to the bulk, Proposition~\ref{prop:orders} bounds $\mathcal R$
+uniformly on a fixed small bidisk. Thus the coefficients of $P_k$ are
+bounded by $C^{k+1}$, by Cauchy's estimate there on clearing the
+denominator and using the degree bound. Each numerator is determined by
+the first $d_k+1$ length coefficients at that order. For length $l+2$
+the needed order after dividing by $(zf)^{l+2}$ is $l+3+k$. Thus
+$n\ge d_k+k+5$ suffices by the support argument of
+Proposition~\ref{prop:orders}. The polynomial bound proves
+normal convergence in \eqref{eq:rational} on the indicated compact sets
+for small enough $|z|$. In particular no uniform perturbation estimate
+on the dimension of the layer space is required.
+
+\subsection*{Continuation through the first exceptional point}
+Fix $\beta^{-1}<R_*<\alpha^{-1}$ and a small circle around
+$c=\beta^{-1}$ inside $|w|<R_*$. At $z=0$,
+$\mathcal R(w,0)=B_0/(1-\beta w)$ with $B_0=8 f^6(1+f)$.
+Let $b_j(z)$ denote the coefficient of $(w-c)^{-j}$ in the Laurent
+expansion on a narrow annulus about the circle, $j\ge1$. They are
+analytic on a common small disk in $z$ and $b_1(0)=-B_0/\beta\ne0$.
+For each fixed finite width and sufficiently small $|z|$,
+\eqref{eq:res} has just one simple pole inside the circle, by simplicity
+of $\beta$ and the nonzero residue. Hence
+\[
+ b_j b_1^{\,j-2}=b_2^{\,j-1}\qquad(j\ge3).
+\]
+The identity theorem extends these relations to the common disk.
+Uniform convergence on the circle passes them to the bulk.
+Shrinking that disk uniformly keeps $b_1$ away from zero and
+$|b_2/b_1|$ smaller than the circle radius. Summing the negative Laurent
+part shows that throughout $|w|\le R_*$
+\[
+ \mathcal R(w,z)=\frac{B_*(z)}{1-w/r(z)}+G(w,z),\quad
+ r(z)=c+b_2/b_1,\quad B_*(z)=-b_1/r(z).
+\]
+The remainder is analytic and uniformly bounded there by the annulus
+bounds and the maximum principle. This step controls a possible splitting
+of the pole in the transverse limit.
+
+\subsection*{Returning to the observed spin}
+Write $a=j_1/z=f+O_K(z)$. In the scaled variable $s=w/z^2$ the normalized
+plane series equals
+\[
+ \int\frac{\dd\nu(x)}{1-wx/z^2}
+ =\frac{z(1-w/r)}
+ {(z-aw-z^2w^2G)(1-w/r)-z^2w^2B_*}.
+\]
+Initially this is an identity near zero. The denominator tends uniformly
+to $-fw(1-\beta w)$. Apply Rouch\'e's theorem on disjoint small circles
+about zero and $c$ and on the outer boundary. These give exactly two
+simple zeros, both real by conjugation for positive activity.
+The first is $w_1=z/f+O_K(z^2)$. The second satisfies
+$w_2=r+z^2r^2 B_*/f+O_K(z^3)$. In particular the numerator does not cancel
+it. For positive activity these poles identify atoms at $z^2/w_i$ by
+Stieltjes inversion. The transform is real analytic on the intervening
+real intervals, so there is no other support above $z^2/R_*$.
+Equivalently, one can first read off the two atoms on the finite sections
+and pass to the weak limit using the uniform separation.
+The first atom is identified by \eqref{eq:radius} and the cylinder argument
+of Proposition~\ref{prop:orders}. For the second, divide the residue by
+$-w_2$. The derivative of the denominator at $w_2$ is $f+O_K(z)$, giving
+weight $z^3 B_0/f^2+O_K(z^4)$. This proves \eqref{eq:pair}.
+\end{proof}
+
+The two leading ratios are of different orders in the field activity.
+The second weight here is normalized by $F(0)$ and concerns zero transverse
+momentum. A level orthogonal to this spin could lie between the two.
+As a finite check, on the $3\times3$ section we computed 18 length
+coefficients at each of orders $k=0,1,2,3$ for $f=1,2,3$ by integer
+transfer series. After the $d_k+1$ coefficients that determine each
+numerator, all 174 further coefficient tests vanish upon clearing the
+denominator as in \eqref{eq:rational}.
+

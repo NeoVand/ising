@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.segments_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.segments' depends on axioms: [propext, Classical.choice, Quot.sound]

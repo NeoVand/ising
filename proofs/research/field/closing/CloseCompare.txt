@@ -1,0 +1,5 @@
+'FieldGlue.Close.Patch.buffer_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.compare_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Buffer.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Buffer.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.compare_window' depends on axioms: [propext, Classical.choice, Quot.sound]

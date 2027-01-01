@@ -1,0 +1,4 @@
+'FieldParity.Local.Renew.Alphabet.book' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.Alphabet.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.Alphabet.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.Alphabet.atom' depends on axioms: [propext, Classical.choice, Quot.sound]

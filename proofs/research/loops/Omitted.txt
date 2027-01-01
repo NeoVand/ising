@@ -1,0 +1,6 @@
+'IsingOmitted.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingOmitted.log_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingOmitted.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingOmitted.competition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingOmitted.outperform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingOmitted.worse' depends on axioms: [propext, Classical.choice, Quot.sound]

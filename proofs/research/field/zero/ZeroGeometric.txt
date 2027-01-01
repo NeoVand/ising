@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.from_large' depends on axioms: [propext, Classical.choice, Quot.sound]

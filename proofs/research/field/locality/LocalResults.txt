@@ -1,0 +1,3 @@
+'FieldParity.Local.thermal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.hamiltonian_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.hamiltonian_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.flat_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_lower_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_massless' depends on axioms: [propext, Classical.choice, Quot.sound]

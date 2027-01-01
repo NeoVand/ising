@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]

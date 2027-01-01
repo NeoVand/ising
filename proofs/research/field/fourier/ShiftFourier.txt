@@ -1,0 +1,4 @@
+'WindingBand.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.sector_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.trig_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

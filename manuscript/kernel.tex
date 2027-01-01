@@ -1,0 +1,214 @@
+\section{A scalar expansion for mass and pressure}\label{sec:kernel}
+The plane spin used in Section~\ref{sec:spec} gives another way to organize
+the sum over thicknesses. This time there is one scalar recurrence for
+both observables. We distinguish it from a formula in the couplings alone.
+
+In the bulk massive regime put $F(t)=\sum_{y\in\Z^2}C((y,t))$,
+$a_t=F(t)/F(0)$, and define
+\begin{equation}\label{eq:rec}
+ j_t=a_t-\sum_{l=1}^{t-1} j_l a_{t-l},\qquad
+ J(s)=\sum_{t\ge1}j_t s^t,\qquad J_N(s)=\sum_{t=1}^N j_t s^t .
+\end{equation}
+The use of parentheses distinguishes a plane sum from the free shell $F_R$.
+
+\begin{prop}[Plane sums]\label{prop:rec}
+The coefficients $j_t$ are nonnegative. With $R=\e^m$,
+\begin{equation}\label{eq:radius}
+ J(R)=1,\qquad R J'(R)=F(0)/A_{\rm sp},\qquad
+ \chi=F(0)\frac{1+J(1)}{1-J(1)} ,
+\end{equation}
+where $\chi=\sum_x C(x)$ and $A_{\rm sp}$ is defined in \eqref{eq:spin}.
+For $b>0$ let $\chi_N(b)$ use $J_N$ in the last expression at field $b$.
+Then for $h\ge0$ and any $K>0$,
+\begin{equation}\label{eq:quadrature}
+ 0\le p(h)-\left[3K+h+\int_h^\infty (b-h)\chi_N(b)\dd b\right]
+ \le\frac{\e^{-2(N+1)h}}{N+1}.
+\end{equation}
+\end{prop}
+\begin{proof}
+On a periodic cylinder $a_t$ is a moment $\av{v,B^t v}$ with $B$ the
+normalized transfer on the centered subspace and $v$ the unit centered
+zero-momentum spin vector. For the projection $Q=I-vv^*$, insert
+$vv^*+Q$ between successive factors and sort by first return to $v$.
+This gives $j_1=\av{v,Bv}$ and
+$j_t=\av{QBv,(QBQ)^{t-2}QBv}\ge0$ for $t\ge2$.
+Take the transverse limit at each fixed length using
+Lemma~\ref{lem:volume}. Equivalently, the sign is the reciprocal-series
+criterion for a log-convex moment sequence.
+
+As power series $\sum_{t\ge0}a_t s^t=1/(1-J(s))$.
+By \eqref{eq:oz} and the Gaussian summation of \eqref{eq:spin},
+$a_t R^t\to A_{\rm sp}/F(0)>0$. Let $s\uparrow R$. The series diverges,
+so $J(R)=1$ by monotone convergence. Multiplying by $1-s/R$ gives
+the limit $A_{\rm sp}/F(0)$ by Abel summation. Apply monotone convergence
+to $(J(R)-J(s))/(1-s/R)$ to obtain the derivative. Summing over both
+signs of the height gives the last equality of \eqref{eq:radius}.
+
+For $b>0$, $p''(b)=\chi(b)$ by differentiation on finite tori and
+locally uniform exponential convergence of the covariance sums. The
+aligned limit gives $p(b)-3K-b=O_K(\e^{-2b})$ and the derivative differs
+from one by the same order. Integrate twice and take $h\downarrow0$
+by monotone convergence if needed. At field $b$,
+\[
+ \frac{\chi-\chi_N}{\chi+F(0)}
+ =\frac{J(1)-J_N(1)}{1-J_N(1)}
+ \le R^{-N-1}.
+\]
+Indeed $1-J_N(1)\ge\sum_{t>N}j_t R^t$.
+We have $m_b\ge2b$ from the section bound and Theorem~\ref{th:period}.
+Also $\chi(b)\le1/b$ since every finite-volume susceptibility decreases
+with field by the component comparison and its integral from zero to $b$
+is a magnetization bounded by one. The diagonal variance decreases as
+well. Thus the pressure error is at most
+$\int_h^\infty 2\e^{-2(N+1)b}\dd b$, as claimed.
+\end{proof}
+
+Simply truncating the plane sum would use the same inputs. The recurrence
+retains every concatenation of returns of lengths up to $N$, so it improves
+that lower bound. Its gain in powers of the activity can be quantified.
+
+\begin{prop}[High-field orders]\label{prop:orders}
+Fix $K>0$ and put $z=\e^{-2h-12K}$, $f=\e^{4K}-1$. For $t\ge2$ the first nonzero term is
+\begin{equation}\label{eq:leadingReturns}
+ j_t=8 f^{2t+2}(1+f)^{t-1} z^{2t+1}+O_{K,t}(z^{2t+2}).
+\end{equation}
+The remainders are bounded by $D_K^t |z|^{2t+2}$ on a fixed small disk.
+For fixed $N\ge1$ the pressure error in \eqref{eq:quadrature} is
+\begin{equation}\label{eq:leadingPressure}
+ \frac{16 f^{2N+4}(1+f)^N}{(2N+4)^2}z^{2N+4}(1+O_{K,N}(z)),
+\end{equation}
+compared with order $z^{N+2}$ for truncation after $F(N)$.
+For some $C_K$ independent of $n\ge3$,
+\[
+ |g_n(h)-m_h|\le C_K(C_K z)^{n-1}
+\]
+for all sufficiently small positive $z$.
+\end{prop}
+
+\begin{proof}
+We first justify uniform analyticity. On a finite torus the physical
+fugacity is $\e^{12K}z$. In the multivariate Lee--Yang disk \cite{LY},
+view the spin polynomial as $a+b\zeta$ at the marked site, with other
+fugacities fixed in the unit disk. Then $|b/a|\le1$, so the local
+occupation $\zeta b/(a+\zeta b)$ is uniformly bounded on every smaller
+disk. Multiply all activities on a specified plane by a common auxiliary
+variable near one and differentiate the local occupation. Cauchy's
+estimate bounds $F(t)$ there, uniformly in the separation and volume.
+Normal families and the real positive limits give the analytic cylinder
+and bulk limits on a common disk about zero.
+
+At fixed $t$ take the axial period greater than $2t+2$ before extracting
+the leading term. Connected supports as in Proposition~\ref{prop:high}
+give $F(t)=4 f^t z^{t+1}+O(z^{t+2})$ since the only shortest path to
+the plane is straight. This includes $F(0)=4z+O(z^2)$.
+Cauchy's estimate gives $F(0)/(4z)=1+O_K(z)$ uniformly on a smaller
+disk, so the denominator after cancellation is bounded away from zero.
+Consequently $a_t/(zf)^t$ is analytic and bounded by $D^t$ on a fixed
+smaller disk by the maximum principle. The recurrence bounds
+$j_t/(zf)^t$ by $(2D)^t$ there.
+
+We calculate the vanishing order before passing to infinite width.
+Fix a transverse period $n\ge3$ and put $A=n^2$. A layer is a set $X$ of
+minus sites. Write $D(X)=|X|$ and $E(X)$ for its number of internal edges.
+In a diagonal gauge the transfer, up to an overall scalar, has entries
+\[
+ L(X,Y)=z^{D(Y)}(1+f)^{E(Y)+|X\cap Y|}.
+\]
+Use its positive right eigenvector $r$, normalized by $r(\varnothing)=1$.
+At zero activity this is a rank-one matrix with right eigenvector one,
+so $r(X)=1+O_n(z)$ is analytic for fixed width. The transition matrix
+$P(X,Y)=L(X,Y)r(Y)/(\lambda r(X))$ is reversible for
+$\pi(X)\propto z^{D(X)}(1+f)^{E(X)}r(X)^2$.
+
+On translation-invariant functions let $Q$ be orthogonal projection in
+$L^2(\pi)$ off the span of $1,D$. For any bounded such function $G$,
+\[
+ PG(X)=G(\varnothing)+z(A+f D(X))[G(\{0\})-G(\varnothing)]
+          +O_n(z^2\|G\|_\infty).
+\]
+The projection is bounded in supremum norm at fixed width because
+$\cov_\pi(D,G)=O_n(z\|G\|_\infty)$ and
+$\operatorname{Var}_\pi D=Az+O_n(z^2)$. Thus $QPQ$ has supremum norm
+$O_n(z^2)$ and by self-adjointness its $L^2$ operator norm has the same
+bound. Also $\|QG\|_2=O_n(z\|G\|_\infty)$, since an affine function of
+$D$ matches $G$ on the vacuum and every singleton, leaving probability
+$O_n(z^2)$.
+
+For the second-order terms set $a_i=1+f\one_{\{i\in X\}}$. The unnormalized
+conditional weights of a singleton $i$ and pair $i,j$ are respectively
+$za_i r(\{0\})$ and $z^2a_i a_j(1+f\one_{\{i\sim j\}})(1+O_n(z))$.
+After normalization the non-affine part of $PD$ at order two comes from
+$2f\sum_{i\sim j}a_i a_j$ with unordered edges. Indeed the unrestricted
+pair sum minus the square of the singleton sum leaves $-\sum_i a_i^2$,
+affine in $D$. For $PE$ the pair term is $(1+f)\sum_{i\sim j}a_i a_j$.
+It follows that in $L^2(\pi)$,
+\begin{align*}
+ QPD&=2f^3 z^2 QE+O_n(z^4),\\
+ QPQ(QE)&=f^2(1+f)z^2 QE+O_n(z^4),\\
+ \|QE\|_2^2&=2A(1+f)z^2+O_n(z^3).
+\end{align*}
+The second line uses $\cov_\pi(E,D)/\operatorname{Var}_\pi D=O_n(z)$
+when subtracting the affine projection of $E$. The third counts the
+$2A$ adjacent pairs. For the first two lines the pointwise $O_n(z^3)$
+remainders acquire one further power under $Q$.
+
+The centered plane spin is proportional to $D-\E_\pi D$. The return
+formula therefore reads
+\[
+ j_t=\frac{\av{QPD,(QPQ)^{t-2}QPD}_\pi}{\operatorname{Var}_\pi D}.
+\]
+Inserting the three estimates proves \eqref{eq:leadingReturns} at fixed
+width. Errors from repeated applications are controlled by
+$\|QPQ\|_2=O_n(z^2)$. The coefficient is independent of width.
+Use the uniform analytic bound on $j_t/(zf)^t$ and divide the remainder
+by $z^{t+2}$ on a smaller disk. The maximum principle gives the claimed
+geometric bound on remainders, also after the transverse limit.
+
+Now $\sum_{t\ge1}j_t(w/(zf))^t=w+O_K(z)$ uniformly for $|w|\le2$.
+There is one simple solution near $w=1$ with sum equal to one, analytic
+on a common smaller disk by the argument principle. For positive $z$
+it gives $m_h=\log(w/(zf))$ by \eqref{eq:radius}. On the cylinder it
+gives $g_n$ since the total plane spin sees the first excited rate.
+Indeed with Perron and first excited vectors $\psi_0,\psi_1$, set
+$u=\psi_1/\psi_0$ and write $S$ for the plane spin sum. Both
+$\|u\|_\infty S\pm u$ are increasing. Positive association on two
+layers with opposite sign choices gives
+$\rho_1^t\le\|u\|_\infty^2\cov(S_0,S_t)$, while the centered norm
+gives the reverse exponential rate.
+
+Take the infinite axial limit first. A connected support of degree $t+1+l$
+has at most $t+1+l$ sites, since repeated powers also consume degree.
+Such a support from the origin to plane
+$t$ has a spanning tree with at most $l$ transverse edges. At width
+$n>l+1$ it lifts with all induced edges unchanged, since an extra edge
+could close a transverse period only with at least $n-1$ transverse tree
+edges. Rooting at the origin gives the converse projection without
+multiplicity. Thus the normalized plane coefficients and the implicit
+root agree through degree $n-2$ with their bulk counterparts. Uniform
+analytic bounds on $\log w$ give the width estimate. For fixed $N$, \eqref{eq:leadingReturns} implies that the tail of
+$J(1)$ starts with $j_{N+1}$ to relative error $O_{K,N}(z)$. The
+susceptibility error is $2F(0)j_{N+1}(1+O_{K,N}(z))$ and
+$F(0)=4z+O_K(z^2)$. The unweighted susceptibility tail from both signs of height starts at
+$8f^{N+1}z^{N+2}$.
+Integration against $b-h$ divides a term $z^k$ by $4k^2$, giving
+\eqref{eq:leadingPressure}.
+\end{proof}
+
+In particular one family of terms at \emph{every} length sums explicitly.
+For $D_K|z|^2|s|<1$ with the constant increased if needed,
+\[
+ J(s)=j_1s+
+ \frac{8f^6(1+f)z^5s^2}{1-f^2(1+f)z^2s}
+ +\sum_{t\ge2}O(D_K^t|z|^{2t+2})s^t .
+\]
+A pole of the displayed rational part need not be a pole of the full
+series. For example, at $f=1$ the exact expansion from the occupation
+recursion of Proposition~\ref{prop:high} gives
+\[
+ m_h+\log z=-6z-25z^2-72z^3-\tfrac{857}{2}z^4+O(z^5).
+\]
+For this check, differentiate the occupation recursion by multiplying all
+activities at height $t$ by a common variable. Four times the derivative
+at one is $F(t)$. Each recursive step consumes a power of $z$, so an order
+ten computation is finite. Online Resource 1 gives the integer recursion
+and coefficient checks.

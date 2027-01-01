@@ -1,0 +1,4 @@
+'FieldParity.Local.bulk_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.shell_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.shell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.susceptibility_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

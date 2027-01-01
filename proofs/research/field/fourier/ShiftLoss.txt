@@ -1,0 +1,7 @@
+'WindingBand.small_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.linearize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.excess_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.excess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.small' depends on axioms: [propext, Classical.choice, Quot.sound]

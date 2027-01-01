@@ -1,0 +1,3 @@
+'FieldParity.labelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.count_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.component_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

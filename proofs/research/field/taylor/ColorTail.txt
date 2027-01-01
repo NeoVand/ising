@@ -1,0 +1,7 @@
+'ColorTail.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorTail.summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorTail.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorTail.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorTail.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorTail.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorTail.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

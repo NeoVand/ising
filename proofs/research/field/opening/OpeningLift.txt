@@ -1,0 +1,4 @@
+'Opening.Invariant.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Invariant.pin_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Invariant.pin_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Invariant.all' depends on axioms: [propext, Classical.choice, Quot.sound]

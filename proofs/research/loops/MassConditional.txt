@@ -1,0 +1,8 @@
+'Spin.gas_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.odds_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.gas_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.odds_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.gas_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.heat_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.gas_sum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.box_fkg' depends on axioms: [propext, Classical.choice, Quot.sound]

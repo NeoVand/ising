@@ -1,0 +1,5 @@
+'IsingFinish.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingFinish.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingFinish.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingFinish.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingFinish.relative' depends on axioms: [propext, Classical.choice, Quot.sound]

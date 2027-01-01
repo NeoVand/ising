@@ -1,0 +1,7 @@
+'IsingCost.collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.first_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Plan.exits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Plan.one_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Plan.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Plan.Partition.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Plan.Partition.good' depends on axioms: [propext, Classical.choice, Quot.sound]

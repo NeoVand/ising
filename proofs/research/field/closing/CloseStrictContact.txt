@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.remainder_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.susceptibility_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.first_moment_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldParity.Local.bulk_displace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_super' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_product' depends on axioms: [propext, Classical.choice, Quot.sound]

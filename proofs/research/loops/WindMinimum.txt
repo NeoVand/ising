@@ -1,0 +1,7 @@
+'IsingWind.Stage.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Stage.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Stage.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Stage.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Dilates.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.shape' depends on axioms: [propext, Classical.choice, Quot.sound]

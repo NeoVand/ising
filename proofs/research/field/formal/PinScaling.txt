@@ -1,0 +1,3 @@
+'HardPin.half_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.pinned_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]

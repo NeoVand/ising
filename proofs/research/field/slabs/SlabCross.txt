@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.many_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

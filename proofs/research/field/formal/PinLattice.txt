@@ -1,0 +1,2 @@
+'HardPin.periodic_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]

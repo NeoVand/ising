@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.tile_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.tile_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

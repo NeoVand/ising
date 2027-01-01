@@ -1,0 +1,5 @@
+'FieldParity.Local.tau_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.read_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.read_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.read_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

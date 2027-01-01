@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.link_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.crosses_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'WindingBand.seam_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.seam_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.seam_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.spin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.shiftedZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

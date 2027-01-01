@@ -1,0 +1,3 @@
+'ConeMass.admissible_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.select' depends on axioms: [propext, Classical.choice, Quot.sound]

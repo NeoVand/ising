@@ -1,0 +1,6 @@
+'FieldGlue.Close.touch_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.wall_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.apart_bonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Patch.buffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.lifted_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Buffer.subset' depends on axioms: [propext, Classical.choice, Quot.sound]

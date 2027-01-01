@@ -1,0 +1,4 @@
+'IsingWind.no_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.fixed_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.signature' depends on axioms: [propext, Classical.choice, Quot.sound]

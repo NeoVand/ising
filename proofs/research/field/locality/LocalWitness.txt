@@ -1,0 +1,3 @@
+'FieldParity.Local.finite_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.witnesses_open' depends on axioms: [propext, Classical.choice, Quot.sound]

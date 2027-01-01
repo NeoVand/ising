@@ -1,0 +1,2 @@
+'Pole.Origin.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.Origin.grid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'IsingCost.Bands.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Bands.band_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Bands.band_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Bands.hit_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Bands.force_bands' depends on axioms: [propext, Classical.choice, Quot.sound]

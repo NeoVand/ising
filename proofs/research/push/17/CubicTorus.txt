@@ -1,0 +1,5 @@
+'BulkBridge.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.odd' depends on axioms: [propext, Classical.choice, Quot.sound]

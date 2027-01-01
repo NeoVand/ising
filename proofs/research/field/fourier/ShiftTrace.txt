@@ -1,0 +1,4 @@
+'WindingBand.unshifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.shift_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.twisted_markov' depends on axioms: [propext, Classical.choice, Quot.sound]

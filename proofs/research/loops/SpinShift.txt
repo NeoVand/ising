@@ -1,0 +1,8 @@
+'Spin.move_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.spin_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.step_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.kernel_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.coef_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pack_read_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.transition_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.ising_band' depends on axioms: [propext, Classical.choice, Quot.sound]

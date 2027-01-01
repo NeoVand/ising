@@ -1,0 +1,2 @@
+'ConeMass.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldParity.Local.Renew.Cuts.injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.Cuts.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.ends_of_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

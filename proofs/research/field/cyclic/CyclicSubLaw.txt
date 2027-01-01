@@ -1,0 +1,5 @@
+'IsingCyclic.high_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.OpenEndpoints.each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.OpenEndpoints.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.OpenEndpoints.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.OpenEndpoints.sublaw' depends on axioms: [propext, Classical.choice, Quot.sound]

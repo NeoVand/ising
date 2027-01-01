@@ -1,0 +1,186 @@
+\section{Exchanging continuations}\label{sec:splice}
+The key comparison concerns the \emph{absolute} mass at two lengths.
+We work directly with individual rings, summed over shifts. No start
+point along a ring is marked.
+
+\begin{prop}[Two lengths and large momenta]\label{prop:splice}
+For the short length $t$ of Section~\ref{sec:local},
+\begin{align}
+ \sup_q|Y_q(t)^2-Y_q(2t)|&\longrightarrow0,\label{eq:splice}\\
+ \lim_{B\to\infty}\limsup_{n\to\infty}
+ \ \sup_{|q|\sqrt t>B}Y_q(t)&=0.\label{eq:uv}
+\end{align}
+\end{prop}
+
+\subsection{Where can one cut?}
+Choose an integer $L$ large but fixed as $n\to\infty$. On the circle of
+$t$ layers use a deterministic grid of cuts with spacings between $10L$
+and $12L$, away from the labelled seam by at least $4L$. A straight
+segment at a grid cut means that throughout the $L$ layers on each side
+there is exactly one vertex per layer of the specified ring, at a common
+transverse position, with odd axial bonds between successive layers.
+All tests concern only the specified component. Other components in the
+original current have already been summed out.
+
+Consider either an ordered pair of length-$t$ rings or one length-$2t$
+ring. Fold their layer counts onto the same $t$-circle by addition and
+write $a_i$ for the resulting population. A cut $j$ is eligible if both
+segments there are straight and
+\[
+ W_j^*=\sum_{i\bmod t}a_i\e^{-\alpha d_t(i,j)}\le H_*,
+\]
+where $\alpha>0$ is less than one eighth of the locality exponent.
+For the long ring the two tested cuts are $j$ and $j+t$. Counting both
+halves together makes this restriction invariant under the coming exchange.
+
+\begin{lem}[Availability]\label{lem:plant}
+Given $\eta>0$, there is $H_*$ such that for every sufficiently large
+fixed $L$ the upper limit of the mass without an eligible cut is at most
+$\eta$ under either $\mu_t\otimes\mu_t$ or $\mu_{2t}$, summed over shifts.
+For a single length-$t$ ring the same conclusion holds for fewer than
+$\delta t$ eligible cuts, for some $\delta>0$ depending on $\eta,L$.
+In this last assertion use its own population and a single segment.
+For a single ring the same conclusion holds when a success is defined
+by the union of the two central patterns in Fig.~\ref{fig:splice}b.
+\end{lem}
+\begin{proof}
+At a trial centre require regularity from Lemma~\ref{lem:cut} and
+diameter at most $2BL$ in the window of radius $2L$, separately at
+each segment being tested. For either measure the integrated fraction
+of failures is at most $C M/D+C_D\e^{-c_D L}+o(1)$. Indeed the masses
+are bounded by \eqref{eq:envelope}, the exceptional size tail is negligible,
+and axial translation invariance makes the expected fraction on the
+fixed grid equal to the expected fraction on all cuts. The same reasoning
+applies separately to each member of a pair and each half of the folded
+profile. Choose $D$ large, then $L$ large. Outside mass less than $\eta/2$,
+at least half the grid positions pass both tests. At each such centre
+$W_j^*\le H_*-3$ for an $H_*$ depending only on $D,\alpha$ by summing
+the linear population bounds. For the folded profile use the two original
+centres, since the folded distance is the smaller of their distances.
+
+Here is an explicit modification at one passing centre. Keep all crossing
+bonds at the two outer faces of its radius-$2L$ window and all data outside.
+Erase the interior, including bonds within each face layer. In each face
+layer join all retained endpoints and a chosen common vertical column by
+a lattice tree in a square of side $O_D(L)$. Choose the column through the
+first incoming endpoint in a fixed ordering. The exterior flux into each
+face is odd. Connect the two trees by a straight odd column and prescribe
+the unique edge parities on each tree that restore even degrees, working
+from its leaves. An even tree edge is positive even. For the alternate
+central pattern add a single horizontal even leaf. Each exterior piece
+meets a retained bond, so the output remains one connected ring with
+the same shift. For a pair perform the modification at both positions.
+The cost and the number of inverse choices at a specified position
+are bounded by a constant $C_{D,L}$. Indeed all modified vertices lie
+within bounded distance of a retained endpoint, there are three edge
+states, and changing a vertex of a deletion set changes its log ratio
+by at most $6K+h$. This last bound follows by isolating the vertex.
+The ratios of nonzero internal factors are bounded as well.
+
+The new middle layers have minimal population, apart from the possible
+extra leaf. The two face trees add $O_D(L^2)$ sites at distance $2L-O(1)$.
+With the slack above (increased by a fixed constant for paired leaves
+if necessary) the output passes the threshold $H_*-1$. At all other
+grid positions $W_i^*$ changes by less than one, by spacing and exponential
+decay. No other straight-pattern test changes. If an input has fewer than
+$\delta t$ successes at $H_*$, an output has at most $\delta t+1$
+possible modified positions among successes at $H_*-1$. Comparing the
+at least $c_Lt$ forward choices with the inverse count bounds the remaining
+bad mass by $C'_{D,L}(\delta+1/t)$ times the total mass. Take $\delta$
+small after fixing $L$. No size restriction is imposed on the outputs.
+\end{proof}
+
+\input{splice}
+\subsection{An exchange with no multiplicity loss}
+Take the first eligible grid cut in label order. Cut the two length-$t$
+rings there and concatenate the first strip and then the second into one
+ring of length $2t$. Translate strips transversely to align the two straight
+ports at each join, allowing the seam shift to change. Conversely cut the
+long ring at $j$ and $j+t$ and close each strip separately. In both cases
+a strip has precisely two odd ports. They are connected by parity. Every
+piece touches a port by original connectivity, so the strip is connected.
+The ordered strips have displacements $w_1,w_2$ modulo the section periods,
+and the long shift is $w_1+w_2$.
+
+More explicitly, keep the axial labels and quotient each input and output
+by transverse translation only. Put the first strip at heights $[j,j+t)$
+of the long circle and the second at $[j+t,j+2t)$, in the chart starting
+at $j$. After pinning the entering column, each displacement is fixed by
+the exiting column. The two strips are therefore recovered in order.
+The folded counts agree exactly and tests on the other disjoint windows
+are unchanged up to translation and exchange. The inverse chooses the
+same first cut. There is no division by a period of a word. Even a repeated
+pair of strips is counted once. Each translated orbit has $A$ members
+because of a singleton layer. The internal factor $2$ per connected
+component in \eqref{eq:weight} and this orbit size cancel the $2A$ in
+each measure. The remaining internal weights and the exponential tilts
+agree exactly.
+
+At a site of a strip a distance $d$ from the nearer join the old and new
+marked graphs agree locally to radius at least
+$c_0(d+L)-O(1)$, for an absolute $c_0>0$. Indeed they agree up to that
+join and through the identical straight segment on its far side. One may
+take $c_0=1/3$ to avoid seeing a period. By the local formula for
+$\log\tau$, summing the differences over both strips costs at most
+$C H_*\e^{-cL}$. Thus the paired weights have ratio
+$\exp(O(H_*\e^{-cL}))$. This estimate is independent of $t$.
+Multiply by the common character $\e^{-iq\cdot(w_1+w_2)}$. By
+Lemma~\ref{lem:plant} and bounded total mass the upper limit of the
+absolute discrepancy is at most $2\eta+C H_*\e^{-cL}$ for large $L$.
+First increase $L$ with $H_*$ fixed, then decrease $\eta$. Equation
+\eqref{eq:Mu} proves \eqref{eq:splice}.
+
+\subsection{Large momenta by a one-step displacement}
+Fix a transverse unit vector $e$. On a straight segment allow exactly two
+patterns. At one fixed middle layer include the incoming site and its
+neighbour in direction $e$. Either the horizontal bond is positive even
+and the outgoing column stays put, or it is odd and the column exits at the
+neighbour. In both cases the vertical bonds are odd. There are no other
+vertices in that layer. A toggle translates the downstream strip rigidly
+and changes $w$ by $\pm e$. Use the labelled seam as the end of that strip,
+so that the translation is absorbed there by the new shift. Each toggle is
+invertible, preserves all layer counts, and leaves the other segment tests
+unchanged. Toggles commute, since the later local rule commutes with a
+translation. Thus the measure summed over shifts partitions into classes
+with $k$ eligible positions, each class a full binary cube. This statement
+keeps physical placements and has no truncation in size.
+
+Write $\beta_i$ for the bits, with the step corresponding to $1$, and $p_i$
+for the conditional probability of $1$ given the other bits in one class.
+For fixed $H_*,L$ there are constants $a_0,C,c>0$ such that
+\begin{equation}\label{eq:influence}
+ a_0\le p_i\le1-a_0,\qquad
+ |\Delta_i p_j|\le C\e^{-c d_t(i,j)}\quad(i\ne j),
+\end{equation}
+where positions in $d_t$ are the actual grid cuts. To check this, label
+vertices within layers by their positions relative to the translated strip.
+The two central sites are labelled relative to the incoming column.
+For the local contribution to $\log\tau$ at height $l$, the first
+difference in bit $i$ is bounded by $C\e^{-c d_t(l,i)}$ by locality,
+including across the compensated seam. Its mixed difference is bounded by
+twice the smaller of the two first-difference bounds. This is at most
+$C\e^{-c d_t(i,j)/4}\e^{-c d_t(l,i)/2}$ after decreasing $c$ if necessary.
+The weighted population test permits summation in $l$. The internal
+edge factors have constant single-toggle ratios and zero mixed log
+differences. This proves \eqref{eq:influence} by taking conditional odds.
+
+Let $\theta=q\cdot e$, $z=\e^{-i\theta}$ and $F=z^{\sum_i\beta_i}$.
+The character equals $F$ times a constant of modulus one in this class.
+Define
+\[
+ T_i=(1-p_i+p_i z)\frac{\beta_i-p_i}{p_i(1-p_i)}.
+\]
+Conditional on all other bits its mean is zero and
+$\E(FT_i\mid\beta_{-i})=(z-1)\E(F\mid\beta_{-i})$.
+Subtract from $\overline{T_j}$ its value at $\beta_i=0$ when computing
+$\E T_i\overline{T_j}$ for $i\ne j$. Equation \eqref{eq:influence} bounds
+this cross term by $C\e^{-c d_t(i,j)}$. Hence
+$\E|\sum_i T_i|^2\le C k$, and Cauchy--Schwarz gives
+\[
+ |\E F|\le C/(\sqrt k\,|1-z|).
+\]
+Choose the coordinate with larger $|q_i|$ and use representatives in
+$[-\pi,\pi)$. Lemma~\ref{lem:plant} leaves arbitrarily small mass outside
+classes with $k\ge\delta t$. Summing the class bounds, then increasing
+$B$ before sending the exceptional mass to zero, proves \eqref{eq:uv}.
+This completes Proposition~\ref{prop:splice}.

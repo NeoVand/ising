@@ -1,0 +1,3 @@
+'FieldParity.Local.single_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.single_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.neighbor_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

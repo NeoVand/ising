@@ -1,0 +1,7 @@
+'IsingCost.Network.boundary_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Network.residue_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Tiles.Mark.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Tiles.Near.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Tiles.Family.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Tiles.Family.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Tiles.off_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

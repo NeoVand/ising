@@ -1,0 +1,6 @@
+'MomentInterval.refined_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.raw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.upper_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.lower_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.sharp_inside' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'FieldParity.Local.Renew.Alphabet.Physical.bin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

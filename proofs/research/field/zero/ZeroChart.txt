@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.to_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pair_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.missed' depends on axioms: [propext, Classical.choice, Quot.sound]

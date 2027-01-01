@@ -1,0 +1,4 @@
+'IsingShort.ticks_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.ticks_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.ticks_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.ticks_small' depends on axioms: [propext, Classical.choice, Quot.sound]

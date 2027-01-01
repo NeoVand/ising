@@ -1,0 +1,82 @@
+"""Symmetry-reduced transfer spectrum. Needs Python 3.11+, NumPy and SciPy.
+L=2 uses two parallel bonds per transverse neighbour, as in the torus trace.
+"""
+from itertools import product
+from math import log
+import numpy as np
+from scipy.linalg import eigvalsh
+
+K = .221654626
+
+
+def spectrum(L, *, return_eigenvalues=False, field=0.0):
+    n = L*L
+    size = 1 << n
+    states = np.arange(size, dtype=np.uint32)
+    bits = (states[:, None] >> np.arange(n)) & 1
+    count = bits.sum(axis=1)
+    grid = np.arange(n).reshape(L, L)
+    trans = {}
+    for dx, dy in product(range(L), repeat=2):
+        shift = np.roll(grid, (dx, dy), (0, 1)).ravel()
+        trans[dx, dy] = (bits @ (1 << shift)).astype(np.uint32)
+    full = size - 1
+    h = 2*n - 2*(count[states ^ trans[1, 0]] + count[states ^ trans[0, 1]])
+    diag = np.exp(.5*K*h + .5*field*(n-2*count))
+    vertical = np.exp(K*(n-2*count))
+    # Spin reversal ceases to commute with the transfer matrix at nonzero field.
+    flips = range(2) if field == 0 else range(1)
+    shifts = list(product(range(L), range(L), flips))
+    group = np.stack([trans[x, y] ^ (full*f) for x,y,f in shifts])
+    reps = states[group.min(axis=0) == states]
+    stabilizers = group[:, reps] == reps
+    orbit = len(shifts)/stabilizers.sum(axis=0)
+    assert orbit.sum() == size
+    eigen = []
+    for kx in range(L//2 + 1):
+        for ky, parity in product(range(kx+1), flips):
+            phase = np.array([(2*(kx*x + ky*y)+L*parity*f) % (2*L)
+                              for x,y,f in shifts])
+            allowed = ~np.any(stabilizers[phase != 0], axis=0)
+            ix = reps[allowed]
+            if not len(ix):
+                continue
+            coeff = np.exp((1j*np.pi/L)*phase)
+            complex_sector = any(phase % L)
+            mat = np.zeros((len(ix), len(ix)), dtype=complex if complex_sector else float)
+            for j, chi in enumerate(coeff if complex_sector else coeff.real):
+                mat += chi*vertical[ix[:, None] ^ group[j, ix]]
+            q = np.sqrt(orbit[allowed]/len(shifts))*diag[ix]
+            mat *= q[:, None]*q[None, :]
+            assert np.allclose(mat, mat.conj().T, atol=1e-10)
+            w = eigvalsh(mat, overwrite_a=True, check_finite=False)
+            multiplicity = len({(sx*a % L, sy*b % L)
+                                for a,b in [(kx,ky),(ky,kx)]
+                                for sx,sy in product([-1,1],repeat=2)})
+            eigen.extend([w]*multiplicity)
+    lam = np.sort(np.concatenate(eigen))[::-1]
+    assert len(lam) == size
+    # Independent trace and squared trace. Apply the factorized vertical matrix.
+    y = diag**2
+    for i in range(n):
+        z = y.reshape(-1,2,1 << i)
+        y = (np.exp(2*K)*z + np.exp(-2*K)*z[:,::-1,:]).reshape(-1)
+    checks = [np.exp(K*n)*sum(diag**2), np.dot(diag**2, y)]
+    err = max(abs(sum(lam**j)/checks[j-1]-1) for j in [1,2])
+    assert err < 1e-10 and lam.min() >= -1e-13*lam.max()
+    if L <= 3:
+        direct = eigvalsh(vertical[states[:,None] ^ states]*diag[:,None]*diag)
+        assert np.max(abs(direct[::-1]-lam)) < 1e-12*lam[0]
+    if return_eigenvalues:
+        return lam
+    s = lambda t: log(np.sum((lam/lam[0])**t))
+    p = (L*log(lam[0])+s(L))/L**3
+    print(f"{L} {L*log(lam[0]/lam[1]):.9f} {s(L):.9f} "
+          f"{s(L)-.5*s(2*L):.9f} {p:.11f} {err:.2g}",flush=True)
+    return p
+
+
+if __name__ == '__main__':
+    print(f'K = {K}\nL L*gap logS(L) one_side_cost p_L max_relative_trace_check_error')
+    p2, p3, p4 = [spectrum(L) for L in (2,3,4)]
+    print(f'D_2 = {8*(p2-p4):.10f}')

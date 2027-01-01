@@ -1,0 +1,3 @@
+'DiagonalStrict.trace_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.lower_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.strict' depends on axioms: [propext, Classical.choice, Quot.sound]

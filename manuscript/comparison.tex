@@ -1,0 +1,144 @@
+\section{How a magnetic field charges a component}\label{sec:fields}
+\subsection{The two-current measure}
+Allow nonnegative bond couplings $K_e$ on a finite graph. Represent a field
+by a bond to a ghost vertex of fixed spin $+1$. In the expansion of each
+exponential, a current assigns edge multiplicities $n_e\ge0$ of weight
+$\prod_e K_e^{n_e}/n_e!$, including the field bonds. Spin summation with
+an insertion $\sigma_S=\prod_{i\in S}\sigma_i$ prescribes odd degree at
+exactly $S$ among ordinary sites. The empty-source sum is $2^{-|V|}Z_G$.
+We normalize every pair of currents by its square, even in the presence
+of sources. The resulting mass $\W^{S,T}$ totals
+$\av{\sigma_S}\av{\sigma_T}$.
+
+In the union of occupied ordinary bonds, a component is \emph{free} if no
+occupied field bond touches it. Include singletons. At fixed total
+multiplicities, labelled allocations between replicas with given second
+boundary $T$ exist precisely when each free component meets $T$ evenly,
+provided the total boundary is $S\Dif T$. Pair the required changes along
+paths, using the ghost as an extra endpoint. Toggling the chosen copies
+is a bijection between feasible allocations. Thus
+$\cov(\sigma_S,\sigma_T)$ equals the mass in $\W^{S\Dif T,\varnothing}$
+with some free component meeting $T$ oddly. For single spins it is the
+mass of a common free component. We also use
+\begin{equation}\label{eq:fkg}
+ 0\le\cov(\sigma_S,\sigma_T)\le\sum_{x\in S,y\in T}C_G(x,y).
+\end{equation}
+The lower bound is Griffiths' inequality. For the upper bound apply positive
+association to the increasing functions $\sum_{x\in S}\sigma_x\pm\sigma_S$
+and the corresponding functions on $T$ with opposite signs, and add.
+
+Write $\tau_G(D)=2^{|D|}Z_{G-D}/Z_G$. For $k$ specified free components
+with union $D$, all sources in $D$ and second source set empty, the
+mass of their specified internal states is
+\begin{equation}\label{eq:weight}
+ 2^{k-|D|}\tau_G(D)^2\prod_{e\subset D}c_e,\qquad
+ c_e=1,\ \cosh(2K_e)-1,\ \sinh(2K_e)
+\end{equation}
+for vacant, positive even and odd multiplicity respectively, provided
+the boundaries agree. Indeed for $j$ labelled edge occurrences the
+number of splits on these components is $2^{j-|D|+k}$, by the rank
+of their binary incidence matrix. The outside contributes its two empty
+sums. The single joint factor $\tau_G(D)^2$ will be important below.
+
+\subsection{A two-sheet comparison}
+On a torus of length $t$ let $Z_t(w)$ denote the spin sum when the axial
+seam translates by $w$ on the transverse torus. Orient $w$ so that a path
+of displacement $(w,t)$ closes. The seam of the double cover has shift $2w$.
+In the sourceless pair let $\NN_t(w)$ count free components with odd total
+multiplicity across the seam. We call them rings, irrespective of branching.
+Then by the two-sheet identity
+\begin{equation}\label{eq:cover}
+ Q_t(w)=1-\frac{Z_{2t}(2w)}{Z_t(w)^2}=\Pr(\NN_t(w)>0).
+\end{equation}
+To see the cancellation, fix the relative signs $\eta_x=\sigma_x\tau_x$ of two
+replicas. The ordinary edge factor is then
+$\exp[K_e\sigma_i\sigma_j(1+\eta_i\eta_j)]$. In the expansion after
+summing allocations these signs must be constant on occupied
+components and positive on components touching the ghost. Exchanging the
+sheets at the seam multiplies a term by each component sign to its total
+crossing multiplicity. Summing free signs cancels precisely the terms with
+an odd crossing. Flux parity is independent of the cut by ordinary degree
+parity. Each ring visits every layer.
+
+For uniform field $h$ let $M_G(x)=\av{\sigma_x}$. Differentiation and
+Griffiths monotonicity give
+\[
+ -\partial_h\log\tau_G(D)
+ =\sum_{x\in D}M_G(x)+\sum_{x\notin D}(M_G(x)-M_{G-D}(x))
+ \ge\sum_{x\in D} M_G(x).
+\]
+Each summand on the right is at least $\tanh h$. On a transitive graph
+each equals the derivative of the pressure per site. Thus the new normalized weight of a specified free component with
+empty exterior sources is at most its old weight times
+$\exp(-2|D|\Delta p_G)$, where $\Delta p_G$ is the pressure gain.
+
+There is a useful exact comparison for the probability itself. In
+$Z_t(w)^2$ specify the \emph{complete} family of odd components, with
+union $D$. The remaining pair has no odd component, so its unnormalized
+weight is the partition sum of the cover with both lifts of $D$ removed.
+For a specified family of $k$ components the contribution to $Z_t(w)^2$
+is $2^{k+|D|}(\prod c_e) Z_{\widetilde G-\pi^{-1}D}$, where
+$\pi$ projects the cover $\widetilde G$ onto the original graph.
+After division by the cover sum, the empty family gives one and all other
+terms sum to $Q/(1-Q)$. Their internal factors are field independent.
+The cover is transitive, hence
+\begin{equation}\label{eq:odds}
+ \frac{Q_b}{1-Q_b}\le
+ \e^{-2t[p_{\rm cover}(b)-p_{\rm cover}(a)]}\frac{Q_a}{1-Q_a}.
+\end{equation}
+Here $p_{\rm cover}$ is per site on the doubled torus and the periods and
+shift are fixed.
+
+For $w=0$ let $X_t=\sum_{i>0}\rho_i^t$. Since $X_{2t}\le X_t$,
+\begin{equation}\label{eq:trace}
+ \frac{X_t}{1+X_t}\le Q_t(0)=1-\frac{1+X_{2t}}{(1+X_t)^2}\le2X_t.
+\end{equation}
+At fixed width $X_t^{1/t}\to\rho_1$. Taking roots in \eqref{eq:odds}
+proves \eqref{eq:g}. On a chain the two eigenvalues have product
+$2\sinh(2K)$ independently of $h$, giving equality with the chain pressure.
+
+On a large torus the free component of two fixed marks has at least
+$|x|_1+1$ sites. Apply the weight comparison to it. For positive fields
+the local torus covariances converge to their free limits by the estimate
+in Section~\ref{sec:local}. For a zero starting field, first start at
+$a'>0$. In free boxes the $\tanh h$ bound gives $C_{a'}(x)\le C_0(x)$.
+Now take $a'\downarrow0$, using the unit Lipschitz bound on pressure from
+the spin weights. This proves \eqref{eq:C} without a continuity assumption
+on the mass.
+
+\subsection{The free shell and the zero-field endpoint}
+The Simon--Lieb inequality \cite{Simon,Lieb} bounds a correlation to a
+point outside a radius-$R$ cube by the sum over its shell of the free
+correlation to the shell site times the full correlation from there.
+This applies also on a torus in which the cube embeds without shortcuts.
+At distance $d$ in the maximum norm iteration bounds the correlation by
+$F_R^{\lfloor(d-1)/R\rfloor}$ when $F_R<1$. This gives $m_0\ge L_R$.
+On a long torus a ring meets layers $0$ and $\lfloor t/2\rfloor$.
+Switching a pair of sites on the same component to both replicas bounds
+its connection probability by the squared spin correlation. Sum over
+$A^2$ pairs and use \eqref{eq:trace} to get $g_n(0)\ge L_R$.
+For $F_R\ge1$ both lower bounds are automatic.
+
+Rotate a shell maximizer to displacement $(y,R)$. Its correlation
+$u_*\ge F_R/A_R$ persists by Griffiths in the bulk and the infinite
+cylinder. Reflecting the transverse displacement and multiplying by the
+conditioning inequality gives a bulk axial correlation at $2R$ at least
+$u_*^2$. In the cylinder the centered spin correlation is a matrix element
+of $(T/\lambda_0)^R$ on the orthogonal complement of the Perron vector
+between vectors of norm at most one. At zero field the mean vanishes.
+Thus $u_*\le \e^{-Rg_n(0)}$, proving \eqref{eq:shell}. The width
+$\log A_R/R$ is independent of coupling.
+
+A doubling at length $t$ drops pressure by
+$-\log(1-Q_t(0))/(2At)$. Summing three doublings at each dyadic scale
+telescopes to $p_n-p$. Each drop is at most $\log 2/(2t)$ since
+$(\tr T^t)^2\le 2^A\tr T^{2t}$. The first alone gives
+\begin{equation}\label{eq:first}
+ \frac{\e^{-ng_n}}{4n^3}\le p_n-p\le\frac{3\log 2}{n}.
+\end{equation}
+For $m_0=0$ this suffices. Otherwise take $R=\lfloor(n-3)/2\rfloor$.
+Then $F_R\le A_R\e^{-m_0R}$ by \eqref{eq:shell}, and the opposite-layer
+bound for each first-round doubling gives
+$Q_n(0)\le(4n^2)^2 F_R^2$ for all large $n$. Sum the resulting geometric
+tail over dyadic scales. This proves the last assertion of
+Theorem~\ref{th:field} independently of the sharp asymptotic.

@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.signed_minor_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Minor.spin_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Minor.flip_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

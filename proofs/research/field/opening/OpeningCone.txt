@@ -1,0 +1,5 @@
+'Opening.in_tips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.in_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Cone.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.core_old' depends on axioms: [propext, Classical.choice, Quot.sound]

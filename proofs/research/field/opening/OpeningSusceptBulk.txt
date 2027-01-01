@@ -1,0 +1,4 @@
+'FieldParity.Local.Suscept.pair_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Suscept.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Suscept.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Suscept.limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

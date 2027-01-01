@@ -1,0 +1,4 @@
+'Pole.LawSeries.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.LawSeries.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.LawSeries.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.LawSeries.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

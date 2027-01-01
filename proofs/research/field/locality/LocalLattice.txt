@@ -1,0 +1,5 @@
+'FieldParity.Local.rate_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.rate_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.rate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.rate_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.rate_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.fast_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.all_modes' depends on axioms: [propext, Classical.choice, Quot.sound]

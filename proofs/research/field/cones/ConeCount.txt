@@ -1,0 +1,3 @@
+'ConeMass.choose_lower' depends on axioms: [propext, Quot.sound]
+'ConeMass.count_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.many_images' depends on axioms: [propext, Classical.choice, Quot.sound]

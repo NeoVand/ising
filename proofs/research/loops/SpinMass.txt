@@ -1,0 +1,6 @@
+'Spin.gas_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.stationary_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.stationary_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.ising_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.packed_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.packed_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

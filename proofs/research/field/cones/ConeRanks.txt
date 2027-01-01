@@ -1,0 +1,3 @@
+'ConeMass.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Rise.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Rise.bad_card' depends on axioms: [propext, Classical.choice, Quot.sound]

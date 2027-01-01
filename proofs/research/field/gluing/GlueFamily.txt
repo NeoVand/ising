@@ -1,0 +1,8 @@
+'FieldGlue.Family.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.rot_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Family.regular' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ShapeSymmetry.cube_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.face_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.two_rates' depends on axioms: [propext, Classical.choice, Quot.sound]

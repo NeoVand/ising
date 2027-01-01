@@ -1,0 +1,3 @@
+'FieldParity.Local.Slabs.readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]

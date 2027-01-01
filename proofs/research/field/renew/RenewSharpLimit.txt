@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.shell_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.shell_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.axial_iff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]

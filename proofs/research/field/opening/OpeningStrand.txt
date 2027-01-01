@@ -1,0 +1,7 @@
+'Opening.Path.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Path.concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Side.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Strand.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Strand.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Frame.strand' depends on axioms: [propext, Classical.choice, Quot.sound]

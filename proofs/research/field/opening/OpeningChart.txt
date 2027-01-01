@@ -1,0 +1,3 @@
+'Opening.Modulo.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Chart.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Coherent.translate' depends on axioms: [propext, Classical.choice, Quot.sound]

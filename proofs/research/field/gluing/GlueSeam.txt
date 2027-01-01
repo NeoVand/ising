@@ -1,0 +1,5 @@
+'FieldGlue.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.seam_bd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Winding.at_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.ring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

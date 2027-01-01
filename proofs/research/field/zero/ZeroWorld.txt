@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.World.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.World.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.World.growth' depends on axioms: [propext, Classical.choice, Quot.sound]

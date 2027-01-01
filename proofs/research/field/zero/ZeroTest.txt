@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.pass_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

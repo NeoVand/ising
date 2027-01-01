@@ -1,0 +1,5 @@
+'IsingCost.Deck.project_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Deck.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Deck.long_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Deck.Selected.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Deck.Selected.near' depends on axioms: [propext, Classical.choice, Quot.sound]

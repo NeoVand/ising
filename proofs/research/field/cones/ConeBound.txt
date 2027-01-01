@@ -1,0 +1,3 @@
+'ConeMass.total_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.field_cones' depends on axioms: [propext, Classical.choice, Quot.sound]

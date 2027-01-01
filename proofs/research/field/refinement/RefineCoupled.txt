@@ -1,0 +1,2 @@
+'MomentInterval.paired_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.coupled_sector' depends on axioms: [propext, Classical.choice, Quot.sound]

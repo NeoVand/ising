@@ -1,0 +1,2 @@
+'FieldParity.Local.Renew.subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Pole.reach_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.weight_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.Positive.positive_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.Tilt.reach_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.Positive.unrooted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

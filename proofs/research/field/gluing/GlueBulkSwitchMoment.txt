@@ -1,0 +1,5 @@
+'FieldParity.Local.switch_tonelli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_weighted_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_contact_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.bulk_first_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]

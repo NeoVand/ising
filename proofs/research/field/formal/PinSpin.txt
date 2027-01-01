@@ -1,0 +1,2 @@
+'HardPin.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.mark_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

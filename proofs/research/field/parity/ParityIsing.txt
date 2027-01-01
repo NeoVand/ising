@@ -1,0 +1,4 @@
+'FieldParity.cover_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]

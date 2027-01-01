@@ -1,0 +1,74 @@
+
+K=0.15 h=0.4: P34=0.938225822287078 omitted tail <= 3.6e-14
+   section 3x3: mass 2.356649  second gap at zero momentum 4.4599
+   section 4x3: mass 2.366115  second gap at zero momentum 4.5325
+   section 4x4: mass 2.375097  second gap at zero momentum 4.5952
+   section 5x3: mass 2.367227  second gap at zero momentum 4.5609
+   section 5x4: mass 2.376126  second gap at zero momentum 4.6202
+   section 6x3: mass 2.367352  second gap at zero momentum 4.5723
+   section 5x5: mass 2.377142  second gap at zero momentum nan
+   n=3 p_n-P=3.489108e-04  dispersion 4x4: exact/integral=1.0197  exact/leading=1.548  exact/(leading+c1)=0.909 (c1=2.11) | Phat-P=-7.26e-06 E-P=-7.00e-06
+   n=3 p_n-P=3.489108e-04  dispersion 5x5: exact/integral=1.0220  exact/leading=1.552  exact/(leading+c1)=0.908 (c1=2.13) | Phat-P=-7.26e-06 E-P=-7.00e-06
+   n=4 p_n-P=1.871393e-05  dispersion 4x4: exact/integral=0.9999  exact/leading=1.587  exact/(leading+c1)=1.039 (c1=2.11) | Phat-P=-6.70e-08 E-P=-6.53e-08
+   n=4 p_n-P=1.871393e-05  dispersion 5x5: exact/integral=1.0033  exact/leading=1.595  exact/(leading+c1)=1.040 (c1=2.13) | Phat-P=-6.70e-08 E-P=-6.53e-08
+   n=5 p_n-P=1.109265e-06  dispersion 4x4: exact/integral=0.9953  exact/leading=1.581  exact/(leading+c1)=1.112 (c1=2.11) | Phat-P=-7.65e-10 E-P=-7.83e-10  [omitted levels left out; one at 1.8 m would add 1.1e-05 relative]
+   n=5 p_n-P=1.109265e-06  dispersion 5x5: exact/integral=1.0001  exact/leading=1.591  exact/(leading+c1)=1.116 (c1=2.13) | Phat-P=-7.65e-10 E-P=-7.83e-10
+   mass used 2.377142 (change 4x4 to 5x5: +2.0e-03); J^-1 = 0.18871,0.18871 from 5x5, 0.18941 from 4x4
+
+K=0.18 h=0.3: P34=0.918114157795045 omitted tail <= 4.8e-11
+   section 3x3: mass 2.090971  second gap at zero momentum 3.7866
+   section 4x3: mass 2.113540  second gap at zero momentum 3.9151
+   section 4x4: mass 2.133648  second gap at zero momentum 4.0240
+   section 5x3: mass 2.116943  second gap at zero momentum 3.9692
+   section 5x4: mass 2.136541  second gap at zero momentum 4.0682
+   section 6x3: mass 2.117435  second gap at zero momentum 3.9898
+   section 5x5: mass 2.139334  second gap at zero momentum nan
+   n=3 p_n-P=6.148263e-04  dispersion 4x4: exact/integral=1.0449  exact/leading=1.707  exact/(leading+c1)=1.072 (c1=1.78) | Phat-P=-3.02e-05 E-P=-2.85e-05
+   n=3 p_n-P=6.148263e-04  dispersion 5x5: exact/integral=1.0516  exact/leading=1.715  exact/(leading+c1)=1.072 (c1=1.80) | Phat-P=-3.02e-05 E-P=-2.85e-05
+   n=4 p_n-P=3.930347e-05  dispersion 4x4: exact/integral=0.9987  exact/leading=1.638  exact/(leading+c1)=1.135 (c1=1.78) | Phat-P=-3.73e-07 E-P=-3.60e-07
+   n=4 p_n-P=3.930347e-05  dispersion 5x5: exact/integral=1.0086  exact/leading=1.656  exact/(leading+c1)=1.141 (c1=1.80) | Phat-P=-3.73e-07 E-P=-3.60e-07
+   n=5 p_n-P=2.853301e-06  dispersion 4x4: exact/integral=0.9862  exact/leading=1.570  exact/(leading+c1)=1.158 (c1=1.78) | Phat-P=-5.93e-09 E-P=-6.06e-09  [omitted levels left out; one at 1.8 m would add 3.6e-05 relative]
+   n=5 p_n-P=2.853301e-06  dispersion 5x5: exact/integral=1.0001  exact/leading=1.595  exact/(leading+c1)=1.173 (c1=1.80) | Phat-P=-5.93e-09 E-P=-6.06e-09
+   mass used 2.139334 (change 4x4 to 5x5: +5.7e-03); J^-1 = 0.24152,0.24152 from 5x5, 0.24451 from 4x4
+
+K=0.26 h=0.5: P34=1.297767317512502 omitted tail <= 2.8e-17
+   section 3x3: mass 3.251460  second gap at zero momentum 5.5759
+   section 4x3: mass 3.259105  second gap at zero momentum 5.6411
+   section 4x4: mass 3.266502  second gap at zero momentum 5.8188
+   section 5x3: mass 3.259471  second gap at zero momentum 5.6432
+   section 5x4: mass 3.266854  second gap at zero momentum 5.8295
+   section 6x3: mass 3.259488  second gap at zero momentum 5.6434
+   n=3 p_n-P=3.692751e-05  dispersion 4x4: exact/integral=1.0106  exact/leading=1.001  exact/(leading+c1)=0.429 (c1=4.01) | Phat-P=-3.75e-07 E-P=-3.41e-07
+   n=3 p_n-P=3.692751e-05  dispersion 5x4: exact/integral=1.0109  exact/leading=1.000  exact/(leading+c1)=0.428 (c1=4.01) | Phat-P=-3.75e-07 E-P=-3.41e-07
+   n=4 p_n-P=9.180993e-07  dispersion 4x4: exact/integral=0.9997  exact/leading=1.160  exact/(leading+c1)=0.580 (c1=4.01) | Phat-P=-5.06e-10 E-P=-4.50e-10
+   n=4 p_n-P=9.180993e-07  dispersion 5x4: exact/integral=1.0002  exact/leading=1.159  exact/(leading+c1)=0.579 (c1=4.01) | Phat-P=-5.06e-10 E-P=-4.50e-10
+   mass used 3.266854 (change 4x4 to 5x5: +nan); J^-1 = 0.07938,0.07978 from 5x4, 0.07981 from 4x4
+
+K=0.26 h=0.3: P34=1.107937460446736 omitted tail <= 4.8e-11
+   section 3x3: mass 2.646975  second gap at zero momentum 4.2054
+   section 4x3: mass 2.673299  second gap at zero momentum 4.5181
+   section 4x4: mass 2.695642  second gap at zero momentum 4.7586
+   section 5x3: mass 2.675457  second gap at zero momentum 4.5519
+   section 5x4: mass 2.697455  second gap at zero momentum 4.7957
+   section 6x3: mass 2.675632  second gap at zero momentum 4.5555
+   section 5x5: mass 2.699240  second gap at zero momentum nan
+   n=3 p_n-P=1.603082e-04  dispersion 4x4: exact/integral=1.0383  exact/leading=1.417  exact/(leading+c1)=0.765 (c1=2.55) | Phat-P=-6.27e-06 E-P=-5.47e-06
+   n=3 p_n-P=1.603082e-04  dispersion 5x5: exact/integral=1.0419  exact/leading=1.407  exact/(leading+c1)=0.759 (c1=2.56) | Phat-P=-6.27e-06 E-P=-5.47e-06
+   n=4 p_n-P=6.372005e-06  dispersion 4x4: exact/integral=0.9984  exact/leading=1.483  exact/(leading+c1)=0.905 (c1=2.55) | Phat-P=-2.19e-08 E-P=-1.97e-08
+   n=4 p_n-P=6.372005e-06  dispersion 5x5: exact/integral=1.0036  exact/leading=1.479  exact/(leading+c1)=0.902 (c1=2.56) | Phat-P=-2.19e-08 E-P=-1.97e-08
+   n=5 p_n-P=2.831305e-07  dispersion 4x4: exact/integral=0.9929  exact/leading=1.525  exact/(leading+c1)=1.010 (c1=2.55) | Phat-P=-9.40e-11 E-P=-9.52e-11  [omitted levels left out; one at 1.8 m would add 2.4e-06 relative]
+   n=5 p_n-P=2.831305e-07  dispersion 5x5: exact/integral=0.9999  exact/leading=1.526  exact/(leading+c1)=1.009 (c1=2.56) | Phat-P=-9.40e-11 E-P=-9.52e-11
+   mass used 2.699240 (change 4x4 to 5x5: +3.6e-03); J^-1 = 0.14169,0.14169 from 5x5, 0.14416 from 4x4
+
+K=0.30 h=0.4: P34=1.313402912074286 omitted tail <= 3.6e-14
+   section 3x3: mass 3.287343  second gap at zero momentum 5.4006
+   section 4x3: mass 3.297418  second gap at zero momentum 5.4966
+   section 4x4: mass 3.307000  second gap at zero momentum 5.7267
+   section 5x3: mass 3.297877  second gap at zero momentum 5.4990
+   section 5x4: mass 3.307435  second gap at zero momentum 5.7383
+   section 6x3: mass 3.297897  second gap at zero momentum 5.4991
+   n=3 p_n-P=3.313401e-05  dispersion 4x4: exact/integral=1.0139  exact/leading=0.987  exact/(leading+c1)=0.417 (c1=4.09) | Phat-P=-4.33e-07 E-P=-3.81e-07
+   n=3 p_n-P=3.313401e-05  dispersion 5x4: exact/integral=1.0142  exact/leading=0.984  exact/(leading+c1)=0.417 (c1=4.09) | Phat-P=-4.33e-07 E-P=-3.81e-07
+   n=4 p_n-P=7.907279e-07  dispersion 4x4: exact/integral=0.9997  exact/leading=1.143  exact/(leading+c1)=0.565 (c1=4.09) | Phat-P=-5.11e-10 E-P=-4.29e-10
+   n=4 p_n-P=7.907279e-07  dispersion 5x4: exact/integral=1.0002  exact/leading=1.141  exact/(leading+c1)=0.564 (c1=4.09) | Phat-P=-5.11e-10 E-P=-4.29e-10
+   mass used 3.307435 (change 4x4 to 5x5: +nan); J^-1 = 0.07708,0.07760 from 5x4, 0.07764 from 4x4

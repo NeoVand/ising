@@ -1,0 +1,3 @@
+'ConeMass.Chart.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Chart.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Chart.density' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'FieldGlue.Ring.site_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.letter_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.inner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.certify' depends on axioms: [propext, Classical.choice, Quot.sound]

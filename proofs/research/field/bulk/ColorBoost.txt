@@ -1,0 +1,2 @@
+'FieldColor.cost_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.boost' depends on axioms: [propext, Classical.choice, Quot.sound]

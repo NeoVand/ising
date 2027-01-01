@@ -1,0 +1,2 @@
+'HardPin.view_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.view_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]

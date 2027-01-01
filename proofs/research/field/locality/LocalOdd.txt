@@ -1,0 +1,5 @@
+'FieldParity.Local.odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.odd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.keep_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.count_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.charge_other' depends on axioms: [propext, Classical.choice, Quot.sound]

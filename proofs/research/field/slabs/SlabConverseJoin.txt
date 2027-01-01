@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.join_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.concatenate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'IsingCyclic.Valid.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Valid.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Valid.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Valid.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Valid.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Rotation.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.rotation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]

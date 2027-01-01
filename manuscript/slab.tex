@@ -1,0 +1,148 @@
+\section{When the two faces are free}\label{sec:slab}
+We prove Theorem~\ref{th:slab}. The expansion by layer thickness gives
+a positive way to group all interactions that reach from one face to
+the other. It requires no convergence hypothesis on an expansion in $K$.
+
+\subsection{A mixed difference}
+Work first in a finite free transverse square. At $n\ge3$ the lists of bonds
+touching the first and last layers are disjoint. Insert these two lists
+independently. The mixed difference of $\log Z$ between the four corners,
+per unit transverse area, is precisely the second difference defining
+$b_n$. Isolated layers cancel. One may include their fields in the two
+lists or keep them throughout. Along increasing insertion paths the mixed
+difference is an integral of nonnegative spin-product covariances. Joining
+two isolated layers proves positivity also for $b_2$. Tiling gives the slab
+limits and $0\le np-f_n\le K$, by joining copies of a slab with one extra
+bond per transverse site per join. The increasing first differences
+therefore tend to $p$, proving the expansion and the tail identity
+$E_n=\sum_{j>n}b_j$.
+
+Suppose $m_0>0$. Symmetry and convexity imply
+$C_0(x)\le\e^{-\xi_0(x)}\le\e^{-m_0|x|_\infty}$, so the susceptibility
+$X=\sum_x C_0(x)$ is finite. It bounds all zero-field correlation row sums
+in free subgraphs by Griffiths. On any induced complement all spin means
+at field $h$ are at most $hX$ by integrating their derivatives and using
+the free-component comparison, with variance at most one on the diagonal.
+For disjoint bonds $e=\{a,b\}, f=\{x,y\}$ on these graphs,
+\begin{align}
+ \cov_h(\sigma_e,\sigma_f)
+ &\le G(a,x)G(b,y)+G(a,y)G(b,x)\notag\\
+ &\quad +h^2X^2\sum_{u\in e,v\in f} G(u,v),\label{eq:two}
+\end{align}
+where $G$ denotes the zero-field correlation on the graph in question.
+Indeed, with four sources in the first copy, a witnessing free component
+contains one mark of each bond by parity. If there are two such components,
+specify both. Their joint deletion factor decreases with field. At zero
+field switching either pair to the other copy and dropping the connectivity
+restriction gives the two products. With just one such component, the two
+remaining marks must meet the ghost. Their mass in the complement is the
+product of their means by switching there. Summing the specified free
+component of the selected pair costs at most its spin covariance, bounded
+by $G$. This proves \eqref{eq:two}.
+
+Keep the fields fixed and use only bond derivatives. Take $n\ge4$ so that
+opposite bonds are disjoint. Endpoint separations
+are at least $n-3$ axially. Summing over transverse offsets with
+$O(1+r)$ sites at maximum distance $r$, using the bulk exponential bound
+and then summing the tail gives
+\begin{equation}\label{eq:twoup}
+ b_n(h)\le C(1+n)^2(\e^{-2m_0 n}+h^2\e^{-m_0 n}),\qquad
+ E_n(h)\le C'(1+n)^2(\e^{-2m_0 n}+h^2\e^{-m_0 n}).
+\end{equation}
+
+\subsection{Planting one or two connections}
+Take a prism of transverse radius $R$ and heights $2,\ldots,n-1$.
+Let $u_{R,n}(h)$ be the covariance between the centres of its end faces
+with all missing neighbours fixed plus. For any finite upper bound on $h$,
+\begin{equation}\label{eq:plant}
+ b_n(h)\ge c_R u_{R,n}(h)^2,\qquad b_n(h)\ge c h^2 u_{R,n}(h)
+ \qquad(n\ge4).
+\end{equation}
+The comparison that permits this construction is particularly useful
+in a field. For $D\subset B\subset G$ conditioning the exterior of $B$
+to be plus gives
+\[
+ \frac{\tau_{B,+}(D)}{\tau_G(D)}
+ =\frac{\Pr_{G-D}(G\setminus B\text{ all plus})}
+        {\Pr_G(G\setminus B\text{ all plus})}\le1.
+\]
+The equality takes the fields actually induced by conditioning. The
+inequality follows by expanding the plus indicator with nonnegative
+coefficients and restoring the deleted bonds by Griffiths. Increasing
+the induced fields to the full plus values further reduces the ratio.
+Also $\tau_G(D_1\cup D_2)\ge\tau_G(D_1)\tau_G(D_2)$ for disjoint sets,
+by deleting successively and using Griffiths. A further single vertex
+costs at most $6K+h$ in negative log deletion weight.
+
+In the mixed bond integral retain derivatives for matching horizontal
+edges on the two faces and restrict the list couplings to $[K/2,K]$.
+Place two disjoint prisms with transverse centres $(-R,0)$ and $(R+1,0)$
+relative to the edge from $(0,0)$ to $(1,0)$. In each specify a free
+component connecting its centre marks. Extend each end by an odd vertical
+edge to the outer layer and $R$ odd horizontal edges to its assigned endpoint.
+The two extensions on each face are disjoint. They leave two free components
+witnessing the covariance. Restriction recovers both inputs. Formula
+\eqref{eq:weight} and the deletion comparisons give the first bound in
+\eqref{eq:plant} since the number of added sites is bounded at fixed $R$.
+The density of allowed edge placements tends to one. For the second bound
+insert bonds first, then fields on the end layers. Retain the two matching
+field derivatives and use one prism with two vertical extensions. The
+two field integrations give $h^2$.
+
+If $h_n\to h_*$ and the limiting Gibbs state is unique, then
+\begin{equation}\label{eq:prism}
+ \limsup_{R\to\infty}\limsup_{n\to\infty}
+ -n^{-1}\log u_{R,n}(h_n)\le m_{h_*}.
+\end{equation}
+For a fixed axial length $l$, centre-line segments at distance at least
+$R$ from the two ends have covariance at least $C_{h_*}(le_3)/2$ for
+large $R$ and then large $n$. Bracket the one- and two-spin moments by
+free and plus moments on a surrounding cube, using Griffiths and the
+plus-indicator expansion. Their limits agree by uniqueness, and the
+fixed-cube moments are continuous. At positive field uniqueness is
+classical \cite{LY,FR}. For $m_0>0$, integrating the boundary fields
+from free to plus gives a central magnetization at most
+$6K\sum_{z\in\partial\B_R} C_0(z)$ by the field comparison. This tends
+to zero and gives uniqueness by ordering of the extremal states.
+Concatenate the segments by conditioning on the intermediate spins.
+The $O(R+l)$ remaining steps have a uniform positive neighbour covariance
+by the single odd edge term in \eqref{eq:weight}. Take the limits in
+\eqref{eq:prism}, then $l\to\infty$. Equations \eqref{eq:twoup}--\eqref{eq:prism}
+prove \eqref{eq:cross}, using $E_n(h_n)\ge b_{n+1}(h_n)$.
+
+\subsection{A fixed positive field}
+For the matching upper bound at $h>0$ choose transverse periods $N,N$
+and free ends at depth $k$. Let $b_{N,k}$ be the corresponding second
+difference per area $A=N^2$. With free-end vector $v$ the partition sum
+is $v^\mathsf{T}T^{k-1}v$. After subtracting the affine part from its
+logarithm, the remainder is
+\[
+ R_l=\log(1+\sum_{i>0}a_i\rho_i^{l-1}),\qquad
+ a_i=|\av{v,\psi_i}|^2/|\av{v,\psi_0}|^2,
+\]
+where $\psi_i$ are orthonormal eigenvectors. Thus
+$R_l=\sum_{k\ge l+2}(k-l-1)A b_{N,k}$ by telescoping at fixed $N$.
+Using the mixed integral, \eqref{eq:fkg} and the positive-field estimate
+gives $A b_{N,k}\le CA^2\e^{-\lambda k}$ with $\lambda=2\log\cosh h>0$.
+Consequently $R_l\le1$ at $l=\lceil C'\log N\rceil$ for a large enough
+constant. This avoids estimating the boundary overlaps separately.
+Positivity of the weights gives
+\[
+ A b_{N,n}\le R_{n-2}\le(\e-1)\e^{-g_N(n-2-l)}\qquad(n\ge l+2).
+\]
+To compare with the slab limit integrate all ordinary couplings from
+zero to $K$. Around each measured bond isolate a common transverse
+square of radius $\lfloor N/4\rfloor$ through all layers in both volumes.
+The exposed boundary has $O(nN)$ bonds. Using \eqref{eq:fkg} and the same
+field estimate for each of $O(n)$ bond types per transverse site gives
+$|b_n-b_{N,n}|\le C n^2 N\e^{-\lambda N/4}$. Choose $N=\lceil C''n\rceil$
+with $\lambda C''/4>m_h$. Theorem~\ref{th:period} gives the upper bound
+with rate $m_h$ and so does summation for $E_n$. This and \eqref{eq:plant}
+prove Theorem~\ref{th:slab}.
+
+In particular when $m_0>0$ the radius of $\sum b_j(h)z^j$ equals
+$\e^{2m_0}$ at zero and tends to $\e^{m_0}$ as $h\downarrow0$ through
+positive fields. Indeed $m_h\ge m_0$, and the opposite limiting inequality
+follows by fixing a finite separation in the infimum for $m_h$ and using
+uniqueness at zero. The change of radius concerns the generating variable
+for thickness. It is compatible with continuity of the pressure in $h$.

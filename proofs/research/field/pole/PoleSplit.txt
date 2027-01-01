@@ -1,0 +1,4 @@
+'Pole.slope_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.split_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.off_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

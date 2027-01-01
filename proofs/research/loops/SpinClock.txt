@@ -1,0 +1,5 @@
+'Spin.strip_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.short_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.short_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.estimator_from_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]

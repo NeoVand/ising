@@ -1,0 +1,6 @@
+'FieldGlue.Close.rem_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.off_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.pot_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.pot_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.impact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.wall_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

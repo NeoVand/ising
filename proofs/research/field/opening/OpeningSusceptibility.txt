@@ -1,0 +1,4 @@
+'FieldParity.Local.susceptibility_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.exponential_susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.susceptibility_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.small_susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]

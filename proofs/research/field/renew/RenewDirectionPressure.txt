@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.pressure_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.shell_and_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]

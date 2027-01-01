@@ -1,0 +1,5 @@
+'FieldParity.Local.charging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.pinned_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.pinned_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.relative_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.size_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

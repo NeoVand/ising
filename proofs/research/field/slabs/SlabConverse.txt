@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.radial_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.control_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.finite_iff_cube_control' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'IsingBridge.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBridge.estimate_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBridge.normalize_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBridge.normalize_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBridge.amplitude_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

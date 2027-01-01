@@ -1,0 +1,2 @@
+'IsingWind.Flat.min_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.refine_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

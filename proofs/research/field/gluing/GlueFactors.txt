@@ -1,0 +1,5 @@
+'FieldGlue.Split.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Split.flux_in' depends on axioms: [propext, Classical.choice, Quot.sound]

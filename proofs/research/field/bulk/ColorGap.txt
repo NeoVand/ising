@@ -1,0 +1,4 @@
+'FieldColor.remove_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.mode_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

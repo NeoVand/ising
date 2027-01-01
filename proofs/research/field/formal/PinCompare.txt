@@ -1,0 +1,3 @@
+'HardPin.Joint.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.view_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.graph_cov' depends on axioms: [propext, Classical.choice, Quot.sound]

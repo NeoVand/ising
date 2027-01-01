@@ -1,0 +1,6 @@
+K=0.1: a1=0.000076 <= a2=0.000200 <= 3Q/2=0.142512 True; enclosure for p [0.000276,0.071432], certified [0.000320,0.000320], consistent True
+K=0.18: a1=0.000817 <= a2=0.002462 <= 3Q/2=0.245830 True; enclosure for p [0.003278,0.124962], series [0.004016,0.004016], consistent True
+K=0.221654626: a1=0.001903 <= a2=0.006494 <= 3Q/2=0.295932 True; enclosure for p [0.008397,0.153116], certified [0.003627,0.020976], consistent True
+K=0.3: a1=0.006509 <= a2=0.031981 <= 3Q/2=0.383489 True; enclosure for p [0.038491,0.214245], certified [0.107010,0.126442], consistent True
+K=0.5: a1=0.046287 <= a2=0.292733 <= 3Q/2=0.569828 True; enclosure for p [0.339021,0.477568], certified [0.449000,0.468812], consistent True
+K=1.0: a1=0.246054 <= a2=0.692189 <= 3Q/2=0.849329 True; enclosure for p [0.938243,1.016813], low-T bracket [1.005510,1.006516], consistent True

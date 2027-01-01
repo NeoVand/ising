@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.cut_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.cut_witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.cut_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.free_cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

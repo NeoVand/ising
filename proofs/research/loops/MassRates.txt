@@ -1,0 +1,2 @@
+'Spin.rate_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.estimate_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

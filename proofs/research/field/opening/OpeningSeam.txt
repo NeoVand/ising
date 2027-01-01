@@ -1,0 +1,4 @@
+'Opening.Levels.recut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Change.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Change.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]

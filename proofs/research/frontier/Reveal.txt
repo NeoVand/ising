@@ -1,0 +1,8 @@
+'IsingReveal.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.linearize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.avg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.avg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingReveal.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

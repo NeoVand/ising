@@ -1,0 +1,3 @@
+'SpinVisibility.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinVisibility.commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinVisibility.window' depends on axioms: [propext, Classical.choice, Quot.sound]

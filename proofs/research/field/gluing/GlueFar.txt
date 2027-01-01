@@ -1,0 +1,3 @@
+'FieldGlue.touched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.far_of_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]

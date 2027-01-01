@@ -1,0 +1,6 @@
+'IsingTubes.Atlas.exists_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTubes.Atlas.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTubes.Atlas.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTubes.Atlas.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTubes.Atlas.local_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingTubes.Atlas.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]

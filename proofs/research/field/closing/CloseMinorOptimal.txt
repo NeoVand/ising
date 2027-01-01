@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.Minor.marked_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Minor.minor_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.minor_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]

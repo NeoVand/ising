@@ -1,0 +1,6 @@
+'FieldParity.Local.Zero.Screen.log_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Screen.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Screen.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Screen.delete_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Screen.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Screen.split_tau' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FieldParity.Local.box_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.limit_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.same_box' depends on axioms: [propext, Classical.choice, Quot.sound]

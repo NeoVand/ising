@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.free_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.free_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.finite_row' depends on axioms: [propext, Classical.choice, Quot.sound]

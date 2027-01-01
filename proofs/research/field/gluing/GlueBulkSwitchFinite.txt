@@ -1,0 +1,3 @@
+'FieldParity.Local.event_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.visit_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.moment_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FieldGlue.Close.mixed_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.mixed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.ProfileGap.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.ProfileGap.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.ProfileGap.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]

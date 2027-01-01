@@ -1,0 +1,4 @@
+'FieldParity.Local.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.charge_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.raw_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

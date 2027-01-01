@@ -1,0 +1,3 @@
+'FieldParity.Local.marked_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.cube_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.escape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

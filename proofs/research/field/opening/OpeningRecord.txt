@@ -1,0 +1,3 @@
+'Opening.Record.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Exterior.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Record.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

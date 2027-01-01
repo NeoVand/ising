@@ -1,0 +1,3 @@
+'FieldColor.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldColor.cube' depends on axioms: [propext, Classical.choice, Quot.sound]

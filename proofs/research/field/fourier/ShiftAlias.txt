@@ -1,0 +1,5 @@
+'WindingBand.dual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.alias_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.alias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.synthesis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.weighted_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Opening.Spans.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.marked_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.splice_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.marked_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.output_of_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.physical_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

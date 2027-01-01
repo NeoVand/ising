@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.double_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

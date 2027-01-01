@@ -1,0 +1,4 @@
+'DiagonalStrict.oneFace_of_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.pair_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.cover_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.cube_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

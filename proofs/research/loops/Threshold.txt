@@ -1,0 +1,4 @@
+'IsingThreshold.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingThreshold.omitted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingThreshold.from_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingThreshold.same_sector_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

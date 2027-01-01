@@ -1,0 +1,3 @@
+'FieldParity.Local.visit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.visit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.switch_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

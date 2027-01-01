@@ -1,0 +1,3 @@
+'TilePressure.at_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilePressure.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilePressure.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

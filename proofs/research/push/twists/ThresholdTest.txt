@@ -1,0 +1,5 @@
+'TwistTest.gain_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.cross_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.cross_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.twice_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]

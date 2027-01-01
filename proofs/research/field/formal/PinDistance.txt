@@ -1,0 +1,3 @@
+'HardPin.Contract.pins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.tv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.Contract.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]

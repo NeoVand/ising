@@ -1,0 +1,2 @@
+'Pole.exponential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.axis_window' depends on axioms: [propext, Classical.choice, Quot.sound]

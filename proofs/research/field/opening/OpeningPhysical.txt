@@ -1,0 +1,4 @@
+'Opening.fixed_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.fixed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.extended_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.extended_size' depends on axioms: [propext, Classical.choice, Quot.sound]

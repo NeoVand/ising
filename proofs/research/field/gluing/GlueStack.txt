@@ -1,0 +1,4 @@
+'FieldGlue.Box.split_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.weight_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.cover_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.square_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'IsingCyclic.save_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Tail.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Tail.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.budget_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.round_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

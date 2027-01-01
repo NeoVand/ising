@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.torus_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.seam_increment' depends on axioms: [propext, Classical.choice, Quot.sound]

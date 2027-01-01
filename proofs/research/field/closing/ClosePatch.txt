@@ -1,0 +1,5 @@
+'FieldGlue.Close.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.no_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.detached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Patch.interior' depends on axioms: [propext, Classical.choice, Quot.sound]

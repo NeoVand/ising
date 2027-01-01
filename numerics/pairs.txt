@@ -1,0 +1,12 @@
+f 1 order 0 numerator 16 further zeros 17
+f 1 order 1 numerator 176 -192 further zeros 16
+f 1 order 2 numerator 1864 -5520 5312 -1856 further zeros 14
+f 1 order 3 numerator 19488 -91824 172192 -175296 109440 -35328 3328 further zeros 11
+f 2 order 0 numerator 1536 further zeros 17
+f 2 order 1 numerator 73728 -516096 further zeros 16
+f 2 order 2 numerator 2924544 -51253248 301400064 -582156288 further zeros 14
+f 2 order 3 numerator 95597568 -2583588864 29317988352 -179510575104 606171561984 -983798120448 507569504256 further zeros 11
+f 3 order 0 numerator 23328 further zeros 17
+f 3 order 1 numerator 2262816 -47029248 further zeros 16
+f 3 order 2 numerator 182314152 -8862073920 139707099648 -678067697664 further zeros 14
+f 3 order 3 numerator 11029105152 -771258986928 22611496576320 -378191169980928 3848828981893632 -21553808651071488 49872286221484032 further zeros 11

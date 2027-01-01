@@ -1,0 +1,3 @@
+'DiagonalStrict.exact_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.ExactBlock.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.lower_winding' depends on axioms: [propext, Classical.choice, Quot.sound]

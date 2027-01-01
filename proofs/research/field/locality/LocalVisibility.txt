@@ -1,0 +1,4 @@
+'FieldParity.Local.layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.no_extra_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.open_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.visible' depends on axioms: [propext, Classical.choice, Quot.sound]

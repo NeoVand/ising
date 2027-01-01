@@ -1,0 +1,4 @@
+'FieldParity.Local.Pattern.retract_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.restrict_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.legal_of_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.realizePattern' depends on axioms: [propext, Classical.choice, Quot.sound]

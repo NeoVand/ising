@@ -1,0 +1,3 @@
+'IsingPhase.prefix_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingPhase.nonresonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingPhase.triangular_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

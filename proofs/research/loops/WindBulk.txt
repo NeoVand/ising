@@ -1,0 +1,6 @@
+'IsingWind.Bulk.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Bulk.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Scaling.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.LocalSpin.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.lift_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.LocalSpin.analytic' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.gap_window' depends on axioms: [propext, Classical.choice, Quot.sound]

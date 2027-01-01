@@ -1,0 +1,6 @@
+'IsingShort.eigen_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.strip_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.by_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.ising_short' depends on axioms: [propext, Classical.choice, Quot.sound]

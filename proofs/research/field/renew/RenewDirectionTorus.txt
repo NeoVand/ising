@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.cube_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.periodic_field_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

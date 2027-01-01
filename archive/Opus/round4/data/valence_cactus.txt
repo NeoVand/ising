@@ -1,0 +1,2 @@
+cactus, quartic loops only: branch ends at x=0.161759, K=0.217344, h=0.06726
+cactus, loops of every valence: branch ends at x=0.161529, K=0.216484, h=0.07092

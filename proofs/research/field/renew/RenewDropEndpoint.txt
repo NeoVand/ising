@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.pressure_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

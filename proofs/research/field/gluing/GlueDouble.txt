@@ -1,0 +1,4 @@
+'FieldGlue.Box.nextL' depends on axioms: [propext, Quot.sound]
+'FieldGlue.Box.nextR' depends on axioms: [propext, Quot.sound]
+'FieldGlue.Box.advanceL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.advanceR' depends on axioms: [propext, Classical.choice, Quot.sound]

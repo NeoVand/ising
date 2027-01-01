@@ -1,0 +1,5 @@
+'IsingCyclic.tiles_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.tile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.tile_here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.tile_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.penalty_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

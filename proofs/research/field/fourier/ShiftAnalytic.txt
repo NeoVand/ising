@@ -1,0 +1,5 @@
+'WindingBand.Dispersion.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Comparison.match_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Comparison.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Observations.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Asymptotics.input' depends on axioms: [propext, Classical.choice, Quot.sound]

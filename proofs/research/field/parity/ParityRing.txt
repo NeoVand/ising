@@ -1,0 +1,3 @@
+'FieldParity.one_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.interval' depends on axioms: [propext, Classical.choice, Quot.sound]

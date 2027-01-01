@@ -1,0 +1,3 @@
+'ConeMass.Local.tau_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.Local.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.uniform_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

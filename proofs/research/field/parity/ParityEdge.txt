@@ -1,0 +1,3 @@
+'FieldParity.c_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.expand' depends on axioms: [propext, Classical.choice, Quot.sound]

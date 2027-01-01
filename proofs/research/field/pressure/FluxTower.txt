@@ -1,0 +1,7 @@
+'FieldTower.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.single_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.fit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.drop_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTower.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

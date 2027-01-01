@@ -1,0 +1,5 @@
+'IsingCyclic.Batch.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Regular.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Regular.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.add_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Opening.Hull.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Hull.location' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.mem_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.mem_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.splice_hull' depends on axioms: [propext, Classical.choice, Quot.sound]

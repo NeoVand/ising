@@ -1,0 +1,3 @@
+'MomentInterval.ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.sector_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.interval' depends on axioms: [propext, Classical.choice, Quot.sound]

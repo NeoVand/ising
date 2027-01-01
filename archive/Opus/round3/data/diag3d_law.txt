@@ -1,0 +1,6 @@
+section 5x3 h=0.25: d_*=3.3119 lowest 2nd gap=5.9285  exact p_F(3)-P=5.8784e-06  integral=6.6666e-06  exact/integral=0.8818  leading term alone=7.729e-06
+section 5x3 h=0.5: d_*=4.7694 lowest 2nd gap=8.7359  exact p_F(3)-P=1.1827e-07  integral=1.2320e-07  exact/integral=0.9600  leading term alone=1.550e-07
+section 5x3 h=1.0: d_*=7.0784 lowest 2nd gap=13.3134  exact p_F(3)-P=1.6265e-10  integral=1.6634e-10  exact/integral=0.9778  leading term alone=2.889e-10
+section 5x4 h=0.25: d_*=3.3695 lowest 2nd gap=6.2396  exact p_F(3)-P=5.8784e-06  integral=5.8464e-06  exact/integral=1.0055  leading term alone=6.532e-06
+section 5x4 h=0.5: d_*=4.7853 lowest 2nd gap=9.0111  exact p_F(3)-P=1.1827e-07  integral=1.1986e-07  exact/integral=0.9867  leading term alone=1.476e-07
+section 5x4 h=1.0: d_*=7.0801 lowest 2nd gap=13.4422  exact p_F(3)-P=1.6265e-10  integral=1.6598e-10  exact/integral=0.9799  leading term alone=2.872e-10

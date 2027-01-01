@@ -1,0 +1,3 @@
+'Pole.canonical_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.canonical_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.canonical_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]

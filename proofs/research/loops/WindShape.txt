@@ -1,0 +1,3 @@
+'IsingWind.Flat.Refinement.toStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.Refinement.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Flat.cubic_shape' depends on axioms: [propext, Classical.choice, Quot.sound]

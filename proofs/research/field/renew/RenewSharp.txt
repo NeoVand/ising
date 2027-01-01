@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.sharp_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.sharp_pass' depends on axioms: [propext, Classical.choice, Quot.sound]

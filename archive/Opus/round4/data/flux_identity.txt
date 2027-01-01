@@ -1,0 +1,6 @@
+ring of 3       K=0.5 h=0.0: cover ratio 0.836492016647492  current probability 0.836492016647492  diff -4.4e-16
+ring of 3       K=0.5 h=0.3: cover ratio 0.906318119072296  current probability 0.906318119072295  diff +1.0e-15
+ring of 3       K=0.9 h=0.1: cover ratio 0.638196716094945  current probability 0.638196716094944  diff +1.6e-15
+2x3 strip ring  K=0.5 h=0.0: cover ratio 0.652954743292097  current probability 0.652954743292082  diff +1.5e-14
+2x3 strip ring  K=0.3 h=0.3: cover ratio 0.957131287387660  current probability 0.957131287387728  diff -6.8e-14
+2x3 strip ring  K=0.9 h=0.1: cover ratio 0.641584499804331  current probability 0.641584499804279  diff +5.1e-14

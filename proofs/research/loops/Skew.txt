@@ -1,0 +1,5 @@
+'IsingSkew.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingSkew.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingSkew.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingSkew.signed_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingSkew.skew_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'FieldParity.Local.read_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.partial_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.finite_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Pattern.pos_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.partial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.complete_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

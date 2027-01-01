@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.homogeneous_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_cov_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_increment_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

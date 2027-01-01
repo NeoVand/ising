@@ -1,0 +1,5 @@
+'FieldParity.Local.square_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.sides_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.sides_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.surface_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.covariance_error' depends on axioms: [propext, Classical.choice, Quot.sound]

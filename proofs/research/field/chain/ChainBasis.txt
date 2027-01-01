@@ -1,0 +1,4 @@
+'PeriodChain.coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.parity_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.layer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodChain.layer_end' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FieldParity.Local.mono_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.one_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.extend_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.prod_observable' depends on axioms: [propext, Classical.choice, Quot.sound]

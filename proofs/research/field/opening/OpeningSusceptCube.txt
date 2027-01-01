@@ -1,0 +1,3 @@
+'FieldParity.Local.Suscept.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Suscept.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Suscept.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

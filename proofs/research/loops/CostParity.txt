@@ -1,0 +1,5 @@
+'IsingCost.Network.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Network.reduced_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Network.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Network.twice_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Network.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

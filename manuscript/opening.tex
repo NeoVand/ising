@@ -1,0 +1,260 @@
+\section{Opening a short winding component}\label{sec:local}
+We now work at fixed parameters in the massive regime. Constants $c,C>0$
+may change from line to line. We write $|y|$ for Euclidean norm or the
+shortest Euclidean length on a transverse torus. All estimates are uniform
+over $n\le u,v\le2n$. The proof uses a short period $t$ proportional to $n$,
+chosen small enough that an ordinary component of order $t$ in size can be
+opened without wrapping around either transverse period.
+
+\subsection{Local input and the bulk spin law}
+\begin{lem}[Volume and locality]\label{lem:volume}
+On finite free sets and on the translated tori used below, with any ordinary
+bond strengths between zero and $K$, one has for all large periods
+\begin{equation}\label{eq:volume}
+ \W^{S,T}(D_x\text{ free},\ |D_x|\ge l)\le C\e^{-cl}
+\end{equation}
+for arbitrary sources, where $D_x$ is the ordinary component at $x$.
+For $K<K_c$ constants can be chosen simultaneously for $h\ge0$.
+Changing bonds outside distance $d$ of a spin or a bond changes its mean
+by at most $C\e^{-cd}$. For a product of two spins take the distance from
+the nearer mark.
+\end{lem}
+\begin{proof}
+At fixed $h>0$, condition on both ordinary currents. A free component
+requires all prescribed ghost parities on it to be even. For each such site
+both independent even ghost counts are zero with probability $\cosh^{-2}h$.
+The total source mass is at most one. This proves the first assertion
+for fixed positive field.
+
+For the uniform assertion let $K<K_c$. By sharpness \cite{Sharp}
+the zero-field susceptibility is finite. Take $R$ with $F_R\le\e^{-1}$.
+The separator iteration, now summed over destinations, gives
+\[
+ \sup_x\sum_{d_\infty(x,y)>jR}G_0(x,y)\le B\e^{-j},
+\]
+where $G_0$ is the two-point function on the possibly weakened graph.
+Indeed the full row sum is at most $(2R+1)^3$ plus $F_R$ times its supremum.
+All test cubes embed once the shortest period exceeds $2R+2$ in maximum
+norm. This holds also for a translated axial seam.
+
+For even $U$ the mass of a free $D_x$ containing $U$ is at most
+$\av{\sigma_U}_0$. To prove this switch at fixed total to sources
+$(S\Dif T\Dif U,U)$, feasible because $U$ lies in one free component.
+Drop all restrictions except that the second current has no path from $U$
+to the ghost. The first factor is at most one. In the second current,
+fix the ghost component. Its internal weight is identical with and without
+sources whenever it avoids $U$. The remaining normalized source sum is the
+zero-field moment on its complement. Average over the empty-source ghost
+component and use Griffiths.
+
+At zero field the moment of $U$ is bounded by the sum over partners $y$
+of any chosen $z\in U$ of $G_0(z,y)\av{\sigma_{U\setminus\{z,y\}}}_0$.
+Indeed the component of $z$ must contain a partner in a superposition
+with one sourceless current. Switch that pair and use a union bound.
+Consequently $2k$ marks at distances greater than $L=jR$ cost at most
+$(B\e^{-j})^k$. Put $D=(2L+3)^3$. A connected set containing $x$ of size
+at least $2kD$ admits $2k$ such marks by successively taking the first
+exit from the union of the previous $L$-balls. Each new mark has an earlier
+one within $L+1$. A tree tour of at most $4k$ steps from $x$ gives at most
+$D^{4k}$ choices. Take $j$ so $D^4 B\e^{-j}\le\e^{-1}$, then
+$k=\lfloor l/(2D)\rfloor$.
+
+For locality, spin covariances are bounded by \eqref{eq:volume} with
+$l$ at least the graph distance. Apply \eqref{eq:fkg} to derivatives in
+the changed bonds and sum the exponential over shells of polynomial growth.
+To compare spaces that agree in a neighbourhood, isolate the common
+neighbourhood in each first. This proves the claimed comparisons, including
+passage to infinite volume.
+\end{proof}
+
+We use a local expression for deletion. Put
+\[
+ \log\tau_G(D)=-|D|\log\cosh h-
+ \sum_{e:e\cap D\ne\varnothing}\int_0^K\av{\sigma_e}_{G,D,s}\dd s,
+ \qquad \sigma_{ij}=\sigma_i\sigma_j.
+\]
+All bonds meeting $D$ have strength $s$ in the integrand and the others have
+strength $K$. This follows by isolating $D$. Allocate the integrals to their
+ends in $D$, equally if both belong to it. The resulting bounded contribution
+at a vertex changes by at most $C\e^{-cd}$ if the marked environments agree
+within distance $d$. In particular it has a bulk limit. If a set is divided
+into parts, the error in adding their separate log deletion factors is bounded
+by $C\sum_x\e^{-c d_x}$, where $d_x$ is the distance to a different part.
+This follows by comparison at each vertex. We may use the same estimate
+when charts are cut open and $d_x$ is the distance to their faces.
+
+Our only sharp infinite-volume input is the spin asymptotic
+\begin{equation}\label{eq:oz}
+ C(x)=\frac{\psi(x/|x|)}{|x|}\e^{-\xi(x)}(1+o(1))
+\end{equation}
+with continuous amplitude, uniformly in direction
+\cite{CIV,OZ}. In particular $\psi(e_3)>0$ by the relative asymptotic and
+strict positivity on the axis. The estimate we will need is
+\begin{equation}\label{eq:gauss}
+ C((y,l))\le\frac{C}{l}\e^{-ml-c\min\{|y|^2/l,|y|\}},\qquad l\ge1.
+\end{equation}
+For zero field the curvature assertion follows from \cite[Theorem B]{CIV}.
+For positive field use analyticity of the support function
+\cite[Theorem 1.3]{OZ} and of the boundary of its dual body
+$\{a:a\cdot x\le\xi(x)\ \forall x\}$, as shown in \cite[Section 4]{OZ}.
+For $a(y)=\nabla\xi((y,1))$ the outer unit normal at $a(y)$ is
+$(y,1)/|(y,1)|$. The derivative of this normal with respect to $y$ has rank two at
+zero. Thus $Da(0)$ has rank two. Its last row vanishes by homogeneity,
+and its first two rows form the positive semidefinite matrix $H$, which
+is therefore positive definite. Reflection in each transverse coordinate
+gives zero linear term. Convexity extends the local quadratic lower bound
+to a linear one outside the local cone, giving \eqref{eq:gauss}.
+
+\subsection{A bound retaining the transverse scale}
+Fix $M$ sufficiently large that \eqref{eq:volume} makes the total contribution
+of rings larger than $MT$ exponentially small even after multiplication by
+$\e^{mT}$ and any fixed polynomial in $n$, at lengths $T=t,2t$. Take
+$t=\lfloor\epsilon n\rfloor$, $0<\epsilon<1/(100M)$, decreasing $\epsilon$
+further in Section~\ref{sec:spec}. In this section $T$ denotes a length.
+Write
+\[
+ \mu_T(w)=\frac{\e^{mT}}{2A}\E\NN_T(w).
+\]
+The measure on individual specified rings in this expression will also be
+denoted by $\mu_T$. It counts each occurrence once with its physical
+placement. It uses \eqref{eq:weight} with $k=1$.
+
+\begin{lem}[Width at a typical cut]\label{lem:cut}
+There are constants independent of $n$ such that
+\begin{equation}\label{eq:envelope}
+ \mu_T(w)\le (C/T)\e^{-c|w|^2/T},\qquad \sum_w\mu_T(w)\le C.
+\end{equation}
+More precisely, call a cut regular if every window of $2r$ layers about
+it contains at most $Dr$ vertices of the ring, $1\le r\le T/2$.
+For any fixed sufficiently large $D$ there is $B=B(D)$ such that the
+following holds. At any specified cut the mass, summed over shifts, of
+regular rings for which some window of radius $l\le r\le T/12$ has
+transverse diameter greater than $Br$ is at most $C\e^{-cl}$.
+Here and below a window is unwrapped at its centre using the given shift.
+\end{lem}
+
+\begin{proof}
+We supply the counting details because an unspecified polynomial in this
+estimate would change the spectral conclusion. Restrict first to $|D_*|\le
+MT$, with $D_*$ the ring. The fraction of irregular cuts is at most $C M/D$.
+Indeed select disjoint violating intervals greedily in decreasing order of
+length. Their triples cover all the centres and the sum of their radii is at
+most $MT/D$. Thus it suffices to estimate the mass at one regular cut and
+average over centres.
+
+We first give the rule for opening at one or two cuts. Write
+$W_j=\sum_{x\in D_*}\e^{-a d_T(x_3,j)}$, using distance in layers to a
+cut between two layers, with $a>0$ smaller than the locality exponents.
+If $W_j$ is bounded, only boundedly many occupied bonds cross there.
+Record every such bond of the ring, including its position and whether it
+is odd or positive even. Erase them. In each remaining strip every piece
+touches a recorded endpoint, even if it is a singleton. Its sources are
+precisely its odd ports, the endpoints of erased odd bonds in that strip.
+The number of pieces is bounded.
+
+Move the entire translation to a removed interface by relabelling transverse
+coordinates layer by layer. Every surviving bond is now an ordinary lattice
+step. Each strip can be placed in an ordinary box with transverse cuts a distance
+at least $c n$ from all its pieces. In each transverse coordinate their
+projections are a bounded number of intervals with total length at most
+$MT<n/10$. Choose the middle of a largest vacant gap. One can use a fixed
+finite grid of possible cuts with spacing less than a quarter of the
+guaranteed gap length. Include the grid choice in the record. The deletion
+formula compares the original weight with the product of the bulk weights
+of the opened strips at cost
+\[
+ \exp\big\{C\textstyle\sum_j W_j+C|D_*|\e^{-cn}\big\}
+\]
+times bounded erased bond factors. The internal factor $2^{1-k}$ for
+opening into $k$ pieces is at most one. All pieces in a strip initially
+share one deletion factor.
+
+At a fixed record, specify the port partition among pieces if necessary.
+The resulting events in independent large free boxes are disjoint as
+the original ring varies. Starting at every recorded endpoint, recover
+the entire specified components, then replace the erased edges. In
+particular even-only pieces must be retained through this step. For each
+fixed $n$ all sums are finite, so one may take the free-box limit after
+enlarging the events. A strip with odd flux on its two faces has an odd
+number of odd ports on each. Its total weight is bounded by the covariance
+of the two port products, by switching, since some free piece meets one
+face oddly. By \eqref{eq:fkg} this costs at most a sum of boundedly many
+bulk spin covariances across the strip. This inference uses full free boxes,
+without assuming that a connected correlation increases when bonds are
+restored.
+
+Now consider a regular central cut. Let $r$ be the largest integer up to
+$T/12$ for which the window diameter exceeds $Br$, or zero if there is
+none. Use shortest transverse distance in the local chart. For bounded $r$
+open at the centre. The positions are within bounded distance of one
+chosen port, so there are $O(A)$ records. The cut weight $W$ is bounded
+by regularity. With one strip of length $T$, opposite ports differ by
+$w+O(1)$ modulo the periods. Equations \eqref{eq:fkg} and \eqref{eq:gauss}
+give a contribution at most $(C/T)\e^{-c|w|^2/T}$ after normalization,
+since $|w|=O(T)$.
+
+For large $r$, choose cuts on both sides at distances between $2r$ and
+$3r$. On each side a cut with $W_j\le C_D$ exists. Sum $W_j$ over that
+interval, using the regularity bound out to $4r$ and summing the remaining
+exponential tail by successive shells. This gives $O_D(r)$.
+The middle strip has length $s$ between $4r-O(1)$ and $6r+O(1)$.
+It has $O_D(r)$ vertices of the ring and at most $P=P(D)$ pieces.
+Group its pieces by the transitive closure of separation at most $r$ in three-dimensional graph distance inside the
+strip, minimized over transverse periods.
+Each group has diameter at most $(4D+2P+10)r$ by connectedness of each
+piece. Choose $B$ larger than this constant. There are at least two groups
+meeting the central window, and each such group has at least $r$ vertices
+because its pieces reach an end of the strip.
+
+Different groups have separation greater than $r$, so their deletion factors
+can be separated at cost $\exp(O_D(r\e^{-cr}))$. Record the grouping and
+use independent boxes for the groups. Some group has odd port parity on
+both faces, since each piece has even total parity and each face is odd.
+It costs at most $C\e^{-ms}$ by the port covariance bound. Of the two groups meeting the central window at least one is distinct from
+this odd group. That other group contains a piece of size at least $r$
+anchored at a recorded endpoint. It costs at most $C\e^{-cr}$ by
+\eqref{eq:volume}. Other groups cost at most one by normalization. Include the chosen odd
+group, the large piece and its anchoring port in the record. This costs a
+bounded factor. Before dropping any restriction one recovers the original
+pieces by following all recorded ports in the independent boxes.
+This extra exponential pays for the choice of all ports.
+
+Indeed, if $4r\le\lfloor T/12\rfloor$, maximality of $r$ puts all ports
+within $4Br$ of one chosen port in the centre chart. Otherwise $T=O(r)$
+and the same conclusion holds with a larger constant because $n=O(T)$.
+Including both cuts there are at most $CA(1+r)^p$ records for a fixed
+power $p$. In the exterior strip the two groups of face positions differ
+by $w+O(r)$ modulo the periods. Its length is $T-s\ge T/2-O(1)$.
+Thus its cost is at most
+\[
+ \frac C T \e^{-m(T-s)}\exp\{-c(|w|-Cr)_+^2/T\}.
+\]
+The lost one-step offsets in each strip are absorbed in the constants.
+Since $|w|=O(T)$, the product with the extra exponential above, including
+the polynomial, is bounded after normalization by
+$(C/T)\e^{-c' r-c'|w|^2/T}$. This follows by separating $|w|\le2Cr$
+from its complement. Summing in $r$ and averaging regular centres gives
+\eqref{eq:envelope}. Summing first in $w$ and then over $r\ge l$ proves
+the second assertion. The initially discarded tail is absorbed by
+decreasing the exponential constants.
+\end{proof}
+
+\subsection{From rings to traces}
+Let $q=(2\pi k_1/u,2\pi k_2/v)$ run over the dual grid in $[-\pi,\pi)^2$.
+Transverse translation commutes with the transfer. Write
+$S_q(T)=\sum_{i>0:\,q_i=q}\rho_i^T$, omitting the Perron state also at
+$q=0$, and $Y_q(T)=\e^{mT}S_q(T)$. For $T=t,2t$ we claim
+\begin{equation}\label{eq:Mu}
+ Y_q(T)=\sum_w\e^{-iq\cdot w}\mu_T(w)+O(\e^{-cT}),\qquad
+ \sum_q Y_q(T)\le CA/T .
+\end{equation}
+Indeed $Q_T(0)\le\E\NN_T(0)$, so \eqref{eq:trace} gives the sum bound.
+In a shifted trace the centered part
+$U_T(w)=\sum_q \e^{iq\cdot w}S_q(T)$ is bounded in modulus by $X_T$.
+Equation \eqref{eq:cover} gives
+$Q_T(w)=2U_T(w)+O(X_T^2)$ since $X_{2T}\le X_T^2$.
+Fixing one specified ring leaves the empty pair on its induced complement.
+There the probability of another ring is at most $CAT\e^{-cT}$ by
+\eqref{eq:volume} and a union bound. Thus
+$0\le\E\NN_T(w)-Q_T(w)\le CAT\e^{-cT}\E\NN_T(w)$.
+Fourier inversion proves \eqref{eq:Mu}, with all polynomial losses absorbed.

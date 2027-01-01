@@ -1,0 +1,7 @@
+f 1 axial mass after adding log(z f) -6 -25 -72 -857/2
+pressure after subtracting 3K+h 1 5/2 28/3 181/4 1191/5 4096/3 56806/7 398797/8 2801503/9 3942221/2
+scaled return 1 1 6 43 242 1741
+scaled return 2 0 0 0 16 0
+scaled return 3 0 0 0 0 32
+scaled return 4 0 0 0 0 0
+scaled return 5 0 0 0 0 0

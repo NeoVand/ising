@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.edge_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.edge_step' depends on axioms: [propext, Classical.choice, Quot.sound]

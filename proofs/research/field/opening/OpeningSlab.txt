@@ -1,0 +1,5 @@
+'Opening.Path.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Slabs.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Slabs.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Slabs.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Slabs.radius' depends on axioms: [propext, Classical.choice, Quot.sound]

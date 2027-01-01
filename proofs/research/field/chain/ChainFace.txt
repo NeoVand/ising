@@ -1,0 +1,4 @@
+'ShapeSymmetry.axis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.diagonal_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.diagonal_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapeSymmetry.even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

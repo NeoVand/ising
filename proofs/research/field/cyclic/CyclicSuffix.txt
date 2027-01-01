@@ -1,0 +1,5 @@
+'IsingCyclic.Valid.partialSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Valid.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.enlarge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Suffix.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Suffix.openBound' depends on axioms: [propext, Classical.choice, Quot.sound]

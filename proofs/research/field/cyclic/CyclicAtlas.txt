@@ -1,0 +1,5 @@
+'IsingCyclic.marked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.plain_by_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Atlas.by_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Atlas.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Atlas.unrooted' depends on axioms: [propext, Classical.choice, Quot.sound]

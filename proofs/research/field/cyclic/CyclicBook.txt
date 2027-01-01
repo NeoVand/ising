@@ -1,0 +1,5 @@
+'IsingCyclic.Book.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Book.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Book.pair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Book.join_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Book.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]

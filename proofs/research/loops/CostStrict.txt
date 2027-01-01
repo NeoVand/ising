@@ -1,0 +1,7 @@
+'IsingCost.finite_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.detour_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.interval_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Charts.protrusion_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Charts.active_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Charts.strict_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

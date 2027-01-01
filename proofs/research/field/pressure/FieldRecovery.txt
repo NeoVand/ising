@@ -1,0 +1,5 @@
+'FieldBand.trace_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.add_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.from_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldBand.trace_small' depends on axioms: [propext, Classical.choice, Quot.sound]

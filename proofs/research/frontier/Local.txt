@@ -1,0 +1,8 @@
+'IsingLocal.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.Control.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.Control.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.Control.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.Control.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.Control.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingLocal.Control.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]

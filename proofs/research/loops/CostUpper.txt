@@ -1,0 +1,7 @@
+'IsingCost.Mesh.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Mesh.fine_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Mesh.from_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Mesh.limit_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Mesh.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Mesh.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Mesh.strict' depends on axioms: [propext, Classical.choice, Quot.sound]

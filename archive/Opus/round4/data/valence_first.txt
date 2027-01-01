@@ -1,0 +1,2 @@
+x=0.1: six parallel links (8/45)sum g^6 = 2.014202e-06 = 2.0142 x^6;  D7 = (8/9) sum g^3 g^3 g = 1.239183e-06 = 123.918 x^8;  D6 triangle = -121.239 x^8
+x=0.02: six parallel links (8/45)sum g^6 = 6.976574e-11 = 1.0901 x^6;  D7 = (8/9) sum g^3 g^3 g = 1.268885e-12 = 49.566 x^8;  D6 triangle = -52.509 x^8

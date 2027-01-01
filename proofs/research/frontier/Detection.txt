@@ -1,0 +1,6 @@
+'IsingDetection.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingDetection.gram_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingDetection.pair_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingDetection.one_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingDetection.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingDetection.outside' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'IsingCost.Fits.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Paired.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Charts.buffer_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

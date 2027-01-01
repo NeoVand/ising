@@ -1,0 +1,5 @@
+'Spin.both_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.push_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.two_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.both_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pin_slab' depends on axioms: [propext, Classical.choice, Quot.sound]

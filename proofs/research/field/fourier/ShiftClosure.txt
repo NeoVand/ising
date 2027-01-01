@@ -1,0 +1,2 @@
+'WindingBand.derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.from_deficits' depends on axioms: [propext, Classical.choice, Quot.sound]

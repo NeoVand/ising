@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.move_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.move_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.move_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.move_inj' depends on axioms: [propext, Classical.choice, Quot.sound]

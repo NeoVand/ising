@@ -1,0 +1,5 @@
+'FieldParity.Local.Zero.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.explicit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.free_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.periodic_control' depends on axioms: [propext, Classical.choice, Quot.sound]

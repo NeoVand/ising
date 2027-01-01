@@ -1,0 +1,8 @@
+'BulkBridge.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.point_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.point_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.physical_metric' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Opening.Below.add' does not depend on any axioms
+'Opening.Path.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.Path.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.odd_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.reroute' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'IsingCyclic.event_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Events.expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Events.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

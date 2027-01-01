@@ -1,0 +1,6 @@
+'Spin.mirror_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reflected_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reflected_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reflected_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reflect_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.reflected_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

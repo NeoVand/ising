@@ -1,0 +1,8 @@
+'BulkBridge.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.physical' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SpinOverlap.Bulk.Decay.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Bulk.Decay.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Bulk.real_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Bulk.Decay.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Bulk.Decay.origin' depends on axioms: [propext, Classical.choice, Quot.sound]

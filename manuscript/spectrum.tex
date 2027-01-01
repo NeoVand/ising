@@ -1,0 +1,136 @@
+\section{Counting the levels and evaluating the pressure}\label{sec:spec}
+\subsection{The spin identifies the energy}
+We finish the proof of Theorem~\ref{th:period}. The quantity that calibrates
+the trace is the centered spin at transverse momentum $q$ in the infinite
+cylinder. Let $C^{\rm cyl}(y,T)$ denote its real-space covariance and put
+\[
+ D_q(T)=\sum_y\e^{-iq\cdot y}C^{\rm cyl}(y,T)
+       =\sum_{i>0:\,q_i=q}a_i(q)\rho_i^T,\qquad a_i(q)\ge0 .
+\]
+Here $y$ ranges over the section. The weights are squared projections
+of the centered plane spin $A^{-1/2}\sum_y\e^{iq\cdot y}
+(\sigma_y-\av{\sigma_y})$ acting on the normalized Perron vector.
+Reflection permits either sign convention for momentum. By
+Lemma~\ref{lem:volume}, $\sum_i a_i(q)=D_q(0)\le C$ uniformly.
+
+For $T=t,2t$ one can replace $D_q(T)$ by the transverse Fourier series
+of the bulk covariance at cost $O(\e^{-c n})$. Indeed for $|y|_\infty<n/8$
+isolate a common box of radius $\lfloor n/3\rfloor$ around the origin,
+first taking a long finite axial period. The local comparison applies
+uniformly for $T<n/10$. Remaining terms in both sums are exponentially
+small by the volume bound. Choose $\epsilon$ so that $2m\epsilon<c$.
+For each fixed $B$, uniformly on $|q|\sqrt t\le B$,
+\begin{equation}\label{eq:spin}
+ \e^{mT}D_q(T)=A_{\rm sp}\exp(-T q^\mathsf{T}H^{-1}q/2)+o(1),
+ \qquad A_{\rm sp}=\frac{2\pi\psi(e_3)}{\sqrt{\det H}}>0 .
+\end{equation}
+In fact on $y=\sqrt T\,z$ with $z$ bounded, the exponent in
+\eqref{eq:oz} is $mT+z^\mathsf{T}Hz/2+o(1)$. The sum becomes a
+two-dimensional Gaussian integral with mesh $T^{-1/2}$.
+Equation \eqref{eq:gauss} bounds the discarded tails uniformly.
+
+Set $x_i=(\e^m\rho_i)^t$ in a fixed centered sector, $S=\sum_i x_i$,
+$U=\sum_i x_i^2$ and $x_*=\max_i x_i$. By \eqref{eq:spin},
+$S\ge c_B>0$ in this window. Proposition~\ref{prop:splice} gives
+\[
+ 0\le S-x_*\le (S^2-U)/S=o(1).
+\]
+The other terms in \eqref{eq:spin} at both lengths are therefore $o(1)$
+after tilting. Taking the ratio at $2t$ and $t$ removes $A_{\rm sp}$ and
+gives $x_*=\exp(-tq^\mathsf{T}H^{-1}q/2)+o(1)$. This proves
+\eqref{eq:branch}, simplicity and the stated remainder by positivity and
+boundedness of $n/t$. It also shows that the spin weight of this level
+tends to $A_{\rm sp}$ in that window.
+
+For any fixed $r>0$ a level with $-\log\rho_i\le m+r/n$ contributes at
+least $\e^{-rt/n}$ to $Y_q(t)$. Equation \eqref{eq:uv} confines all such
+levels to a bounded window in $\sqrt n\,q$. In that window only the
+largest level in each sector can qualify. Counting grid points in the
+ellipse $nq^\mathsf{T}H^{-1}q\le 2r$ with an arbitrarily small enlargement
+and contraction gives the asserted count. The same confinement and the
+zero sector give $g_{u,v}=m+o(n^{-1})$.
+
+\subsection{The trace removes the spin amplitude}
+The contribution of $|q|\sqrt t>B$ to $\e^{mn}X_n$ is bounded by
+\[
+ \left(\sup_{|q|\sqrt t>B}Y_q(t)\right)^{n/t-1}
+ \sum_qY_q(t).
+\]
+It is $o(A/n)$ in the successive limits by \eqref{eq:Mu} and
+\eqref{eq:uv}. On compact windows the Riemann sum from \eqref{eq:branch}
+now yields
+\begin{equation}\label{eq:finaltrace}
+ \frac{n}{A}\e^{mn}X_n\longrightarrow
+ \frac{1}{(2\pi)^2}\int_{\R^2}\e^{-z^\mathsf{T}H^{-1}z/2}\dd z
+ =\frac{\sqrt{\det H}}{2\pi}.
+\end{equation}
+The pressure drop is $[2\log(1+X_n)-\log(1+X_{2n})]/(2nA)$.
+Since $X_{2n}\le X_n^2$, each first-round drop is
+$(1+o(1))X_n/(nA)$ on its own section. Equation \eqref{eq:finaltrace}
+uniformly bounds all subsequent rounds by a convergent dyadic tail
+$O(n^{-2}\e^{-2mn})$. This proves \eqref{eq:pressure} and \eqref{eq:cancel}.
+
+There is also a spatial consequence. The identical tail bound permits
+a unit Fourier phase. For $w/\sqrt n\to z$,
+\[
+ Q_n(w)\sim\frac{A\sqrt{\det H}}{\pi n}
+ \e^{-mn-z^\mathsf{T}Hz/2}.
+\]
+Indeed the shifted trace has the Gaussian Fourier limit and the quadratic
+error in \eqref{eq:cover} is negligible. Comparing with \eqref{eq:oz}
+gives $2A C((w,n))/Q_n(w)\to A_{\rm sp}$. The same spin factor that
+drops out of the pressure can thus be recovered by a ratio of measurements.
+
+\subsection{Two finite diagnostics}
+The difference in \eqref{eq:splice} has a direct interpretation at finite
+width. Let $N_q=S_q(n)^2/S_q(2n)$ and write $p_i$ for the shares of
+$S_q(n)$ in decreasing order. If $N_q<2$, then
+\begin{equation}\label{eq:share}
+ p_1\ge \tfrac12(1+\sqrt{2/N_q-1}),\qquad
+ (\rho_2(q)/\rho_1(q))^n\le(1-p_1)/p_1 .
+\end{equation}
+Indeed $p_1\ge1/N_q>1/2$ and $\sum_i p_i^2\le p_1^2+(1-p_1)^2$.
+Here the indices are within a centered sector.
+
+This test can use physical spin sums alone. Set
+$Z_q^*(l)=A^{-1}\sum_w\e^{-iq\cdot w}Z_l(w)$,
+$U=Z_0^*(2n)$ and $V=Z_0^*(4n)$. For $x=\lambda_0^n$,
+\[
+ \sqrt{V/U}\le x\le V^{1/4},\qquad
+ N_q=\frac{(Z_q^*(n)-\one_{q=0}x)^2}
+ {Z_q^*(2n)-\one_{q=0}x^2}.
+\]
+If $2V>U^2$ then $x^2\ge(U+\sqrt{2V-U^2})/2$ by applying the
+same concentration inequality to all powers in the uncentered zero sector.
+More generally, if $S_q(n)\le s$ and $b\le S_q(2n)\le b'$, its largest
+$n$th power lies in $[b/s,\min(s,\sqrt{b'})]$.
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=\linewidth]{counts.pdf}
+\caption{Excess over one effective state from 225 shifted traces. Squares denote width three and circles width four. Each point represents a symmetry orbit. The ordinate is logarithmic. The intervals from outward rounding are smaller than the symbols. Lines join the sampled momenta}\label{fig:counts}
+\end{figure}
+
+Figure~\ref{fig:counts} uses three lengths, every shift and six parameter
+and size combinations. We enclose the transfer factors by Taylor bounds,
+multiply nonnegative vectors rounding outwards, and use rational Fourier
+weights after pairing conjugate characters for $n=3,4$. The 75 sector
+intervals give $N_q<1.00513$ in every width-four sample. Equation
+\eqref{eq:share} gives a leading share exceeding $99.74\%$. Both the depth
+and the width vary between the two series. These data provide a finite
+test of the counting observable, with no inference about the onset of
+the asymptotic regime.
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=.96\linewidth]{delay.pdf}
+\caption{Visibility of a low mode on a $5\times5$ section at $K=\tfrac12\log(7/4)$. \textbf{a} The two lowest centered energies in the translation and square invariant subspace. The dotted line marks $h=0.042$. \textbf{b} At this field the dashed curve uses only those two states in the trace. The solid curve uses the entire connected zero-momentum spin signal. The two denominators differ}\label{fig:delay}
+\end{figure}
+
+The actual spin weights matter at accessible widths. At $K=\tfrac12\log(7/4)$,
+$h=0.042$ on a $5\times5$ layer the lowest centered invariant level
+first contributes over half of the connected zero-momentum spin signal
+at separation 43 (Fig.~\ref{fig:delay}). In a transfer iteration projected
+off the Perron vector its shares at 42 and 43 are $0.49357$ and $0.50817$.
+A calculation on the full translation-invariant space agrees with the
+square-invariant calculation to $4\times10^{-15}$ in these shares through
+separation 50. These are floating-point checks. The finite trace estimate
+and the proof of Theorem~\ref{th:period} do not depend on this diagonalization.

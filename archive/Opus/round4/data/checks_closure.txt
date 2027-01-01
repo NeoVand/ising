@@ -1,0 +1,7 @@
+x=0.1: D4=7.676337e-05  D6=8.018134e-07
+x=0.159: D4=2.115570e-03  D6=-7.610319e-04
+lambda=0.3: path formula error 1.4e-17, min off-diagonal -1.6e-18 (ferromagnetic)
+lambda=0.8: path formula error 2.8e-17, min off-diagonal -1.2e-17 (ferromagnetic)
+ellipse condition max over 4e5 random complex couplings: 1.0000 (<1 needed)
+zeros of 1+a(v+w)+vw with |v|=radius: min |w|/radius = 1.0000 (>=1 needed)
+K=0.2 series pressure 0.75940314 (tail 1.0e-06); certified interval [0.748268,0.761563] contains it: True

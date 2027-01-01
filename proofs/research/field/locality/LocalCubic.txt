@@ -1,0 +1,5 @@
+'FieldParity.Local.infinite_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.cubic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.physical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.physical_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

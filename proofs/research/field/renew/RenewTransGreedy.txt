@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.rising.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.rising.translate' depends on axioms: [propext, Classical.choice, Quot.sound]

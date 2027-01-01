@@ -1,0 +1,7 @@
+'BulkBridge.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BulkBridge.stable_add' depends on axioms: [propext, Classical.choice, Quot.sound]

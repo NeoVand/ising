@@ -1,0 +1,1 @@
+'PeriodChain.periodic_shape' depends on axioms: [propext, Classical.choice, Quot.sound]

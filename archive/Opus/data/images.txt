@@ -1,0 +1,38 @@
+ h  n   U(n)exact     band sum/U    p_n-P        image/actual    Phat-P        image/actual
+0.25 2  5.886133e-02  0.94535   1.4624e-02  0.61693      -6.5349e-03  0.0575
+0.25 3  5.130748e-03  0.98503   5.2652e-04  0.92417      -4.1854e-05  0.1254
+0.25 4  6.625736e-04  0.99857   3.0692e-05  0.98944      -3.5481e-07  0.2573
+ 0.5 2  1.029106e-02  0.96408   3.1765e-03  0.81382      -6.5719e-04  0.0440
+ 0.5 3  6.690804e-04  0.99818   7.3375e-05  0.98623      -9.3956e-07  0.1128
+ 0.5 4  4.908352e-05  0.99987   2.2985e-06  0.99901      -2.1922e-09  0.2143
+ 1.0 2  8.697221e-04  0.99454   3.1074e-04  0.95117      -1.5231e-05  0.0236
+ 1.0 3  2.497697e-05  0.99992   2.7723e-06  0.99892      -2.8339e-09  0.0508
+ 1.0 4  6.232846e-07  1.00000   2.9216e-08  0.99998      -6.3943e-13  0.1079
+Estimators from ONE section using only n^2 lowest sector eigenvalues: P_band=p_cyl-(2/n^3) sum_q e^{-n w_n(q)}
+0.25 3 p_cyl-P=3.370e-04  P_band-P=-3.738e-05  ref tail 1.8e-09
+0.25 4 p_cyl-P=2.034e-05  P_band-P=-3.330e-07  ref tail 1.8e-09
+0.25 5 p_cyl-P=1.383e-06  P_band-P=-4.298e-09  ref tail 1.8e-09
+ 0.5 3 p_cyl-P=4.860e-05  P_band-P=-8.689e-07  ref tail 2.9e-17
+ 0.5 4 p_cyl-P=1.532e-06  P_band-P=-2.029e-09  ref tail 2.9e-17
+ 0.5 5 p_cyl-P=5.220e-08  P_band-P=-5.951e-12  ref tail 2.9e-17
+ 1.0 3 p_cyl-P=1.847e-06  P_band-P=-2.717e-09  ref tail 1.3e-32
+ 1.0 4 p_cyl-P=1.948e-08  P_band-P=-6.037e-13  ref tail 1.3e-32
+ 1.0 5 p_cyl-P=2.193e-10  P_band-P=-3.775e-15  ref tail 1.3e-32
+dispersion: m=w(0), curvature a (J=a Id, w=m+q^2/(2a)), diagonal rate xi(1,0,1)=max_k[k+w(ik)]
+h=0.1 m=1.48632 J=2.0726 xi110=2.2542 kappa*=1.272  xi110-m=0.7679  min(4h)=0.4  n=4 lower bound (20)/actual: nan
+h=0.25 m=2.21379 J=4.3850 xi110=3.4571 kappa*=1.879  xi110-m=1.2433  min(4h)=1.0  n=4 lower bound (20)/actual: 0.608
+h=0.5 m=3.00489 J=9.7551 xi110=4.8728 kappa*=2.591  xi110-m=1.8679  min(4h)=2.0  n=4 lower bound (20)/actual: 0.763
+h=1.0 m=4.20848 J=33.0754 xi110=7.1725 kappa*=3.746  xi110-m=2.9640  min(4h)=4.0  n=4 lower bound (20)/actual: 1.651
+Second-order estimator, one n x n section: P2 = p_cyl - (2/n)<e^{-nw}> - (2/n)<cos(n q1) e^{-nw}>, w interpolated from the SAME section
+ 0.1 3  p_cyl-P=+nan  first order +nan  second order +nan   P2=0.842059000236
+ 0.1 4  p_cyl-P=+nan  first order +nan  second order +nan   P2=0.843061820988
+ 0.1 5  p_cyl-P=+nan  first order +nan  second order +nan   P2=0.843085174533
+0.25 3  p_cyl-P=+3.370e-04  first order -2.991e-05  second order -3.173e-05   P2=0.966816854037
+0.25 4  p_cyl-P=+2.034e-05  first order -1.965e-07  second order -2.303e-07   P2=0.966848356765
+0.25 5  p_cyl-P=+1.383e-06  first order -1.892e-09  second order -2.491e-09   P2=0.966848584566
+ 0.5 3  p_cyl-P=+4.860e-05  first order -7.729e-07  second order -7.969e-07   P2=1.193684360260
+ 0.5 4  p_cyl-P=+1.532e-06  first order -1.380e-09  second order -1.542e-09   P2=1.193685155584
+ 0.5 5  p_cyl-P=+5.220e-08  first order -2.869e-12  second order -3.640e-12   P2=1.193685157123
+ 1.0 3  p_cyl-P=+1.847e-06  first order -2.611e-09  second order -2.638e-09   P2=1.674791088356
+ 1.0 4  p_cyl-P=+1.948e-08  first order -5.109e-13  second order -5.342e-13   P2=1.674791090993
+ 1.0 5  p_cyl-P=+2.193e-10  first order -3.775e-15  second order -3.775e-15   P2=1.674791090993

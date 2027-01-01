@@ -1,0 +1,5 @@
+'IsingGeometry.Cell.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGeometry.Cell.same_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGeometry.Cell.fixed_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGeometry.Cheapest.ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGeometry.select' depends on axioms: [propext, Classical.choice, Quot.sound]

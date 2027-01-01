@@ -1,0 +1,3 @@
+'ConeMass.path_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.block_plug' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.unglue' depends on axioms: [propext, Classical.choice, Quot.sound]

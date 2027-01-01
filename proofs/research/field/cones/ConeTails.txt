@@ -1,0 +1,4 @@
+'ConeMass.tail_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.several' depends on axioms: [propext, Classical.choice, Quot.sound]

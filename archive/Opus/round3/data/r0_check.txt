@@ -1,0 +1,2 @@
+3x3 periodic layer, t=0.3, r=0.01: max relative deviation of band/r from correlation-matrix eigenvalues 6.53e-04
+3x3 periodic layer, t=0.3, r=0.001: max relative deviation of band/r from correlation-matrix eigenvalues 6.53e-06

@@ -1,0 +1,153 @@
+\section{What does the box count?}
+Double one period of a periodic Ising box. The pressure per site falls.
+How much it falls depends on every excited eigenvalue of the transfer matrix
+in that direction. A spin correlation samples the same eigenvalues with
+weights set by the spin operator. Even perfect knowledge of its leading
+asymptotic leaves a counting question. How large is the trace of the states
+that contribute on the scale of the box?
+
+The reverse question is how much spectral information a spin measurement
+can conceal. At high field two isolated states exhaust the plane-spin
+signal up to a fraction of order $\exp(-10h)$ at fixed coupling. We show
+in Theorem~\ref{th:motion} that even this small remainder obstructs every
+linear recurrence with polynomial coefficients in the separation for
+generic positive field.
+
+We study the physical partition function
+\[
+ Z_G(K,h)=\sum_{\sigma\in\{-1,1\}^{V(G)}}
+ \exp\left(K\sum_{ij\in E(G)}\sigma_i\sigma_j+h\sum_{i\in V(G)}\sigma_i\right)
+\]
+on the simple cubic lattice with each nearest-neighbour bond counted once,
+$K>0$ and $h\ge0$. Spin reversal covers negative fields. Write $p_n$ for
+$n^{-3}\log Z$ on the periodic cube and $p$ for its limit. Cutting bonds
+changes $\log Z$ by at most the sum of their couplings. Tiling by boxes and
+discarding their boundaries gives the common free and periodic limit. Bulk
+expectations use free boundaries. Let
+\[
+ C_h(x)=\av{\sigma_0\sigma_x}_h-\av{\sigma_0}_h\av{\sigma_x}_h,\qquad
+ \xi_h(v)=\lim_{k\to\infty}-k^{-1}\log C_h(kv),\qquad m_h=\xi_h(e_3).
+\]
+For integer $v\ne0$ the limit follows by conditioning on an intermediate spin.
+The conditional covariances are nonnegative by positive association
+\cite{FKG}. The covariance of the conditional means is the product of
+the two covariances with that spin divided by its variance. Thus
+$C_h(x+y)\ge C_h(x)C_h(y)$. Neighbour covariances are positive by conditioning
+on the remaining spins and using monotone regression. Subadditivity gives a
+continuous homogeneous extension of $\xi_h$ to $\R^3$. At zero field the free
+state is symmetric. Its mass can vanish even when a pure phase has short
+connected correlations. We suppress $h$ when fixed.
+
+Our \emph{massive regime} is $h>0$ or $h=0$ with $K<K_c$, where $K_c$
+is the zero-field critical coupling. Put $H=D_y^2\xi((y,1))|_{y=0}$, a
+positive definite two by two matrix in this regime. On a periodic section
+of sides $u,v$ and area $A=uv$, let $T$ be the symmetric one-layer transfer
+with in-plane energy and field divided equally between its ends. Write
+$\lambda_0>\lambda_1\ge\cdots>0$ for its eigenvalues and
+$\rho_i=\lambda_i/\lambda_0$. Indeed $T$ is a positive diagonal congruence
+of the tensor product of kernels with eigenvalues $2\cosh K,2\sinh K$.
+Write $g_{u,v}=-\log\rho_1$, $g_n=g_{n,n}$ and
+$\pc=n^{-2}\log\lambda_0$ on the square section.
+
+\begin{thm}[Periodic pressure]\label{th:period}
+At each fixed point of the massive regime,
+\begin{equation}\label{eq:pressure}
+ p_n-p=\frac{3\sqrt{\det H}}{2\pi n^2}\e^{-mn}(1+o(1)),
+ \qquad g_{u,v}=m+o(n^{-1})\quad(n\le u,v\le2n).
+\end{equation}
+For $q$ on the reciprocal grid $(2\pi k_1/u,2\pi k_2/v)$ represented in
+$[-\pi,\pi)^2$, take the complex translation sector of character
+$\e^{iq\cdot w}$ and omit the Perron state. Uniformly for these sections
+and each fixed $B<\infty$, the centered spectrum in momentum $|q|\le B/\sqrt n$ has a largest ratio $\rho(q)$ with
+\begin{equation}\label{eq:branch}
+ -\log\rho(q)=m+\tfrac12 q^\mathsf{T}H^{-1}q+o(n^{-1}).
+\end{equation}
+It is simple within the sector for sufficiently large $n$. The remaining
+$n$th powers there sum to $o(\e^{-mn})$ per sector. For each $r>0$,
+\[
+ \#\{i>0:-\log\rho_i\le m+r/n\}
+ \sim\frac{A r\sqrt{\det H}}{2\pi n}.
+\]
+\end{thm}
+Each of the three first doublings contributes one third of the leading
+excess. With $p_{n,n,2n}$ the pressure per site on the once-doubled cube,
+\begin{equation}\label{eq:cancel}
+ 3p_{n,n,2n}-2p_n=p+o(n^{-2}\e^{-mn}).
+\end{equation}
+This cancellation does not specify a second exponential rate.
+
+\begin{thm}[Field and finite width]\label{th:field}
+For $0\le a\le b$, $n\ge3$ and $x\ne0$,
+\begin{align}
+ g_n(b)-g_n(a)&\ge2[\pc(b)-\pc(a)],\label{eq:g}\\
+ C_b(x)&\le C_a(x)\e^{-2(|x|_1+1)[p(b)-p(a)]}.\label{eq:C}
+\end{align}
+Both pressure gains are at least $\log(\cosh b/\cosh a)$. In particular
+$\xi_b(x)-\xi_a(x)\ge 2|x|_1[p(b)-p(a)]$.
+At zero field let $\B_R=[-R,R]^3\cap\Z^3$, $R\ge1$, and put
+\[
+ F_R=\sum_{|x|_\infty=R}\av{\sigma_0\sigma_x}_{\B_R,0},
+ \qquad L_R=-R^{-1}\log F_R,\qquad A_R=24R^2+2.
+\]
+With free boundaries on $\B_R$ and $n>2R+2$,
+\begin{equation}\label{eq:shell}
+ m_0,\ g_n(0)\in[L_R,L_R+R^{-1}\log A_R].
+\end{equation}
+For every $K>0$, $-n^{-1}\log(p_n(0)-p(0))\to m_0$.
+\end{thm}
+
+Free faces give a different answer. Write $f_n$ for the log partition
+function per transverse site of $n$ layers with free ends, in the limit
+of infinite transverse area, and $f_0=0$. Define $b_1=f_1$,
+$b_n=f_n-2f_{n-1}+f_{n-2}$ for $n\ge2$ and $E_n=p-f_n+f_{n-1}$.
+
+\begin{thm}[Free faces]\label{th:slab}
+The expansion $p=\sum_{j\ge1}b_j$ has nonnegative terms. At fixed $h>0$,
+both $-n^{-1}\log b_n$ and $-n^{-1}\log E_n$ tend to $m_h$.
+If $m_0>0$, $h_n\to0$ and $-n^{-1}\log h_n\to s\in[0,\infty]$, then
+\begin{equation}\label{eq:cross}
+ \lim_n-\frac{\log b_n(h_n)}n
+ =\lim_n-\frac{\log E_n(h_n)}n=\min\{2m_0,m_0+2s\}.
+\end{equation}
+Here $-\log0=\infty$. All terms in $E_n(h_n)$ use the same field.
+The two rates coincide when $s=m_0/2$ (Fig.~\ref{fig:faces}).
+\end{thm}
+
+\input{faces}
+\subsection{Context and strategy}
+Finite-volume particle corrections and shifted boundary conditions are
+familiar in field theory \cite{Luscher,Meyer,GM,Giusti}. Particle branches in
+lattice systems have been studied by spectral and perturbative methods
+\cite{Paes,Schor,Minlos}. We use the sharp bulk spin asymptotics of Campanino,
+Ioffe and Velenik \cite{CIV,CIVpole} and Ott \cite{OZ}. Our task is to remove
+the spin weight and obtain an absolute trace. Y.~Watanabe
+(\href{https://arxiv.org/abs/2612.02542v2}{arXiv:2612.02542v2},
+Theorem~4.2) expands the squared partition function over disjoint
+current clusters of negative sign. In Section~2 we express the two-sheet
+ratio for a real field as a probability involving two currents.
+Counting free components with a translation at the seam permits
+Fourier inversion. Exchanging continuations compares the sum of squares of
+sector weights with the square of their sum. A separate local change of
+transverse displacement controls large momenta. Together these steps allow
+us to work at short axial lengths and then raise positive eigenvalues to the
+target power. We need no asymptotic formula for an individual state at fixed
+nonzero momentum.
+
+The finite comparisons use the ferromagnetic inequalities \cite{GKS,FKG},
+current switching \cite{Aiz} and the Simon--Lieb separator \cite{Simon,Lieb}.
+Qualitative monotonicity of the mass with field is classical \cite{FR}.
+The pressure increment gives a quantitative cost per site. We use this comparison to separate the free-face channels and to identify
+its directional endpoint at large field. A different question, the
+construction of the pressure from a sequence of field polynomials, is
+addressed by J.~Li, Y.~Li, Y.~Qi and H.-Y.~Sun
+(\href{https://arxiv.org/abs/2612.31314}{arXiv:2612.31314}). No tabulated
+polynomials enter our results. In Section~\ref{sec:kernel} we take as
+inputs the correlations between entire planes and give bounds on the
+error incurred by stopping at a finite separation. Section~\ref{sec:pairs}
+returns to the counting question in a different regime. At large field,
+the projected transfer at zero activity separates adjacent pairs
+from distant pairs. This identifies a second isolated spin excitation
+whose leading binding energy is $4K$. In Section~\ref{sec:motion} we
+resolve the motion of the remaining pairs. Their relative displacement
+lives on a punctured square lattice. Its Green function yields both the recurrence obstruction and
+an explicit elliptic formula for the rescaled limit.

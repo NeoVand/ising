@@ -1,0 +1,7 @@
+'IsingWind.kernel_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.response_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.response_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.prob_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.response_depends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.bond_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

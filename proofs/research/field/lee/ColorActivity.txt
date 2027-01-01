@@ -1,0 +1,2 @@
+'IsingCover.Graph.ferro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCover.Graph.Z_config' depends on axioms: [propext, Classical.choice, Quot.sound]

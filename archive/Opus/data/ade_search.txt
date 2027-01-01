@@ -1,0 +1,20 @@
+34-row prediction 28 energy coefficient -27418371970332
+34-row prediction 29 energy coefficient 92870374818636
+34-row prediction 30 energy coefficient -314919021836664
+34-row prediction 31 energy coefficient 1069031176668444
+34-row prediction 32 energy coefficient -3632563729018272
+square q hot (mod P) start [0, 0, -1152921504606846975, 576460752303423487]
+model  order degree_in_jet  max_deg_in_w  unknowns/equations  nullity
+r=1 T=1  2D control: first solution at w-degree None (None unknowns) | 3D: d<=34, 105/112, nullity 0
+r=2 T=1  2D control: first solution at w-degree 16 (68 unknowns) | 3D: d<=25, 104/112, nullity 0
+r=3 T=1  2D control: first solution at w-degree 12 (65 unknowns) | 3D: d<=20, 105/112, nullity 0
+r=4 T=1  2D control: first solution at w-degree 12 (78 unknowns) | 3D: d<=16, 102/112, nullity 0
+r=5 T=1  2D control: first solution at w-degree 11 (84 unknowns) | 3D: d<=14, 105/112, nullity 0
+r=1 T=2  2D control: first solution at w-degree None (None unknowns) | 3D: d<=16, 102/112, nullity 0
+r=1 T=3  2D control: first solution at w-degree None (None unknowns) | 3D: d<=9, 100/112, nullity 0
+r=2 T=2  2D control: first solution at w-degree None (None unknowns) | 3D: d<=9, 100/112, nullity 0
+r=2 T=3  2D control: first solution at w-degree None (None unknowns) | 3D: d<=4, 100/112, nullity 0
+r=3 T=2  2D control: first solution at w-degree None (None unknowns) | 3D: d<=6, 105/112, nullity 0
+r=3 T=3  2D control: first solution at w-degree None (None unknowns) | 3D: d<=2, 105/112, nullity 0
+r=4 T=2  2D control: first solution at w-degree None (None unknowns) | 3D: d<=4, 105/112, nullity 0
+r=5 T=2  2D control: first solution at w-degree None (None unknowns) | 3D: d<=2, 84/112, nullity 0

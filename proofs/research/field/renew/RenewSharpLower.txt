@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.fast_le_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

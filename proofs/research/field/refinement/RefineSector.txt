@@ -1,0 +1,5 @@
+'MomentInterval.sharp_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.sector_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.delta_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.raw_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentInterval.refined_sector' depends on axioms: [propext, Classical.choice, Quot.sound]

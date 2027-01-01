@@ -1,0 +1,5 @@
+'FieldParity.Local.incident_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.modifier_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.tau_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.floor_modifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.tau_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

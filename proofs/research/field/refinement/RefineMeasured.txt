@@ -1,0 +1,5 @@
+'WindingBand.Data.refined_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Data.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.physical_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.Conclusion.refined_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.refined_from_deficits' depends on axioms: [propext, Classical.choice, Quot.sound]

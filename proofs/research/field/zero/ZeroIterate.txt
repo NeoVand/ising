@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.outside_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.decay_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

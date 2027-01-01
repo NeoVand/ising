@@ -1,0 +1,3 @@
+'WindingBand.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.twisted_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingBand.twisted_partition' depends on axioms: [propext, Classical.choice, Quot.sound]

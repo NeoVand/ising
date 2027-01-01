@@ -1,0 +1,4 @@
+'DiagonalStrict.pot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.vacant_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.improved_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldParity.Local.Renew.Alphabet.Physical.all_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.Alphabet.Physical.whole_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.Alphabet.Physical.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

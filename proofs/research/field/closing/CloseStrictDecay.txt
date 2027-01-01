@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.singleton_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.test_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pair_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.test_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.torus_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.pressure_seven_massless' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'DiagonalStrict.two_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.repeat_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.rate_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.face_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.bound_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.face_long' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FieldGlue.reaches' does not depend on any axioms
+'FieldGlue.restricts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.even_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.odd_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.connected_local' depends on axioms: [propext, Classical.choice, Quot.sound]

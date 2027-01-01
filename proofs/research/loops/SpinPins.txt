@@ -1,0 +1,8 @@
+'Spin.change_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.restR_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.moment_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.change_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pinned_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pinned_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pinned_log_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

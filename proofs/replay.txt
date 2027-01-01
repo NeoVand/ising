@@ -1,0 +1,669 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS Sides: 13 declarations
+PASS Diagonal: 20 declarations
+PASS Band: 48 declarations
+PASS Detection: 6 declarations
+PASS Face: 10 declarations
+PASS Cover: 66 declarations
+PASS Reveal: 8 declarations
+PASS Tower: 8 declarations
+PASS CostBands: 9 declarations
+PASS Laplace: 10 declarations
+PASS CostParity: 5 declarations
+PASS SpinGas: 9 declarations
+PASS CostSlices: 6 declarations
+PASS SpinPerron: 18 declarations
+PASS Geometry: 5 declarations
+PASS Bridge: 5 declarations
+PASS Buffer: 45 declarations
+PASS Tubes: 6 declarations
+PASS CostPeriod: 7 declarations
+PASS CostCross: 5 declarations
+PASS Omitted: 6 declarations
+PASS SpinNorm: 25 declarations
+PASS Skew: 5 declarations
+PASS Finish: 5 declarations
+PASS CostRate: 10 declarations
+PASS Local: 8 declarations
+PASS SpinStep: 10 declarations
+PASS CostStrict: 7 declarations
+PASS Threshold: 4 declarations
+PASS SpinRows: 8 declarations
+PASS CostTrack: 7 declarations
+PASS CostExit: 7 declarations
+PASS SpinOperator: 17 declarations
+PASS CostJoin: 10 declarations
+PASS SpinParam: 10 declarations
+PASS CostGlobal: 8 declarations
+PASS MassConditional: 8 declarations
+PASS CostMix: 8 declarations
+PASS CostTube: 12 declarations
+PASS SpinStack: 10 declarations
+PASS SpinLimit: 7 declarations
+PASS MassPath: 6 declarations
+PASS CostWinding: 5 declarations
+PASS WindSpin: 5 declarations
+PASS MassBulk: 9 declarations
+PASS SpinSector: 9 declarations
+PASS CostUpper: 7 declarations
+PASS WindBond: 7 declarations
+PASS MassTriangle: 4 declarations
+PASS MassMix: 9 declarations
+PASS SpinPhysical: 14 declarations
+PASS WindLocal: 5 declarations
+PASS WindPins: 6 declarations
+PASS WindSelect: 4 declarations
+PASS SpinGram: 10 declarations
+PASS MassLattice: 9 declarations
+PASS WindBlocks: 8 declarations
+PASS MassAxial: 8 declarations
+PASS SpinDecay: 8 declarations
+PASS WindRate: 4 declarations
+PASS MassReflection: 6 declarations
+PASS SpinIsing: 6 declarations
+PASS WindBulk: 6 declarations
+PASS WindTower: 5 declarations
+PASS SpinBasis: 12 declarations
+PASS WindMinimum: 7 declarations
+PASS SpinShift: 8 declarations
+PASS WindNorm: 4 declarations
+PASS SpinMass: 6 declarations
+PASS WindFlat: 13 declarations
+PASS SpinHilbert: 17 declarations
+PASS WindCubic: 8 declarations
+PASS SpinTrace: 12 declarations
+PASS WindShape: 3 declarations
+PASS Short: 6 declarations
+PASS SpinPins: 8 declarations
+PASS WindOdd: 2 declarations
+PASS SpinEnds: 5 declarations
+PASS Clock: 4 declarations
+PASS SpinClock: 5 declarations
+PASS Link: 3 declarations
+PASS MassRates: 2 declarations
+PASS MassEstimator: 4 declarations
+PASS MassAmplitude: 3 declarations
+PASS MassResponse: 3 declarations
+PASS MassRatio: 5 declarations
+PASS MassFourier: 6 declarations
+PASS MassPole: 3 declarations
+PASS 810 axiom reports, 88 compiled files
+PASS BulkBridge 8
+PASS Directional 7
+PASS Stable 7
+PASS Homogeneous 7
+PASS PhysicalCell 8
+PASS CubicTorus 5
+PASS 42 new reports
+'TwistTest.gain_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.cross_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.cross_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.twice_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistTest.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS IsingBounds.Basic
+PASS IsingBounds.Circle
+PASS IsingBounds.Spectrum
+PASS IsingBounds.Roots
+PASS IsingBounds.SharpSum
+PASS IsingBounds.SharpBox
+'IsingBounds.Ferro.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBounds.partitionPoly_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBounds.boxOfDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingBounds.Sharp.box_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS CloseMinorReplica 3
+PASS ChainGrid 6
+PASS ChainSymmetry 6
+PASS ChainBasis 4
+PASS ColorActivity 2
+PASS FieldBand 5
+PASS FluxTower 7
+PASS OverlapDisk 1
+PASS OverlapNormal 1
+PASS ParityEdge 3
+PASS PinCoupling 3
+PASS PoleCore 4
+PASS ShiftBasis 4
+PASS TransferCoords 1
+PASS TransferPath 2
+PASS TransferPlane 1
+PASS CloseMinor 2
+PASS ChainCharacter 6
+PASS ChainFace 4
+PASS ChainTiling 3
+PASS ColorLee 3
+PASS MomentInterval 4
+PASS GhostProduct 3
+PASS OverlapSlice 2
+PASS ParityFourier 7
+PASS PinSpin 2
+PASS PoleJet 5
+PASS PoleSplit 4
+PASS SpinVisibility 3
+PASS ShiftTrace 4
+PASS TransferEnergy 1
+PASS CloseCov 3
+PASS CloseMinorRestricted 3
+PASS ChainShape 4
+PASS ChainSeam 4
+PASS GhostTower 2
+PASS MomentSector 3
+PASS ParitySum 3
+PASS PinDistance 3
+PASS PoleLog 2
+PASS SpinStripe 5
+PASS ShiftSeam 5
+PASS TransferGraph 2
+PASS CloseMinorOptimal 3
+PASS ParityIsing 4
+PASS ChainConvergence 5
+PASS PinEnergy 2
+PASS TransferPeriod 4
+PASS CloseMinorSharpness 1
+PASS CloseCovVariance 3
+PASS ParityCluster 6
+PASS PinLattice 2
+PASS TransferLimit 2
+PASS CloseCovOptimal 3
+PASS ParityCount 3
+PASS PinGas 2
+PASS FieldEstimator 5
+PASS PinScaling 3
+PASS LocalFill 4
+PASS ColorSum 5
+PASS FieldRecovery 5
+PASS CloseDyadic 3
+PASS ParityRing 3
+PASS PinCompare 3
+PASS GlueNetwork 10
+PASS ColorProduct 3
+PASS ConeMark 4
+PASS LocalTail 5
+PASS OpeningBoundary 11
+PASS PinInterior 2
+PASS ShiftModes 3
+PASS ConeEnergy 3
+PASS ColorPenalty 4
+PASS ConeRoute 2
+PASS ConeGeometry 3
+PASS GlueCycle 7
+PASS GlueSplit 8
+PASS GluePath 4
+PASS LocalPinnedTilt 1
+PASS OpeningPaths 6
+PASS LocalReach 4
+PASS PinSteps 3
+PASS ShiftFourier 4
+PASS ShiftPerron 7
+PASS ConeRedirect 2
+PASS ConeRanks 3
+PASS ColorGauge 3
+PASS ConeCount 3
+PASS GlueLabel 3
+PASS GlueFactors 5
+PASS GlueLocal 5
+PASS LocalMix 6
+PASS OpeningRepair 7
+PASS PinChart 2
+PASS ShiftLoss 7
+PASS ShiftStrict 3
+PASS GlueMass 4
+PASS ConeCollapse 2
+PASS ColorBound 3
+PASS ConeSurgery 3
+PASS GlueSeam 5
+PASS OpeningGrowth 5
+PASS LocalOdd 5
+PASS LocalStep 5
+PASS PinPhysical 3
+PASS ShiftInvert 3
+PASS GlueInternal 3
+PASS ConeStitch 2
+PASS ChainPhysical 1
+PASS ColorLattice 3
+PASS LocalDelete 7
+PASS OpeningMarked 6
+PASS LocalPair 4
+PASS ShiftTower 3
+PASS PASS CloseWeaken 4
+ConeProjection 2
+PASS ColorDrop 3
+PASS ChainConcrete 3
+PASS GlueHeight 4
+PASS GlueComponent 8
+PASS LocalEmbed 5
+PASS OpeningCost 9
+PASS OpeningSeam 4
+PASS ShiftClosure 2
+PASS LocalLimit 4
+PASS ConeAlmost 2
+PASS GlueCatalogue 3
+PASS ColorDouble 2
+PASS OpeningLift 4
+PASS OpeningSlab 5
+PASS OpeningCharge 4
+PASS ShiftEnergy 4
+PASS StrictJump 3
+PASS LocalObservable 4
+PASS GlueProbability 7
+PASS ColorFlip 3
+PASS ConeDensity 3
+PASS OpeningConnect 3
+PASS LocalScreen 5
+PASS OpeningRecord 3
+PASS ShiftGrid 3
+PASS StrictProduct 4
+PASS LocalWindow 4
+PASS ConeBox 3
+PASS ColorSeries 4
+PASS ColorLatticeLee 1
+PASS OpeningCone 5
+PASS ShiftAnalytic 5
+PASS StrictBlocks 7
+PASS OpeningRepeat 3
+PASS ConeCage 2
+PASS ColorBulk 3
+PASS ShiftMass 3
+PASS StrictAxial 3
+PASS StrictMessage 3
+PASS StrictScalar 2
+PASS OpeningChart 3
+PASS ConeFinite 3
+PASS ColorAxial 3
+PASS ColorCount 3
+PASS OverlapWindow 3
+PASS ShiftRepresentatives 6
+PASS StrictMass 3
+PASS StrictOscillation 3
+PASS OpeningRegular 3
+PASS ConeProfile 3
+PASS ColorRect 2
+PASS OverlapLimit 2
+PASS ShiftAlias 5
+PASS StrictDeletion 4
+PASS OpeningFine 3
+PASS ConeWindows 3
+PASS ColorLocal 2
+PASS OverlapRate 3
+PASS SlabKernel 1
+PASS ShiftCoefficient 5
+PASS StrictBody 4
+PASS OpeningPorts 5
+PASS ConeSlab 3
+PASS ColorTail 7
+PASS CyclicRoot 6
+PASS OpeningStrand 7
+PASS OverlapProject 3
+PASS PoleFourierPASS OverlapTube 2
+ 4
+PASS ShiftOrigin 3
+PASS StrictLift 2
+PASS ConeFlux 3
+PASS CyclicArcs 6
+PASS CyclicLinks 8
+PASS ColorBoost 2
+PASS OpeningCross 4
+PASS OpeningPatch 2
+PASS OverlapBulk 5
+PASS PoleCone 6
+PASS OverlapFrame 5
+PASS ShiftEnclosure 10
+PASS StrictBuffer 3
+PASS ConePorts 1
+PASS CyclicProduct 2
+PASS ColorReal 2
+PASS CyclicCover 5
+PASS OpeningJoin 2
+PASS GlueDelete 3
+PASS LocalCubic 5
+PASS MomentWidth 15
+PASS OpeningWindow 4
+PASS OverlapBridge 3
+PASS OverlapStationary 3
+PASS PoleTilt 5
+PASS StrictRate 2
+PASS ConeFinish 2
+PASS GlueBulkProductShift 10
+PASS CyclicTiles 5
+PASS ColorSharp 2
+PASS GlueFar 3
+PASS OpeningRates 2
+PASS LocalRate 4
+PASS LocalCube 5
+PASS OpeningSusceptEdge 4
+PASS PoleAngular 3
+PASS RefineBaseline 3
+PASS RefineScalar 5
+PASS StrictSupport 2
+PASS ConeExterior 3
+PASS ColorTrace 2
+PASS CyclicMeasure 9
+PASS LocalSurface 5
+PASS OpeningRare 2
+PASS PoleShift 3
+PASS OpeningSusceptRow 4
+PASS RefinePerron 5
+PASS StrictPhysical 5
+PASS ConeTrace 3
+PASS ConeLabels 3
+PASS ConeFKG 2
+PASS ColorGap 4
+PASS OpeningEvent 2
+PASS CyclicRare 6
+PASS LocalFourier 2
+PASS OpeningSusceptWalk 4
+PASS PoleBridge 3
+PASS RefineSector 5
+PASS PoleTube 2
+PASS StrictShell 3
+PASS ConeSource 3
+PASS CyclicFew 4
+PASS ColorPhysical 1
+PASS ColorOptimal 3
+PASS OpeningPhysical 4
+PASS PoleIsolate 2
+PASS RefineInterval 6
+PASS OpeningSusceptCube 3
+PASS StrictRank 2
+PASS OpeningMark 2
+PASS ConePhysical 4
+PASS ColorOptimalBulk 4
+PASS CyclicSuffix 5
+PASS PoleContour 2
+PASS OpeningSusceptBulk 4
+PASS StrictRankPhysical 4
+PASS RefineMeasured 5
+PASS ConeTiltWeights 1
+PASS ConeTails 4
+PASS CyclicCount 5
+PASS ColorOptimalTrace 2
+PASS OpeningSusceptibility 4
+PASS OpeningTorus 1
+PASS LocalTau 5
+PASS PoleUniform 3
+PASS StrictJoint 2
+PASS RefineSharpness 4
+PASS ConeTilt 1
+PASS ConeNewman 2
+PASS CyclicParse 11
+PASS ColorLong 3
+PASS OpeningExcluded 1
+PASS CyclicPhysical 3
+PASS LocalPattern 5
+PASS PoleSample 2
+PASS RefineCoupled 2
+PASS StrictWalk 3
+PASS ConeBound 3
+PASS ColorSection 4
+PASS CloseSpin 5
+PASS CloseWall 6
+PASS CyclicCharge 6
+PASS GlueRestrict 4
+PASS GlueRing 7
+PASS GlueSwitch 5
+PASS OpeningEscape 3
+PASS PoleLaw 4
+PASS PoleSpectrum 1
+PASS RefineCombined 2
+PASS RenewWitnessBlock 2
+PASS StrictExact 2
+PASS ConeProduct 2
+PASS GlueExterior 7
+PASS CyclicBook 5
+PASS ClosePatch 5
+PASS RenewWitness 4
+PASS GlueSwitchZero 4
+PASS LocalTiltTaylor 2
+PASS PoleOrigin 2
+PASS ConeShared 4
+PASS CloseBulk 6
+PASS CloseDetach 5
+PASS CyclicAtlas 5
+PASS GlueBulkProductLimit 5
+PASS GlueFaces 2
+PASS GlueSwitchSet 3
+PASS LocalDiskPower 3
+PASS RenewWitnessUnion 2
+PASS LocalHeight 2
+PASS LocalTiltLayer 1
+PASS ZeroSwitch 3
+PASS ZeroTour 3
+PASS CyclicRegular 5
+PASS LocalDisk 2
+PASS GlueBulkProduct 3
+PASS CloseBuffer 6
+PASS SlabIsolate 2
+PASS SlabPiece 2
+PASS LocalTilt 1
+PASS ZeroExplore 2
+PASS ZeroWick 4
+PASS CloseLift 6
+PASS CloseCompare 5
+PASS CloseMixed 4
+PASS CyclicEvents 3
+PASS SlabDelete 1
+PASS SlabPort 1
+PASS SlabActive 2
+PASS GlueFamily 8
+PASS ZeroBoundary 3
+PASS ZeroSparse 2
+PASS CyclicEndpoint 4
+PASS RenewWickInsert 1
+PASS CloseJoint 6
+PASS GlueEvents 5
+PASS SlabSeam 2
+PASS ZeroExtract 1
+PASS SlabTail 1
+PASS RenewWickStep 1
+PASS ZeroSimon 2
+PASS CyclicSpectrum 3
+PASS SlabBulk 2
+PASS RenewWick 2
+PASS CloseProfile 5
+PASS ZeroPatch 2
+PASS ZeroGeometric 3
+PASS CyclicPower 4
+PASS GluePacket 4
+PASS CloseCone 10
+PASS CloseBoundary 7
+PASS ZeroField 1
+PASS ZeroVolume 3
+PASS CyclicSubLaw 5
+PASS ZeroDecay 3
+PASS ClosePopulation 3
+PASS GlueLattice 4
+PASS PASS GlueLift 4
+CyclicHeight 6
+PASS GlueDouble 4
+PASS GlueAxes 3
+PASS ZeroIterate 3
+PASS RenewShift 4
+PASS GlueShift 3
+PASS OpeningLattice 3
+PASS ZeroWorld 3
+PASS CloseTorus 3
+PASS CloseHalf 4
+PASS GlueStack 4
+PASS RenewSeries 1
+PASS SpinSynthesis 9
+PASS ZeroScale 3
+PASS RenewDefect 2
+PASS GlueRect 5
+PASS RenewAlphabet 1
+PASS LocalVisibility 4
+PASS RenewHeight 1
+PASS SlabConversePath 2
+PASS ZeroWeak 2
+PASS RenewBook 4
+PASS GlueBoxes 2
+PASS LocalWitness 3
+PASS LocalBudget 3
+PASS SlabConverseMatrix 2
+PASS CloseBoxes 5
+PASS RenewProfile 2
+PASS LocalJoint 2
+PASS LocalExpansion 7
+PASS RenewReflection 1
+PASS RenewAtlas 1
+PASS LocalHamiltonian 5
+PASS LocalFromLaw 1
+PASS RenewLoss 1
+PASS LocalZero 5
+PASS LocalNeighbor 3
+PASS LocalMoment 5
+PASS LocalDirectional 4
+PASS LocalShell 4
+PASS GlueBulkSwitchFinite 3
+PASS LocalCriterion 3
+PASS OpeningSusceptSource 3
+PASS LocalLattice 5
+PASS RenewNormalize 2
+PASS ZeroChart 3
+PASS ZeroLeak 4
+PASS GlueBulkSwitch 2
+PASS ZeroDecode 2
+PASS LocalHighTemp 3
+PASS GlueBulkSwitchMoment 5
+PASS ZeroFree 3
+PASS LocalResults 3
+PASS ZeroTest 3
+PASS CloseStrict 3
+PASS RenewMomentTail 2
+PASS SlabUniform 2
+PASS SlabMirror 2
+PASS SlabUniformWindow 4
+PASS RenewMoment 2
+PASS SlabAxis 2
+PASS CloseStrictRate 2
+PASS ZeroBridge 3
+PASS ZeroSeam 2
+PASS RenewPhysical 2
+PASS SlabCross 2
+PASS SlabTorusPatch 2
+PASS CloseStrictDecay 4
+PASS ZeroResults 5
+PASS SlabUniformDelete 6
+PASS RenewSharpAxis 2
+PASS CloseStrictContact 3
+PASS RenewEstimate 3
+PASS SlabConverse 3
+PASS ZeroRate 1
+PASS ZeroWind 2
+PASS ZeroBulk 5
+PASS SlabRow 2
+PASS SlabConverseAxis 2
+PASS RenewJoint 1
+PASS RenewSharp 2
+PASS RenewBins 1
+PASS ZeroDrop 2
+PASS SlabConversePatch 1
+PASS ZeroGap 3
+PASS SlabProduct 2
+PASS ZeroSquare 2
+PASS SlabConverseHeight 2
+PASS SlabConverseJoin 2
+PASS RenewSharpLower 2
+PASS RenewCuts 3
+PASS SlabMany 2
+PASS SlabTorusChart 2
+PASS ZeroFloor 4
+PASS ZeroOpposite 2
+PASS ZeroPressure 2
+PASS RenewSharpLimit 3
+PASS RenewDropSeam 2
+PASS RenewFew 1
+PASS RenewFoldMirror 1
+PASS SlabConverseCycle 2
+PASS SlabFactor 1
+PASS SlabConverseTube 3
+PASS SlabTorusFace 2
+PASS ZeroSharp 2
+PASS RenewSource 1
+PASS RenewFold 1
+PASS RenewSharpUniform 2
+PASS RenewDrop 2
+PASS PASS SlabConverseGapSlabRecord 2 3
+
+PASS SlabTorusMoment 3
+PASS ZeroTrial 5
+PASS RenewDropShell 2
+PASS SlabEntropy 2
+PASS SlabTorusRate 2
+PASS SlabTorusMatrix 2
+PASS ZeroModeFloor 3
+PASS SlabTorusCycle 4
+PASS SlabTorusLimit 2
+PASS SlabTilt 3
+PASS RenewDropEdge 2
+PASS ZeroSqueeze 3
+PASS SlabTorusAntipodal 1
+PASS SlabTorusUniform 3
+PASS RenewDropDoubling 2
+PASS SlabFinal 2
+PASS ZeroExact 3
+PASS SlabLarge 2
+PASS SlabTorusCov 3
+PASS ZeroBracket 2
+PASS RenewDropEndpoint 2
+PASS SlabCombined 1
+PASS RenewFlatEntropy 2
+PASS RenewDropCertificate 1
+PASS SlabTorusPower 3
+PASS ZeroMatch 2
+PASS RenewFlatSurface 2
+PASS ZeroFiniteGap 3
+PASS RenewFlatUnit 2
+PASS ZeroShift 2
+PASS CloseCompareMark 3
+PASS CloseFlat 3
+PASS ZeroRaise 2
+PASS CloseCompareSeam 4
+PASS RenewFlat 3
+PASS CloseFlatPower 3
+PASS CloseCompareFactor 2
+PASS RenewFlatRate 2
+PASS CloseTrans 2
+PASS CloseFlatFold 3
+PASS ZeroDeletion 3
+PASS RenewTransGreedy 2
+PASS ZeroDomination 2
+PASS CloseFlatWindow 3
+PASS RenewFlatUniform 1
+PASS ZeroProduct 2
+PASS CloseFlatSeven 3
+PASS ZeroDiscount 2
+PASS RenewFlatModulus 1
+PASS ZeroPenalty 3
+PASS RenewTransField 2
+PASS RenewDirectionFinite 4
+PASS ZeroComparison 3
+PASS RenewTrans 2
+PASS ZeroFieldGap 3
+PASS SlabTorusGap 2
+PASS RenewDirection 2
+PASS CloseContinuity 3
+PASS SlabTorusTrial 2
+PASS RenewDirectionLift 2
+PASS ZeroTraceSlope 2
+PASS ZeroTorusPenalty 2
+PASS CloseContinuityZero 1
+PASS RenewDirectionTorus 2
+PASS SlabTorusFloor 2
+PASS RenewDirectionLimit 3
+PASS ZeroPressureGain 2
+PASS ZeroPressureGap 2
+PASS RenewDirectionEstimate 3
+PASS ZeroMain 2
+PASS RenewDirectionPressure 3
+PASS ZeroReadout 2
+PASS ZeroHeadline 2
+PASS ZeroInterval 1
+PASS ZeroRectangle 2
+PASS ZeroCoverCost 3
+PASS ZeroClosingRate 3
+PASS ZeroFieldRates 3
+PASS 1817 reports in 551 modules
+PASS joint import of 652 Lean modules
+PASS 2678 dependency reports for 2676 distinct declaration names
+PASS allowed dependencies only: propext, Classical.choice, Quot.sound

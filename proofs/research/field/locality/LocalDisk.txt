@@ -1,0 +1,2 @@
+'Pole.canonical_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.canonical_disk' depends on axioms: [propext, Classical.choice, Quot.sound]

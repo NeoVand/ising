@@ -1,0 +1,6 @@
+'Spin.perron_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.operator_of_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.weak_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.strong_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.band_of_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.pressure_from_ising' depends on axioms: [propext, Classical.choice, Quot.sound]

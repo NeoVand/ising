@@ -1,0 +1,5 @@
+'FieldParity.Local.Zero.Control.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.thinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.local_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

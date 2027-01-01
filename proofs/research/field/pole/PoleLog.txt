@@ -1,0 +1,2 @@
+'Pole.remainder_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.log_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

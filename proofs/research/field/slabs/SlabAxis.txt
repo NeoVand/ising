@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.axial_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

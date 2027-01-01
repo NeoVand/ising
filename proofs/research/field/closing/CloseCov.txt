@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.replica_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.minor_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.cov_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

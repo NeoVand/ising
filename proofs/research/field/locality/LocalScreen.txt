@@ -1,0 +1,5 @@
+'FieldParity.Local.cut_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.swap_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.cut_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.screen' depends on axioms: [propext, Classical.choice, Quot.sound]

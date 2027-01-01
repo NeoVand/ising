@@ -1,0 +1,3 @@
+'DiagonalStrict.small_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.face_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.even_minimizers' depends on axioms: [propext, Classical.choice, Quot.sound]

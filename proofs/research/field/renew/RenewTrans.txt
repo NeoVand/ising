@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.exterior_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.torus_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

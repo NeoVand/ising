@@ -1,0 +1,11 @@
+mesh N=48
+x        K         h          tau=sqrt(1-(a-h)rho)  C(x)
+0.158000 0.204961  0.02830887  0.592991              +0.00053972
+0.159000 0.207967  0.03419441  0.504931              +0.00070192
+0.160000 0.211155  0.04227068  0.382703              +0.00093879
+0.161000 0.214568  0.05407433  0.206347              +0.00130514
+0.161459 0.216225  0.06155409  0.107367              +0.00154553
+0.161659 0.216968  0.06529580  0.056783              +0.00167105
+branch ends: x1=0.1617587  K1=0.2173444  h1=0.0672625  rho1=24.2736;  tau is linear there: tau/(x1-x) = 567.83, 357.89
+x=0.163: even the largest allowed right side is too small: R(h*)-h* = -0.05295 < 0, so no positive-denominator solution; a periodic 48^3 mesh still has one, h=0.096866, with zero-mode share 0.73 of h
+x=0.165: even the largest allowed right side is too small: R(h*)-h* = -0.19319 < 0, so no positive-denominator solution; a periodic 48^3 mesh still has one, h=0.172197, with zero-mode share 1.21 of h

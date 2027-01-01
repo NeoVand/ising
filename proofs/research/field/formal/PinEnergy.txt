@@ -1,0 +1,2 @@
+'HardPin.degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.interaction_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

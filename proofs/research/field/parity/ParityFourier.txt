@@ -1,0 +1,7 @@
+'FieldParity.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.valid_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.gate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.gate_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.boundary_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.flux_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.base_flux' depends on axioms: [propext, Classical.choice, Quot.sound]

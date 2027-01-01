@@ -1,0 +1,3 @@
+'IsingShort.long_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.tower_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingShort.from_tower' depends on axioms: [propext, Classical.choice, Quot.sound]

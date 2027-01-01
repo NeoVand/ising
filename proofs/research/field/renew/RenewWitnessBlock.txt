@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.witness_iff_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.witness_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

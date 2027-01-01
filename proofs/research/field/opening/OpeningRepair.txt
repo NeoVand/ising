@@ -1,0 +1,7 @@
+'Opening.splice_odd' depends on axioms: [propext, Quot.sound]
+'Opening.on_paths' depends on axioms: [propext]
+'Opening.retain' depends on axioms: [propext]
+'Opening.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.inside_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opening.repair_connect' depends on axioms: [propext, Classical.choice, Quot.sound]

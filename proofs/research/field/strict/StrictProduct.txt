@@ -1,0 +1,4 @@
+'DiagonalStrict.heat_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.two_residuals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.finite_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.bulk_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

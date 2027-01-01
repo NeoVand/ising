@@ -1,0 +1,2 @@
+'FieldParity.Local.Renew.no_faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Renew.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]

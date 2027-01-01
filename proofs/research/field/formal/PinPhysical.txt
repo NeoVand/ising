@@ -1,0 +1,3 @@
+'HardPin.local_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.local_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.odd' depends on axioms: [propext, Classical.choice, Quot.sound]

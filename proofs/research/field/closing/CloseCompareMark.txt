@@ -1,0 +1,3 @@
+'FieldParity.Local.Zero.read_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.read_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.marked_odd_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

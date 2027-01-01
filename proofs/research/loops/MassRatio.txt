@@ -1,0 +1,5 @@
+'Spin.two_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.response_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.response_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.depth_estimator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spin.finite_response_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]

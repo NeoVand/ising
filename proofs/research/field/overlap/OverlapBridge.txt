@@ -1,0 +1,3 @@
+'SpinOverlap.Locality.observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Observations.approximates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.spin_of_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FieldGlue.Box.plain_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.flux_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.second' depends on axioms: [propext, Classical.choice, Quot.sound]

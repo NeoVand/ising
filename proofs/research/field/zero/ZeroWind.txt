@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.Certificate.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Certificate.trace' depends on axioms: [propext, Classical.choice, Quot.sound]

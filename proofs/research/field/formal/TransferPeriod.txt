@@ -1,0 +1,4 @@
+'TransferBridge.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferBridge.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferBridge.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferBridge.wide' depends on axioms: [propext, Classical.choice, Quot.sound]

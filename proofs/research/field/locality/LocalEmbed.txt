@@ -1,0 +1,5 @@
+'FieldParity.Local.swap_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.small_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.swap_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.restrict_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.net_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

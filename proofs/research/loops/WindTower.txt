@@ -1,0 +1,5 @@
+'IsingWind.finite_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Stage.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.Stage.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.excess_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingWind.excess_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

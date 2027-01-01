@@ -1,0 +1,4 @@
+'FieldGlue.Close.off_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.touch_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.mixed_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.mixed_height' depends on axioms: [propext, Classical.choice, Quot.sound]

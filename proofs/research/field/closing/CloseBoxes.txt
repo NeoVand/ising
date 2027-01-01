@@ -1,0 +1,5 @@
+'FieldGlue.Ring.PhysicalBoundary.letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Data.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Presented.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Boxes.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Boxes.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

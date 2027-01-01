@@ -1,0 +1,4 @@
+'ConeMass.constant_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.prod_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.tau_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

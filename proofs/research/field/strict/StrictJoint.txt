@@ -1,0 +1,2 @@
+'DiagonalStrict.pair_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.cube_joint' depends on axioms: [propext, Classical.choice, Quot.sound]

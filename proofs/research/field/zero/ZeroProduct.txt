@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.isolated_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.independent_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

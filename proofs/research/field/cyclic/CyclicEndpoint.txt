@@ -1,0 +1,4 @@
+'IsingCyclic.SubLaw.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.SubLaw.open_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.chosen_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCyclic.Packet.compare' depends on axioms: [propext, Classical.choice, Quot.sound]

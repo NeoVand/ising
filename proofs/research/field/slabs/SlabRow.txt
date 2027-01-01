@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.one_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.charged_bill' depends on axioms: [propext, Classical.choice, Quot.sound]

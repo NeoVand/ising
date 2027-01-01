@@ -1,0 +1,7 @@
+'FieldGlue.Close.Chart.Interior.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.ArcData.local_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.PhysicalBoundary.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.PhysicalBoundary.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Ring.PhysicalBoundary.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.SuffixStep.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Close.Readings.family' depends on axioms: [propext, Classical.choice, Quot.sound]

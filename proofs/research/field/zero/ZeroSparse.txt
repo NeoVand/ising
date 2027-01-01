@@ -1,0 +1,2 @@
+'FieldParity.Local.Zero.Sparse.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.spin_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

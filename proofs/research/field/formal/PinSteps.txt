@@ -1,0 +1,3 @@
+'HardPin.steps_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardPin.count_heat' depends on axioms: [propext, Classical.choice, Quot.sound]

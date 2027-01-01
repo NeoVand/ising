@@ -1,0 +1,3 @@
+'GhostTail.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GhostTail.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GhostTail.step' depends on axioms: [propext, Classical.choice, Quot.sound]

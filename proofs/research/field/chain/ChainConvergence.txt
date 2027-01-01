@@ -1,0 +1,5 @@
+'TilePressure.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilePressure.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilePressure.box_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilePressure.all_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilePressure.bulk_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]

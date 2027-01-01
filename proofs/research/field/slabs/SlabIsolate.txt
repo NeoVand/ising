@@ -1,0 +1,2 @@
+'FieldParity.Local.Slabs.isolate_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Slabs.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]

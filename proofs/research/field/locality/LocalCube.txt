@@ -1,0 +1,5 @@
+'FieldParity.Local.cube_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.radius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.faces_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.faces_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

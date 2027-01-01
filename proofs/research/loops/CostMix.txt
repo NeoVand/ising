@@ -1,0 +1,8 @@
+'IsingCost.Local.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Test.loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Ratio.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Ratio.plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Ratio.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Short.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Analytic.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCost.Analytic.plans' depends on axioms: [propext, Classical.choice, Quot.sound]

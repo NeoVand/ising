@@ -1,0 +1,5 @@
+'SpinOverlap.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Frame.covariance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Frame.variance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Frame.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinOverlap.Frame.observes' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'IsingCover.Graph.partition_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCover.Graph.lee_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingCover.Graph.lee' depends on axioms: [propext, Classical.choice, Quot.sound]

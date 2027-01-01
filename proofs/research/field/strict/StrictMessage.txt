@@ -1,0 +1,3 @@
+'DiagonalStrict.msg_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.msg_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalStrict.ratio_add' depends on axioms: [propext, Classical.choice, Quot.sound]

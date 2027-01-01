@@ -1,0 +1,4 @@
+'FieldParity.Local.Zero.Biased.signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Biased.signed_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Biased.signed_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.Zero.Biased.signed_cov' depends on axioms: [propext, Classical.choice, Quot.sound]

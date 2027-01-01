@@ -1,0 +1,3 @@
+'FieldGlue.Box.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.axes01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldGlue.Box.axes02' depends on axioms: [propext, Classical.choice, Quot.sound]

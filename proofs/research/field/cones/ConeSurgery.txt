@@ -1,0 +1,3 @@
+'ConeMass.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.surgery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeMass.floor_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

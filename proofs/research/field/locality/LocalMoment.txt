@@ -1,0 +1,5 @@
+'FieldParity.Local.Pattern.read_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.finite_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.partial_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.source_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldParity.Local.exponential_size' depends on axioms: [propext, Classical.choice, Quot.sound]
